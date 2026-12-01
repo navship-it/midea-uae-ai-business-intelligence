@@ -1,0 +1,78 @@
+SALES PERFORMANCE NaT INVESTIGATION
+============================================================
+Total records: 1799
+Records with valid month: 1223
+Records with NaT month: 576
+
+VALID RECORDS BY MONTH
+month
+Apr-26    109
+Aug-26     88
+Dec-26     99
+Feb-26    102
+Jan-26    100
+Jul-26     97
+Jun-26    103
+Mar-26    108
+May-26    103
+Nov-26    111
+Oct-26    101
+Sep-26    102
+
+NaT RECORDS BY SALESPERSON
+salesperson_id
+SP-007    27
+SP-008    27
+SP-005    26
+SP-011    26
+SP-021    26
+SP-002    25
+SP-013    25
+SP-015    25
+SP-019    25
+SP-003    24
+SP-009    24
+SP-012    24
+SP-016    24
+SP-020    24
+SP-022    24
+SP-023    24
+SP-004    23
+SP-014    23
+SP-017    23
+SP-006    22
+SP-010    22
+SP-018    22
+SP-001    21
+SP-024    20
+
+NaT RECORDS BY TERRITORY
+sales_territory
+Abu Dhabi         96
+Dubai             96
+Sharjah           93
+Ajman             82
+Ras Al Khaimah    80
+Fujairah          69
+Umm Al Quwain     60
+
+NaT RECORDS BY SALES CHANNEL
+sales_channel
+Distributor    164
+Retail         149
+E-commerce     140
+Project        123
+
+DUPLICATE NaT BUSINESS COMBINATIONS
+Records in repeated combinations: 0
+Empty DataFrame
+Columns: [month, salesperson_id, salesperson_name, sales_territory, sales_channel, actual_sales_aed, target_sales_aed, achievement_pct, currency]
+Index: []
+
+NaT SALES TOTALS
+Actual sales: AED 10,590,154.66
+Target sales: AED 11,519,244.08
+
+VALID-MONTH SALES TOTALS
+Actual sales: AED 6,303,190.84
+Target sales: AED 6,831,666.75

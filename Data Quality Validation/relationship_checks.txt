@@ -1,0 +1,57 @@
+
+=================================================================
+1. UNIQUE IDENTIFIER CHECKS
+=================================================================
+Sales Orders - duplicate order_line_id: 1
+After-Sales Tickets - duplicate ticket_id: 0
+Product Master - duplicate product_id: 0
+
+=================================================================
+2. PRODUCT RELATIONSHIP CHECKS
+=================================================================
+Sales Orders - product IDs not in Product Master: 0
+Inventory - product IDs not in Product Master: 0
+After-Sales Tickets - product IDs not in Product Master: 0
+
+=================================================================
+3. ORDER LINE RELATIONSHIP CHECKS
+=================================================================
+Ticket order lines not found in Sales Orders: 0
+
+=================================================================
+4. ORDER DELIVERY DATE CHECKS
+=================================================================
+Missing delivery date by order status:
+order_status
+Cancelled     138
+Delayed       338
+Delivered       1
+Pending       344
+Processing    341
+
+=================================================================
+5. TICKET CLOSING DATE CHECKS
+=================================================================
+Missing closing date by ticket status:
+ticket_status
+Closed           7
+In Progress    218
+Open           303
+
+=================================================================
+6. SALES PERFORMANCE MONTH CHECKS
+=================================================================
+Literal NaT month values: 576
+
+=================================================================
+7. NUMERIC BUSINESS RULE CHECKS
+=================================================================
+Orders with zero or negative quantities: 0
+Orders with discounts below 0% or above 100%: 0
+Products where list price is below unit cost: 0
+Inventory records with negative quantities: 0
+
+=================================================================
+8. INVENTORY ARITHMETIC CHECK
+=================================================================
+Records where available quantity differs from on-hand minus reserved: 0

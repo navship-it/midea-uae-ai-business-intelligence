@@ -1,0 +1,201 @@
+======================================================================
+MIDEA UAE - DETAILED DATA QUALITY REPORT
+======================================================================
+
+======================================================================
+DATASET: 01_Sales_Orders.csv
+======================================================================
+Total rows: 3801
+Total columns: 18
+
+MISSING VALUES BY COLUMN:
+order_id: missing=0, blank=0
+order_line_id: missing=0, blank=0
+order_date: missing=0, blank=0
+customer_id: missing=3, blank=0
+customer_name: missing=0, blank=0
+salesperson_id: missing=0, blank=0
+salesperson_name: missing=0, blank=0
+sales_territory: missing=0, blank=0
+sales_channel: missing=0, blank=0
+product_id: missing=0, blank=0
+quantity: missing=0, blank=0
+unit_price_aed: missing=0, blank=0
+discount_pct: missing=0, blank=0
+line_amount_aed: missing=0, blank=0
+warehouse_id: missing=0, blank=0
+order_status: missing=0, blank=0
+promised_delivery_date: missing=0, blank=0
+actual_delivery_date: missing=1162, blank=0
+
+EXACT DUPLICATE ROWS:
+1
+
+LITERAL NaT VALUES:
+0
+
+COLUMN DATA TYPES:
+order_id: str
+order_line_id: str
+order_date: str
+customer_id: str
+customer_name: str
+salesperson_id: str
+salesperson_name: str
+sales_territory: str
+sales_channel: str
+product_id: str
+quantity: int64
+unit_price_aed: float64
+discount_pct: float64
+line_amount_aed: float64
+warehouse_id: str
+order_status: str
+promised_delivery_date: str
+actual_delivery_date: str
+
+======================================================================
+DATASET: 02_Inventory_Snapshot.csv
+======================================================================
+Total rows: 360
+Total columns: 10
+
+MISSING VALUES BY COLUMN:
+snapshot_date: missing=0, blank=0
+warehouse_id: missing=0, blank=0
+warehouse_emirate: missing=0, blank=0
+product_id: missing=0, blank=0
+on_hand_qty: missing=0, blank=0
+reserved_qty: missing=0, blank=0
+available_qty: missing=0, blank=0
+in_transit_qty: missing=0, blank=0
+safety_stock_qty: missing=0, blank=0
+inventory_value_aed: missing=0, blank=0
+
+EXACT DUPLICATE ROWS:
+0
+
+LITERAL NaT VALUES:
+0
+
+COLUMN DATA TYPES:
+snapshot_date: str
+warehouse_id: str
+warehouse_emirate: str
+product_id: str
+on_hand_qty: int64
+reserved_qty: int64
+available_qty: int64
+in_transit_qty: int64
+safety_stock_qty: int64
+inventory_value_aed: float64
+
+======================================================================
+DATASET: 03_Sales_Performance.csv
+======================================================================
+Total rows: 1799
+Total columns: 9
+
+MISSING VALUES BY COLUMN:
+month: missing=0, blank=0
+salesperson_id: missing=0, blank=0
+salesperson_name: missing=0, blank=0
+sales_territory: missing=0, blank=0
+sales_channel: missing=0, blank=0
+actual_sales_aed: missing=0, blank=0
+target_sales_aed: missing=0, blank=0
+achievement_pct: missing=0, blank=0
+currency: missing=0, blank=0
+
+EXACT DUPLICATE ROWS:
+0
+
+LITERAL NaT VALUES:
+576
+
+COLUMN DATA TYPES:
+month: str
+salesperson_id: str
+salesperson_name: str
+sales_territory: str
+sales_channel: str
+actual_sales_aed: float64
+target_sales_aed: float64
+achievement_pct: float64
+currency: str
+
+======================================================================
+DATASET: 04_After_Sales_Tickets.csv
+======================================================================
+Total rows: 1500
+Total columns: 13
+
+MISSING VALUES BY COLUMN:
+ticket_id: missing=0, blank=0
+order_line_id: missing=192, blank=0
+customer_id: missing=0, blank=0
+product_id: missing=0, blank=0
+emirate: missing=0, blank=0
+service_team: missing=0, blank=0
+issue_type: missing=0, blank=0
+priority: missing=0, blank=0
+sla_hours: missing=0, blank=0
+opened_at: missing=0, blank=0
+closed_at: missing=528, blank=0
+ticket_status: missing=0, blank=0
+resolution_hours: missing=521, blank=0
+
+EXACT DUPLICATE ROWS:
+0
+
+LITERAL NaT VALUES:
+0
+
+COLUMN DATA TYPES:
+ticket_id: str
+order_line_id: str
+customer_id: str
+product_id: str
+emirate: str
+service_team: str
+issue_type: str
+priority: str
+sla_hours: int64
+opened_at: str
+closed_at: str
+ticket_status: str
+resolution_hours: float64
+
+======================================================================
+DATASET: 05_Product_Master.csv
+======================================================================
+Total rows: 120
+Total columns: 9
+
+MISSING VALUES BY COLUMN:
+product_id: missing=0, blank=0
+product_name: missing=0, blank=0
+category: missing=0, blank=0
+sub_category: missing=0, blank=0
+brand: missing=0, blank=0
+unit_cost_aed: missing=0, blank=0
+list_price_aed: missing=0, blank=0
+active_flag: missing=0, blank=0
+warranty_months: missing=0, blank=0
+
+EXACT DUPLICATE ROWS:
+0
+
+LITERAL NaT VALUES:
+0
+
+COLUMN DATA TYPES:
+product_id: str
+product_name: str
+category: str
+sub_category: str
+brand: str
+unit_cost_aed: float64
+list_price_aed: float64
+active_flag: str
+warranty_months: int64

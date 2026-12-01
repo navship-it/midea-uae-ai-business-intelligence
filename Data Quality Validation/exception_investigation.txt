@@ -1,0 +1,68 @@
+
+======================================================================
+1. DUPLICATE ORDER LINE IDs
+======================================================================
+Records involved: 2
+  order_id order_line_id order_date customer_id customer_name salesperson_id salesperson_name sales_territory sales_channel product_id  quantity  unit_price_aed  discount_pct  line_amount_aed warehouse_id order_status promised_delivery_date actual_delivery_date
+ORD-000118     OL-000118  2026/2/26   CUST-0001 Customer 0001         SP-018     Sales Rep 18  Ras Al Khaimah        Retail   SKU-0003         2         1764.13          0.08          3528.26       WH-DXB    Delivered               2026/3/1             2026/3/1
+ORD-000118     OL-000118  2026/2/26   CUST-0001 Customer 0001         SP-018     Sales Rep 18  Ras Al Khaimah        Retail   SKU-0003         2         1764.13          0.08          3528.26       WH-DXB    Delivered               2026/3/1             2026/3/1
+
+======================================================================
+2. DELIVERED ORDERS WITH MISSING DELIVERY DATES
+======================================================================
+Records found: 1
+  order_id order_line_id order_date customer_id customer_name salesperson_id salesperson_name sales_territory sales_channel product_id  quantity  unit_price_aed  discount_pct  line_amount_aed warehouse_id order_status promised_delivery_date actual_delivery_date
+ORD-002223     OL-002223   2026/9/9   CUST-0112 Customer 0112         SP-001     Sales Rep 01         Sharjah    E-commerce   SKU-0046         4         2125.22           0.0          8500.88       WH-SHJ    Delivered              2026/9/23                  NaT
+
+======================================================================
+3. CLOSED TICKETS WITH MISSING CLOSING DATES
+======================================================================
+Records found: 7
+ticket_id order_line_id customer_id product_id        emirate           service_team            issue_type priority  sla_hours        opened_at closed_at ticket_status  resolution_hours
+SR-000101     OL-003577   CUST-0363   SKU-0001 Ras Al Khaimah Team Northern Emirates Cooling not effective       P2         24   2026/9/3 12:00       NaT        Closed              60.0
+SR-000102     OL-003688   CUST-0091   SKU-0001          Dubai             Team Dubai Cooling not effective       P2         24  2026/8/31 13:00       NaT        Closed              60.0
+SR-000105     OL-002920   CUST-0317   SKU-0001          Dubai         Team Abu Dhabi Cooling not effective       P2         24 2026/11/21 15:00       NaT        Closed              96.0
+SR-000106     OL-002152   CUST-0100   SKU-0001          Dubai Team Northern Emirates Cooling not effective       P2         24  2026/10/1 14:00       NaT        Closed              96.0
+SR-000108           NaN   CUST-0070   SKU-0001       Fujairah             Team Dubai Cooling not effective       P2         24   2026/2/3 11:00       NaT        Closed              80.0
+SR-000111     OL-000352   CUST-0184   SKU-0001          Dubai             Team Dubai Cooling not effective       P2         24    2026/6/6 8:00       NaT        Closed              96.0
+SR-000115     OL-000007   CUST-0032   SKU-0001          Dubai             Team Dubai Cooling not effective       P2         24 2026/11/30 12:00       NaT        Closed              80.0
+
+======================================================================
+4. SALES PERFORMANCE INVALID MONTH VALUES
+======================================================================
+Invalid records: 576
+First 15 affected records:
+month salesperson_id salesperson_name sales_territory sales_channel  actual_sales_aed  target_sales_aed  achievement_pct currency
+  NaT         SP-001     Sales Rep 01       Abu Dhabi   Distributor          29997.60          31954.40             93.9      AED
+  NaT         SP-001     Sales Rep 01       Abu Dhabi    E-commerce          15474.93          18546.33             83.4      AED
+  NaT         SP-001     Sales Rep 01       Abu Dhabi       Project          34803.34          34015.14            102.3      AED
+  NaT         SP-001     Sales Rep 01       Abu Dhabi        Retail          45314.98          45758.74             99.0      AED
+  NaT         SP-001     Sales Rep 01           Ajman   Distributor           8061.29           8773.76             91.9      AED
+  NaT         SP-001     Sales Rep 01           Ajman    E-commerce          15159.43          14893.91            101.8      AED
+  NaT         SP-001     Sales Rep 01           Ajman       Project          14639.30          15353.58             95.3      AED
+  NaT         SP-001     Sales Rep 01           Ajman        Retail           6268.44           7023.36             89.3      AED
+  NaT         SP-001     Sales Rep 01           Dubai   Distributor         102857.14         125950.43             81.7      AED
+  NaT         SP-001     Sales Rep 01           Dubai    E-commerce          27799.99          31892.58             87.2      AED
+  NaT         SP-001     Sales Rep 01           Dubai       Project          34020.19          30401.18            111.9      AED
+  NaT         SP-001     Sales Rep 01           Dubai        Retail          52478.91          59502.72             88.2      AED
+  NaT         SP-001     Sales Rep 01        Fujairah   Distributor           9608.03           8877.31            108.2      AED
+  NaT         SP-001     Sales Rep 01        Fujairah       Project           3257.36           3013.29            108.1      AED
+  NaT         SP-001     Sales Rep 01  Ras Al Khaimah   Distributor           8401.59           9267.58             90.7      AED
+
+======================================================================
+5. SALES PERFORMANCE MONTH SAMPLES
+======================================================================
+First 15 distinct month values:
+Jan-26
+Feb-26
+Mar-26
+Apr-26
+May-26
+Jun-26
+Jul-26
+Aug-26
+Sep-26
+Oct-26
+Nov-26
+Dec-26
+   NaT

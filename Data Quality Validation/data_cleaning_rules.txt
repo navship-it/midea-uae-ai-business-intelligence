@@ -1,0 +1,42 @@
+
+MIDEA UAE - DATA CLEANING RULES
+================================
+
+1. SALES ORDERS
+- Remove one copy of the identical duplicate order line.
+- Retain missing customer IDs and flag as Unknown.
+- Retain missing delivery dates.
+- Flag Delivered orders with missing actual delivery dates.
+- Preserve original order values.
+
+2. INVENTORY
+- Retain all records.
+- Validate available quantity = on-hand quantity - reserved quantity.
+- Preserve all 360 records because arithmetic checks passed.
+
+3. SALES PERFORMANCE
+- Retain all 1,799 records.
+- Convert literal NaT month values to NULL.
+- Add a reporting_period_status field:
+  Valid Month / Undated.
+- Exclude Undated records from monthly trend reporting.
+- Do not delete or merge the 576 Undated records.
+- Investigate their reporting period with the data owner.
+
+4. AFTER-SALES TICKETS
+- Retain all 1,500 records.
+- Retain tickets without order-line IDs.
+- Retain missing closing dates for Open and In Progress tickets.
+- Flag 7 Closed tickets with missing closing dates.
+- Preserve available resolution-hour values.
+
+5. PRODUCT MASTER
+- Retain all 120 records.
+- Validate product IDs are unique.
+- Validate list price is not below unit cost.
+
+6. GENERAL RULES
+- Never modify raw source files.
+- Preserve original records wherever possible.
+- Record all corrections and exceptions.
+- Do not invent missing dates, customer IDs or values.

@@ -1,0 +1,13 @@
+MIDEA UAE - ETL LOAD SUMMARY
+==================================================
+Sales Orders - Original rows: 3801
+Sales Orders - Cleaned rows: 3800
+Duplicate rows removed: 1
+Inventory records: 360
+Sales Performance records: 1799
+Undated sales records: 576
+After-Sales Tickets records: 1500
+Closed tickets missing closing date: 7
+Product Master records: 120
+
+All five datasets processed.

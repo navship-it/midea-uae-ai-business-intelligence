@@ -1,0 +1,32 @@
+NaT VS MONTHLY SALES COMPARISON
+============================================================
+NaT records: 576
+NaT records with matching monthly combinations: 448
+NaT records without matching monthly combinations: 128
+
+FIRST 20 MATCHED COMPARISONS
+salesperson_id sales_territory sales_channel  actual_sales_aed  monthly_actual_sales  actual_difference  target_sales_aed  monthly_target_sales  target_difference  number_of_monthly_records
+        SP-001       Abu Dhabi   Distributor          29997.60               2341.08           27656.52          31954.40               2511.05           29443.35                        1.0
+        SP-001       Abu Dhabi    E-commerce          15474.93               7337.64            8137.29          18546.33               8319.90           10226.43                        3.0
+        SP-001       Abu Dhabi       Project          34803.34              11501.61           23301.73          34015.14              11725.04           22290.10                        3.0
+        SP-001       Abu Dhabi        Retail          45314.98              15767.95           29547.03          45758.74              16642.35           29116.39                        5.0
+        SP-001           Ajman    E-commerce          15159.43               4577.90           10581.53          14893.91               5182.10            9711.81                        2.0
+        SP-001           Dubai   Distributor         102857.14              44490.18           58366.96         125950.43              47022.50           78927.93                        7.0
+        SP-001           Dubai    E-commerce          27799.99              29918.81           -2118.82          31892.58              33744.54           -1851.96                        6.0
+        SP-001           Dubai        Retail          52478.91              17910.50           34568.41          59502.72              17848.27           41654.45                        4.0
+        SP-001        Fujairah   Distributor           9608.03               1264.47            8343.56           8877.31               1478.97            7398.34                        1.0
+        SP-001        Fujairah       Project           3257.36               5747.16           -2489.80           3013.29               5269.44           -2256.15                        1.0
+        SP-001  Ras Al Khaimah   Distributor           8401.59               2467.41            5934.18           9267.58               2646.73            6620.85                        1.0
+        SP-001  Ras Al Khaimah       Project           7158.20               1813.16            5345.04           9144.26               1723.31            7420.95                        1.0
+        SP-001         Sharjah   Distributor          23089.19              15030.36            8058.83          23983.77              15753.60            8230.17                        2.0
+        SP-001         Sharjah    E-commerce           9645.48               8500.88            1144.60           8762.22               8730.58              31.64                        1.0
+        SP-001         Sharjah       Project           4156.57               6732.15           -2575.58           4040.16               7973.53           -3933.37                        1.0
+        SP-001         Sharjah        Retail          31580.08              13225.24           18354.84          29239.00              14637.69           14601.31                        3.0
+        SP-002       Abu Dhabi   Distributor          53683.23              15745.60           37937.63          55136.12              16203.17           38932.95                        2.0
+        SP-002       Abu Dhabi    E-commerce          51435.42               2526.58           48908.84          47981.95               2860.41           45121.54                        1.0
+        SP-002       Abu Dhabi       Project           9637.11               8666.21             970.90          11153.26              10299.30             853.96                        3.0
+        SP-002       Abu Dhabi        Retail          34400.43              23226.01           11174.42          39481.66              26143.69           13337.97                        4.0
+
+COMPARISON SUMMARY
+Average absolute actual sales difference: 13,791.90
+Average absolute target sales difference: 15,164.00
