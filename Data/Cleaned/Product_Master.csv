@@ -1,0 +1,121 @@
+﻿product_id,product_name,category,sub_category,brand,unit_cost_aed,list_price_aed,active_flag,warranty_months
+SKU-0001,Split AC Model 001,Air Conditioner,Split AC,Midea,240.53,308.3,Y,12
+SKU-0002,Split AC Model 002,Air Conditioner,Split AC,Midea,1962.26,2806.78,Y,36
+SKU-0003,Split AC Model 003,Air Conditioner,Split AC,Midea,1608.99,1917.53,Y,12
+SKU-0004,Split AC Model 004,Air Conditioner,Split AC,Comfee,743.04,1042.3,Y,36
+SKU-0005,Split AC Model 005,Air Conditioner,Split AC,Midea,1912.77,2753.41,Y,24
+SKU-0006,Split AC Model 006,Air Conditioner,Split AC,Midea,1267.09,1625.59,Y,12
+SKU-0007,Split AC Model 007,Air Conditioner,Split AC,Midea,1869.5,2441.37,Y,12
+SKU-0008,Split AC Model 008,Air Conditioner,Split AC,Comfee,2496.46,3256.73,Y,12
+SKU-0009,Window AC Model 009,Air Conditioner,Window AC,Midea,414.05,618.41,Y,36
+SKU-0010,Window AC Model 010,Air Conditioner,Window AC,Midea,2133.25,3093.21,Y,36
+SKU-0011,Split AC Model 011,Air Conditioner,Split AC,Midea,2534.94,3346.27,Y,36
+SKU-0012,Window AC Model 012,Air Conditioner,Window AC,Comfee,2187.16,3081.39,Y,24
+SKU-0013,Split AC Model 013,Air Conditioner,Split AC,Midea,1885.06,2256.33,Y,12
+SKU-0014,Window AC Model 014,Air Conditioner,Window AC,Midea,2564.24,3837.3,Y,12
+SKU-0015,Window AC Model 015,Air Conditioner,Window AC,Midea,852.7,1206.74,Y,24
+SKU-0016,Split AC Model 016,Air Conditioner,Split AC,Comfee,1075.84,1352.89,Y,24
+SKU-0017,Split AC Model 017,Air Conditioner,Split AC,Midea,1654.1,2056.58,Y,36
+SKU-0018,Split AC Model 018,Air Conditioner,Split AC,Midea,575.43,759.8,Y,36
+SKU-0019,Split AC Model 019,Air Conditioner,Split AC,Midea,1836.77,2740.19,Y,12
+SKU-0020,Split AC Model 020,Air Conditioner,Split AC,Comfee,2168.76,3205.14,Y,24
+SKU-0021,Window AC Model 021,Air Conditioner,Window AC,Midea,340.18,516.35,Y,36
+SKU-0022,Window AC Model 022,Air Conditioner,Window AC,Midea,694.56,947.88,Y,36
+SKU-0023,Window AC Model 023,Air Conditioner,Window AC,Midea,525.75,647.55,Y,36
+SKU-0024,Window AC Model 024,Air Conditioner,Window AC,Comfee,1987.77,2660.67,Y,36
+SKU-0025,Window AC Model 025,Air Conditioner,Window AC,Midea,1056.03,1635.8,Y,12
+SKU-0026,Window AC Model 026,Air Conditioner,Window AC,Midea,400.0,478.97,Y,12
+SKU-0027,Split AC Model 027,Air Conditioner,Split AC,Midea,1698.42,2501.89,Y,24
+SKU-0028,Split AC Model 028,Air Conditioner,Split AC,Comfee,1111.14,1556.13,Y,24
+SKU-0029,Window AC Model 029,Air Conditioner,Window AC,Midea,2530.01,3791.19,Y,12
+SKU-0030,Split AC Model 030,Air Conditioner,Split AC,Midea,1829.74,2522.62,Y,24
+SKU-0031,Bottom Freezer Model 031,Refrigerator,Bottom Freezer,Midea,1003.22,1292.74,Y,12
+SKU-0032,Top Freezer Model 032,Refrigerator,Top Freezer,Comfee,187.85,271.85,Y,36
+SKU-0033,Top Freezer Model 033,Refrigerator,Top Freezer,Midea,2531.97,3701.55,Y,36
+SKU-0034,Side-by-Side Model 034,Refrigerator,Side-by-Side,Midea,2286.65,2950.75,Y,36
+SKU-0035,Bottom Freezer Model 035,Refrigerator,Bottom Freezer,Midea,1653.71,2044.9,Y,12
+SKU-0036,Bottom Freezer Model 036,Refrigerator,Bottom Freezer,Comfee,2487.47,3784.19,Y,12
+SKU-0037,Bottom Freezer Model 037,Refrigerator,Bottom Freezer,Midea,964.46,1145.01,Y,24
+SKU-0038,Top Freezer Model 038,Refrigerator,Top Freezer,Midea,759.47,963.86,Y,36
+SKU-0039,Side-by-Side Model 039,Refrigerator,Side-by-Side,Midea,387.28,526.63,Y,12
+SKU-0040,Bottom Freezer Model 040,Refrigerator,Bottom Freezer,Comfee,2033.32,2495.91,Y,24
+SKU-0041,Bottom Freezer Model 041,Refrigerator,Bottom Freezer,Midea,579.61,797.1,Y,36
+SKU-0042,Top Freezer Model 042,Refrigerator,Top Freezer,Midea,2513.76,3830.21,Y,36
+SKU-0043,Bottom Freezer Model 043,Refrigerator,Bottom Freezer,Midea,666.79,863.72,Y,36
+SKU-0044,Bottom Freezer Model 044,Refrigerator,Bottom Freezer,Comfee,1083.68,1639.45,Y,24
+SKU-0045,Side-by-Side Model 045,Refrigerator,Side-by-Side,Midea,779.93,938.79,Y,12
+SKU-0046,Bottom Freezer Model 046,Refrigerator,Bottom Freezer,Midea,1520.49,2125.22,Y,12
+SKU-0047,Side-by-Side Model 047,Refrigerator,Side-by-Side,Midea,1892.98,2274.95,Y,12
+SKU-0048,Side-by-Side Model 048,Refrigerator,Side-by-Side,Comfee,2260.32,2726.44,Y,12
+SKU-0049,Top Freezer Model 049,Refrigerator,Top Freezer,Midea,1798.93,2265.33,Y,12
+SKU-0050,Bottom Freezer Model 050,Refrigerator,Bottom Freezer,Midea,2443.94,3400.22,Y,24
+SKU-0051,Side-by-Side Model 051,Refrigerator,Side-by-Side,Midea,2078.78,3074.05,Y,12
+SKU-0052,Side-by-Side Model 052,Refrigerator,Side-by-Side,Comfee,414.57,555.31,Y,24
+SKU-0053,Top Freezer Model 053,Refrigerator,Top Freezer,Midea,1310.2,1899.47,Y,36
+SKU-0054,Bottom Freezer Model 054,Refrigerator,Bottom Freezer,Midea,2561.68,3116.06,Y,24
+SKU-0055,Bottom Freezer Model 055,Refrigerator,Bottom Freezer,Midea,1001.11,1500.48,Y,12
+SKU-0056,Side-by-Side Model 056,Refrigerator,Side-by-Side,Comfee,640.31,861.85,Y,24
+SKU-0057,Side-by-Side Model 057,Refrigerator,Side-by-Side,Midea,854.08,1086.76,Y,12
+SKU-0058,Top Freezer Model 058,Refrigerator,Top Freezer,Midea,2135.41,3196.08,Y,12
+SKU-0059,Side-by-Side Model 059,Refrigerator,Side-by-Side,Midea,1758.19,2426.33,Y,12
+SKU-0060,Side-by-Side Model 060,Refrigerator,Side-by-Side,Comfee,2421.81,3618.23,Y,12
+SKU-0061,Top Load Model 061,Washing Machine,Top Load,Midea,1355.25,1706.38,Y,24
+SKU-0062,Front Load Model 062,Washing Machine,Front Load,Midea,578.42,683.0,Y,24
+SKU-0063,Top Load Model 063,Washing Machine,Top Load,Midea,2422.17,3561.8,Y,24
+SKU-0064,Top Load Model 064,Washing Machine,Top Load,Comfee,1865.75,2705.87,Y,36
+SKU-0065,Top Load Model 065,Washing Machine,Top Load,Midea,554.61,715.33,Y,12
+SKU-0066,Front Load Model 066,Washing Machine,Front Load,Midea,1990.1,2390.41,Y,36
+SKU-0067,Top Load Model 067,Washing Machine,Top Load,Midea,1396.9,2089.07,Y,12
+SKU-0068,Front Load Model 068,Washing Machine,Front Load,Comfee,2505.08,3030.25,Y,12
+SKU-0069,Front Load Model 069,Washing Machine,Front Load,Midea,1619.98,2316.29,Y,12
+SKU-0070,Top Load Model 070,Washing Machine,Top Load,Midea,470.13,709.62,Y,12
+SKU-0071,Front Load Model 071,Washing Machine,Front Load,Midea,1678.9,2241.52,Y,36
+SKU-0072,Top Load Model 072,Washing Machine,Top Load,Comfee,2441.99,3066.1,Y,36
+SKU-0073,Top Load Model 073,Washing Machine,Top Load,Midea,757.62,1004.94,Y,36
+SKU-0074,Top Load Model 074,Washing Machine,Top Load,Midea,1286.48,1960.26,Y,12
+SKU-0075,Front Load Model 075,Washing Machine,Front Load,Midea,1289.05,1997.29,Y,12
+SKU-0076,Front Load Model 076,Washing Machine,Front Load,Comfee,1481.08,2024.9,Y,12
+SKU-0077,Top Load Model 077,Washing Machine,Top Load,Midea,2311.69,3479.86,Y,24
+SKU-0078,Top Load Model 078,Washing Machine,Top Load,Midea,561.75,836.16,Y,36
+SKU-0079,Top Load Model 079,Washing Machine,Top Load,Midea,1660.26,2565.56,Y,36
+SKU-0080,Front Load Model 080,Washing Machine,Front Load,Comfee,1796.23,2488.14,Y,36
+SKU-0081,Front Load Model 081,Washing Machine,Front Load,Midea,2452.21,3015.45,Y,12
+SKU-0082,Front Load Model 082,Washing Machine,Front Load,Midea,1976.65,2446.14,Y,24
+SKU-0083,Front Load Model 083,Washing Machine,Front Load,Midea,1916.62,2405.99,Y,36
+SKU-0084,Top Load Model 084,Washing Machine,Top Load,Comfee,1403.09,1786.01,Y,12
+SKU-0085,Front Load Model 085,Washing Machine,Front Load,Midea,1714.97,2549.92,Y,12
+SKU-0086,Front Load Model 086,Washing Machine,Front Load,Midea,987.21,1212.69,Y,24
+SKU-0087,Front Load Model 087,Washing Machine,Front Load,Midea,1973.78,2731.95,Y,24
+SKU-0088,Front Load Model 088,Washing Machine,Front Load,Comfee,450.73,689.47,Y,36
+SKU-0089,Front Load Model 089,Washing Machine,Front Load,Midea,1500.33,2233.69,Y,36
+SKU-0090,Front Load Model 090,Washing Machine,Front Load,Midea,1220.08,1458.58,Y,24
+SKU-0091,Air Fryer Model 091,Small Appliances,Air Fryer,Midea,2355.4,2962.45,Y,12
+SKU-0092,Microwave Model 092,Small Appliances,Microwave,Comfee,428.76,629.7,Y,24
+SKU-0093,Microwave Model 093,Small Appliances,Microwave,Midea,1993.74,3035.53,Y,12
+SKU-0094,Air Fryer Model 094,Small Appliances,Air Fryer,Midea,2542.42,3762.74,Y,24
+SKU-0095,Air Fryer Model 095,Small Appliances,Air Fryer,Midea,614.05,934.62,Y,24
+SKU-0096,Microwave Model 096,Small Appliances,Microwave,Comfee,2271.03,3361.07,Y,24
+SKU-0097,Air Fryer Model 097,Small Appliances,Air Fryer,Midea,2085.45,2544.24,Y,12
+SKU-0098,Vacuum Cleaner Model 098,Small Appliances,Vacuum Cleaner,Midea,718.29,1064.6,Y,24
+SKU-0099,Vacuum Cleaner Model 099,Small Appliances,Vacuum Cleaner,Midea,918.56,1354.21,Y,12
+SKU-0100,Air Fryer Model 100,Small Appliances,Air Fryer,Comfee,237.27,296.93,Y,24
+SKU-0101,Vacuum Cleaner Model 101,Small Appliances,Vacuum Cleaner,Midea,2271.73,3493.35,Y,24
+SKU-0102,Vacuum Cleaner Model 102,Small Appliances,Vacuum Cleaner,Midea,1732.39,2300.41,Y,36
+SKU-0103,Vacuum Cleaner Model 103,Small Appliances,Vacuum Cleaner,Midea,2452.95,2999.16,Y,24
+SKU-0104,Air Fryer Model 104,Small Appliances,Air Fryer,Comfee,1585.03,2447.15,Y,12
+SKU-0105,Air Fryer Model 105,Small Appliances,Air Fryer,Midea,1623.7,2123.64,Y,24
+SKU-0106,Vacuum Cleaner Model 106,Small Appliances,Vacuum Cleaner,Midea,1647.03,2255.16,Y,24
+SKU-0107,Microwave Model 107,Small Appliances,Microwave,Midea,639.99,765.7,Y,24
+SKU-0108,Air Fryer Model 108,Small Appliances,Air Fryer,Comfee,1438.21,2126.26,Y,36
+SKU-0109,Microwave Model 109,Small Appliances,Microwave,Midea,2455.44,3567.03,Y,12
+SKU-0110,Vacuum Cleaner Model 110,Small Appliances,Vacuum Cleaner,Midea,1223.74,1873.65,Y,24
+SKU-0111,Microwave Model 111,Small Appliances,Microwave,Midea,939.68,1403.66,Y,36
+SKU-0112,Vacuum Cleaner Model 112,Small Appliances,Vacuum Cleaner,Comfee,1407.24,2007.78,Y,24
+SKU-0113,Vacuum Cleaner Model 113,Small Appliances,Vacuum Cleaner,Midea,1867.24,2586.38,Y,12
+SKU-0114,Vacuum Cleaner Model 114,Small Appliances,Vacuum Cleaner,Midea,1789.13,2362.16,Y,36
+SKU-0115,Air Fryer Model 115,Small Appliances,Air Fryer,Midea,1669.55,2155.98,Y,36
+SKU-0116,Air Fryer Model 116,Small Appliances,Air Fryer,Comfee,915.38,1151.34,Y,36
+SKU-0117,Microwave Model 117,Small Appliances,Microwave,Midea,1764.39,2385.54,N,24
+SKU-0118,Microwave Model 118,Small Appliances,Microwave,Midea,697.16,944.71,N,36
+SKU-0119,Air Fryer Model 119,Small Appliances,Air Fryer,Midea,1774.42,2280.13,N,36
+SKU-0120,Microwave Model 120,Small Appliances,Microwave,Comfee,1678.61,2038.76,N,12
