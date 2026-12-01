@@ -1,0 +1,1800 @@
+﻿month,salesperson_id,salesperson_name,sales_territory,sales_channel,actual_sales_aed,target_sales_aed,achievement_pct,currency
+Jan-26,SP-001,Sales Rep 01,Dubai,Retail,1800.98,2088.68,86.2,AED
+Jan-26,SP-001,Sales Rep 01,Fujairah,Retail,5463.9,4837.19,113,AED
+Jan-26,SP-002,Sales Rep 02,Abu Dhabi,Distributor,9700.44,10062.81,96.4,AED
+Jan-26,SP-002,Sales Rep 02,Abu Dhabi,E-commerce,2526.58,2860.41,88.3,AED
+Jan-26,SP-002,Sales Rep 02,Abu Dhabi,Retail,7138.41,8411.04,84.9,AED
+Jan-26,SP-002,Sales Rep 02,Fujairah,Retail,3018.9,2882.26,104.7,AED
+Jan-26,SP-003,Sales Rep 03,Abu Dhabi,Distributor,1509.45,1770.76,85.2,AED
+Jan-26,SP-003,Sales Rep 03,Dubai,Distributor,683.82,758.69,90.1,AED
+Jan-26,SP-003,Sales Rep 03,Dubai,E-commerce,11939.7,11203.14,106.6,AED
+Jan-26,SP-003,Sales Rep 03,Fujairah,Retail,2585.55,3074.56,84.1,AED
+Jan-26,SP-004,Sales Rep 04,Ajman,Project,2126.26,2183.94,97.4,AED
+Jan-26,SP-004,Sales Rep 04,Dubai,Distributor,2705.87,3189.65,84.8,AED
+Jan-26,SP-004,Sales Rep 04,Fujairah,Distributor,628.12,654.15,96,AED
+Jan-26,SP-004,Sales Rep 04,Ras Al Khaimah,Project,2705.87,2791.37,96.9,AED
+Jan-26,SP-004,Sales Rep 04,Sharjah,E-commerce,7361.1,8504.48,86.6,AED
+Jan-26,SP-005,Sales Rep 05,Abu Dhabi,Retail,2241.52,2012.95,111.4,AED
+Jan-26,SP-006,Sales Rep 06,Ajman,Distributor,3412.07,3237.68,105.4,AED
+Jan-26,SP-006,Sales Rep 06,Fujairah,Retail,11467.12,11151.8,102.8,AED
+Jan-26,SP-006,Sales Rep 06,Ras Al Khaimah,E-commerce,629.49,580.05,108.5,AED
+Jan-26,SP-006,Sales Rep 06,Sharjah,Retail,999.56,1075.8,92.9,AED
+Jan-26,SP-007,Sales Rep 07,Abu Dhabi,Project,7398.51,7586.84,97.5,AED
+Jan-26,SP-007,Sales Rep 07,Abu Dhabi,Retail,14706.57,14733.87,99.8,AED
+Jan-26,SP-007,Sales Rep 07,Dubai,Distributor,4389.09,4837.81,90.7,AED
+Jan-26,SP-007,Sales Rep 07,Dubai,E-commerce,2106.82,2655.12,79.3,AED
+Jan-26,SP-007,Sales Rep 07,Dubai,Retail,5984.64,5807.16,103.1,AED
+Jan-26,SP-008,Sales Rep 08,Dubai,Distributor,12851.57,16116.2,79.7,AED
+Jan-26,SP-008,Sales Rep 08,Dubai,E-commerce,3634.88,3953.02,92,AED
+Jan-26,SP-008,Sales Rep 08,Dubai,Retail,32982.1,29392.34,112.2,AED
+Jan-26,SP-008,Sales Rep 08,Fujairah,Distributor,6731.79,8042.51,83.7,AED
+Jan-26,SP-008,Sales Rep 08,Fujairah,Retail,5003.78,4578.69,109.3,AED
+Jan-26,SP-008,Sales Rep 08,Sharjah,Distributor,5013.6,5350.98,93.7,AED
+Jan-26,SP-008,Sales Rep 08,Sharjah,Project,3361.07,3114.18,107.9,AED
+Jan-26,SP-009,Sales Rep 09,Dubai,Distributor,3331.4,4055.47,82.1,AED
+Jan-26,SP-009,Sales Rep 09,Dubai,Retail,2580.85,3341.25,77.2,AED
+Jan-26,SP-009,Sales Rep 09,Umm Al Quwain,Distributor,267.24,287.73,92.9,AED
+Jan-26,SP-010,Sales Rep 10,Abu Dhabi,Retail,3645.43,4477.76,81.4,AED
+Jan-26,SP-011,Sales Rep 11,Abu Dhabi,Distributor,969,1071.28,90.5,AED
+Jan-26,SP-011,Sales Rep 11,Ajman,Retail,1501.61,1786.13,84.1,AED
+Jan-26,SP-011,Sales Rep 11,Dubai,Project,4563.77,5842.98,78.1,AED
+Jan-26,SP-011,Sales Rep 11,Ras Al Khaimah,Distributor,1786.01,1576.98,113.3,AED
+Jan-26,SP-012,Sales Rep 12,Abu Dhabi,Project,9588.24,9725.74,98.6,AED
+Jan-26,SP-012,Sales Rep 12,Ajman,Retail,9005.52,9184.72,98,AED
+Jan-26,SP-012,Sales Rep 12,Dubai,Distributor,2501.89,2734.63,91.5,AED
+Jan-26,SP-012,Sales Rep 12,Fujairah,Project,6120.4,7634.36,80.2,AED
+Jan-26,SP-012,Sales Rep 12,Sharjah,Distributor,9524.21,11397.48,83.6,AED
+Jan-26,SP-012,Sales Rep 12,Sharjah,E-commerce,4827,5124.2,94.2,AED
+Jan-26,SP-013,Sales Rep 13,Abu Dhabi,Retail,3062.8,2996.1,102.2,AED
+Jan-26,SP-013,Sales Rep 13,Ajman,Retail,4367.4,3872.18,112.8,AED
+Jan-26,SP-013,Sales Rep 13,Dubai,Retail,3701.55,3523.39,105.1,AED
+Jan-26,SP-014,Sales Rep 14,Abu Dhabi,Retail,4182.6,4760.69,87.9,AED
+Jan-26,SP-014,Sales Rep 14,Dubai,Distributor,6162.78,6196.82,99.5,AED
+Jan-26,SP-014,Sales Rep 14,Ras Al Khaimah,Distributor,3062.8,3317,92.3,AED
+Jan-26,SP-014,Sales Rep 14,Ras Al Khaimah,Project,14709.8,17929.87,82,AED
+Jan-26,SP-014,Sales Rep 14,Ras Al Khaimah,Retail,4890.29,6239.94,78.4,AED
+Jan-26,SP-015,Sales Rep 15,Dubai,E-commerce,1312.3,1269.86,103.3,AED
+Jan-26,SP-015,Sales Rep 15,Sharjah,Retail,6722.14,8335.42,80.6,AED
+Jan-26,SP-016,Sales Rep 16,Dubai,E-commerce,5953.93,5946.93,100.1,AED
+Jan-26,SP-016,Sales Rep 16,Dubai,Project,15580.4,18119.35,86,AED
+Jan-26,SP-016,Sales Rep 16,Fujairah,Distributor,4510.32,4652.96,96.9,AED
+Jan-26,SP-016,Sales Rep 16,Fujairah,Project,3479.86,3350.77,103.9,AED
+Jan-26,SP-016,Sales Rep 16,Fujairah,Retail,14545.95,16516.93,88.1,AED
+Jan-26,SP-016,Sales Rep 16,Sharjah,Distributor,1032.66,1030.62,100.2,AED
+Jan-26,SP-017,Sales Rep 17,Ajman,Retail,2699.24,2459.52,109.7,AED
+Jan-26,SP-017,Sales Rep 17,Dubai,Distributor,3108.63,3603.5,86.3,AED
+Jan-26,SP-017,Sales Rep 17,Dubai,E-commerce,4618,4117.12,112.2,AED
+Jan-26,SP-017,Sales Rep 17,Fujairah,Project,19247.92,19544.1,98.5,AED
+Jan-26,SP-017,Sales Rep 17,Ras Al Khaimah,E-commerce,3375.79,3424.02,98.6,AED
+Jan-26,SP-017,Sales Rep 17,Sharjah,E-commerce,8226.39,9062.19,90.8,AED
+Jan-26,SP-017,Sales Rep 17,Umm Al Quwain,Retail,2219.91,2421.38,91.7,AED
+Jan-26,SP-018,Sales Rep 18,Abu Dhabi,Retail,7403.1,7024.08,105.4,AED
+Jan-26,SP-018,Sales Rep 18,Ajman,Project,6179.79,6194.06,99.8,AED
+Jan-26,SP-018,Sales Rep 18,Dubai,Distributor,1817.44,2308.54,78.7,AED
+Jan-26,SP-018,Sales Rep 18,Sharjah,Distributor,2615.74,2792.47,93.7,AED
+Jan-26,SP-018,Sales Rep 18,Sharjah,Project,4258.4,4163.56,102.3,AED
+Jan-26,SP-019,Sales Rep 19,Ajman,E-commerce,6208.45,6758.28,91.9,AED
+Jan-26,SP-019,Sales Rep 19,Ajman,Project,2266.92,2233.4,101.5,AED
+Jan-26,SP-019,Sales Rep 19,Dubai,Distributor,2129.2,2277.98,93.5,AED
+Jan-26,SP-019,Sales Rep 19,Dubai,Retail,5644.6,6133.97,92,AED
+Jan-26,SP-019,Sales Rep 19,Sharjah,E-commerce,4305.2,5115.49,84.2,AED
+Jan-26,SP-019,Sales Rep 19,Sharjah,Project,10820.64,12063.24,89.7,AED
+Jan-26,SP-020,Sales Rep 20,Abu Dhabi,Distributor,8925.36,10576.13,84.4,AED
+Jan-26,SP-020,Sales Rep 20,Ajman,Project,1241.04,1611.37,77,AED
+Jan-26,SP-020,Sales Rep 20,Dubai,Retail,3482.45,4015.87,86.7,AED
+Jan-26,SP-021,Sales Rep 21,Dubai,E-commerce,6488.64,6780.21,95.7,AED
+Jan-26,SP-021,Sales Rep 21,Dubai,Retail,938.07,1085.49,86.4,AED
+Jan-26,SP-021,Sales Rep 21,Fujairah,Distributor,7290.86,8959.93,81.4,AED
+Jan-26,SP-022,Sales Rep 22,Abu Dhabi,Distributor,2316.29,2368.85,97.8,AED
+Jan-26,SP-022,Sales Rep 22,Dubai,Project,13925.8,15237.24,91.4,AED
+Jan-26,SP-022,Sales Rep 22,Sharjah,Retail,3085.12,3132.05,98.5,AED
+Jan-26,SP-023,Sales Rep 23,Ajman,Distributor,464.6,548.93,84.6,AED
+Jan-26,SP-023,Sales Rep 23,Dubai,E-commerce,1419.24,1253.57,113.2,AED
+Jan-26,SP-023,Sales Rep 23,Dubai,Retail,5885.04,6408.64,91.8,AED
+Jan-26,SP-024,Sales Rep 24,Abu Dhabi,Project,5998.32,5690.23,105.4,AED
+Jan-26,SP-024,Sales Rep 24,Ajman,Distributor,4096.36,3892.11,105.2,AED
+Jan-26,SP-024,Sales Rep 24,Dubai,Distributor,1588.7,1825.93,87,AED
+Jan-26,SP-024,Sales Rep 24,Dubai,E-commerce,9690.63,12524.15,77.4,AED
+Jan-26,SP-024,Sales Rep 24,Dubai,Project,4185.9,4109.71,101.9,AED
+Jan-26,SP-024,Sales Rep 24,Sharjah,Distributor,2792.69,3308.04,84.4,AED
+Jan-26,SP-024,Sales Rep 24,Sharjah,Retail,848.2,941.82,90.1,AED
+Jan-26,SP-024,Sales Rep 24,Umm Al Quwain,Retail,2426.33,2710.64,89.5,AED
+Feb-26,SP-001,Sales Rep 01,Abu Dhabi,Project,5300.55,4926.74,107.6,AED
+Feb-26,SP-001,Sales Rep 01,Fujairah,Distributor,1264.47,1478.97,85.5,AED
+Feb-26,SP-002,Sales Rep 02,Ajman,Project,3276.86,4132.99,79.3,AED
+Feb-26,SP-002,Sales Rep 02,Dubai,Distributor,4946.84,4624.22,107,AED
+Feb-26,SP-002,Sales Rep 02,Dubai,Retail,12383.09,12774.68,96.9,AED
+Feb-26,SP-002,Sales Rep 02,Ras Al Khaimah,Distributor,2019.95,1853.9,109,AED
+Feb-26,SP-003,Sales Rep 03,Dubai,Distributor,516.35,488.58,105.7,AED
+Feb-26,SP-003,Sales Rep 03,Ras Al Khaimah,E-commerce,624.47,766.28,81.5,AED
+Feb-26,SP-003,Sales Rep 03,Sharjah,Retail,2585.48,2552.8,101.3,AED
+Feb-26,SP-003,Sales Rep 03,Umm Al Quwain,Project,3305.87,3502.29,94.4,AED
+Feb-26,SP-004,Sales Rep 04,Dubai,Distributor,3066.1,2949.86,103.9,AED
+Feb-26,SP-004,Sales Rep 04,Dubai,Retail,8997.48,9366.45,96.1,AED
+Feb-26,SP-004,Sales Rep 04,Sharjah,E-commerce,3989.76,3562.99,112,AED
+Feb-26,SP-004,Sales Rep 04,Umm Al Quwain,E-commerce,777.35,973.27,79.9,AED
+Feb-26,SP-005,Sales Rep 05,Abu Dhabi,Distributor,3720,4205.63,88.5,AED
+Feb-26,SP-005,Sales Rep 05,Abu Dhabi,E-commerce,1053.26,1087.84,96.8,AED
+Feb-26,SP-005,Sales Rep 05,Dubai,E-commerce,1504.94,1437.34,104.7,AED
+Feb-26,SP-005,Sales Rep 05,Dubai,Retail,6884.79,6178.49,111.4,AED
+Feb-26,SP-006,Sales Rep 06,Abu Dhabi,E-commerce,2866.78,2901.8,98.8,AED
+Feb-26,SP-006,Sales Rep 06,Ajman,Retail,6741.16,6119.49,110.2,AED
+Feb-26,SP-006,Sales Rep 06,Dubai,Retail,542.6,584.38,92.9,AED
+Feb-26,SP-006,Sales Rep 06,Fujairah,Distributor,2270.89,2678.67,84.8,AED
+Feb-26,SP-006,Sales Rep 06,Ras Al Khaimah,Distributor,1337.58,1330.53,100.5,AED
+Feb-26,SP-007,Sales Rep 07,Abu Dhabi,Retail,1554.7,1989.09,78.2,AED
+Feb-26,SP-007,Sales Rep 07,Sharjah,E-commerce,2422.42,2947.67,82.2,AED
+Feb-26,SP-008,Sales Rep 08,Dubai,Distributor,4530.66,5355.18,84.6,AED
+Feb-26,SP-008,Sales Rep 08,Dubai,E-commerce,929.44,997.82,93.1,AED
+Feb-26,SP-008,Sales Rep 08,Dubai,Retail,1013.18,1175.98,86.2,AED
+Feb-26,SP-008,Sales Rep 08,Umm Al Quwain,E-commerce,3126.9,3108.25,100.6,AED
+Feb-26,SP-009,Sales Rep 09,Ajman,Retail,3985.5,4095.86,97.3,AED
+Feb-26,SP-009,Sales Rep 09,Dubai,Retail,8360.24,10208.18,81.9,AED
+Feb-26,SP-009,Sales Rep 09,Ras Al Khaimah,Retail,296.93,316.16,93.9,AED
+Feb-26,SP-009,Sales Rep 09,Sharjah,E-commerce,2255.16,2397.16,94.1,AED
+Feb-26,SP-010,Sales Rep 10,Abu Dhabi,Distributor,2345.93,2567.13,91.4,AED
+Feb-26,SP-010,Sales Rep 10,Ajman,Distributor,7113.33,7471.32,95.2,AED
+Feb-26,SP-010,Sales Rep 10,Dubai,Retail,10901.8,10487.55,103.9,AED
+Feb-26,SP-010,Sales Rep 10,Ras Al Khaimah,Project,1849.08,2137.71,86.5,AED
+Feb-26,SP-010,Sales Rep 10,Ras Al Khaimah,Retail,9020.64,8557.72,105.4,AED
+Feb-26,SP-011,Sales Rep 11,Dubai,Retail,5172.76,6627.53,78,AED
+Feb-26,SP-011,Sales Rep 11,Umm Al Quwain,Distributor,5953.62,7222.52,82.4,AED
+Feb-26,SP-012,Sales Rep 12,Dubai,Distributor,1504.94,1848.63,81.4,AED
+Feb-26,SP-012,Sales Rep 12,Dubai,E-commerce,2089.07,2231.31,93.6,AED
+Feb-26,SP-012,Sales Rep 12,Fujairah,Distributor,10820.64,12522.75,86.4,AED
+Feb-26,SP-012,Sales Rep 12,Sharjah,E-commerce,3230.21,2876.83,112.3,AED
+Feb-26,SP-013,Sales Rep 13,Ajman,Project,2048.18,2348.41,87.2,AED
+Feb-26,SP-013,Sales Rep 13,Sharjah,E-commerce,1414.82,1567.72,90.2,AED
+Feb-26,SP-013,Sales Rep 13,Umm Al Quwain,Retail,4015.56,3669.04,109.4,AED
+Feb-26,SP-014,Sales Rep 14,Abu Dhabi,Distributor,2766.65,2721.03,101.7,AED
+Feb-26,SP-014,Sales Rep 14,Abu Dhabi,Retail,1687.43,2181.37,77.4,AED
+Feb-26,SP-014,Sales Rep 14,Ajman,Distributor,3762.74,4134.91,91,AED
+Feb-26,SP-014,Sales Rep 14,Ajman,Project,6392.97,7176.56,89.1,AED
+Feb-26,SP-014,Sales Rep 14,Ajman,Retail,3451.56,4362.23,79.1,AED
+Feb-26,SP-015,Sales Rep 15,Dubai,Distributor,11403.68,10513.23,108.5,AED
+Feb-26,SP-015,Sales Rep 15,Dubai,E-commerce,3495.02,4181.05,83.6,AED
+Feb-26,SP-015,Sales Rep 15,Ras Al Khaimah,Distributor,9090.75,11224.32,81,AED
+Feb-26,SP-015,Sales Rep 15,Sharjah,Retail,3855.44,4722.13,81.6,AED
+Feb-26,SP-016,Sales Rep 16,Abu Dhabi,Distributor,3347.01,3416.67,98,AED
+Feb-26,SP-016,Sales Rep 16,Dubai,E-commerce,2102.38,2209.36,95.2,AED
+Feb-26,SP-016,Sales Rep 16,Dubai,Retail,6622.42,8040.98,82.4,AED
+Feb-26,SP-016,Sales Rep 16,Ras Al Khaimah,Distributor,6941.7,7281.07,95.3,AED
+Feb-26,SP-016,Sales Rep 16,Ras Al Khaimah,E-commerce,1850.92,1970.07,94,AED
+Feb-26,SP-016,Sales Rep 16,Sharjah,E-commerce,2233.69,2811.97,79.4,AED
+Feb-26,SP-017,Sales Rep 17,Abu Dhabi,Project,7181,8082.06,88.9,AED
+Feb-26,SP-017,Sales Rep 17,Dubai,Distributor,2197.37,2245.93,97.8,AED
+Feb-26,SP-017,Sales Rep 17,Dubai,Retail,2092.95,2077.36,100.8,AED
+Feb-26,SP-017,Sales Rep 17,Sharjah,Retail,842.98,883.13,95.5,AED
+Feb-26,SP-018,Sales Rep 18,Abu Dhabi,Distributor,3917.72,3495.29,112.1,AED
+Feb-26,SP-018,Sales Rep 18,Ajman,E-commerce,599.86,649.8,92.3,AED
+Feb-26,SP-018,Sales Rep 18,Fujairah,Distributor,1055.08,1180.28,89.4,AED
+Feb-26,SP-018,Sales Rep 18,Ras Al Khaimah,E-commerce,2770.7,3357.71,82.5,AED
+Feb-26,SP-018,Sales Rep 18,Ras Al Khaimah,Retail,2740.19,2929.09,93.6,AED
+Feb-26,SP-018,Sales Rep 18,Sharjah,Project,4351.04,4388.89,99.1,AED
+Feb-26,SP-018,Sales Rep 18,Umm Al Quwain,Distributor,11538.52,10517.85,109.7,AED
+Feb-26,SP-019,Sales Rep 19,Dubai,Distributor,1621.06,2038.95,79.5,AED
+Feb-26,SP-019,Sales Rep 19,Ras Al Khaimah,Distributor,12820.56,15966.73,80.3,AED
+Feb-26,SP-019,Sales Rep 19,Umm Al Quwain,E-commerce,6205.36,6677.06,92.9,AED
+Feb-26,SP-019,Sales Rep 19,Umm Al Quwain,Project,5131.12,6236.28,82.3,AED
+Feb-26,SP-020,Sales Rep 20,Abu Dhabi,E-commerce,7311.84,6830.38,107,AED
+Feb-26,SP-020,Sales Rep 20,Abu Dhabi,Retail,2038.34,1924.36,105.9,AED
+Feb-26,SP-020,Sales Rep 20,Dubai,Distributor,3830.21,3701.39,103.5,AED
+Feb-26,SP-020,Sales Rep 20,Dubai,E-commerce,10986.85,9687.79,113.4,AED
+Feb-26,SP-021,Sales Rep 21,Abu Dhabi,Distributor,2999.16,3526.01,85.1,AED
+Feb-26,SP-021,Sales Rep 21,Ajman,E-commerce,1706.82,1752.91,97.4,AED
+Feb-26,SP-021,Sales Rep 21,Dubai,Distributor,3271.6,3195.05,102.4,AED
+Feb-26,SP-021,Sales Rep 21,Dubai,E-commerce,5332.4,5705.07,93.5,AED
+Feb-26,SP-022,Sales Rep 22,Abu Dhabi,Project,3386.47,4223.16,80.2,AED
+Feb-26,SP-022,Sales Rep 22,Ajman,Distributor,3447.52,3671.54,93.9,AED
+Feb-26,SP-022,Sales Rep 22,Ajman,Project,915.67,1058.51,86.5,AED
+Feb-26,SP-022,Sales Rep 22,Dubai,E-commerce,4177.67,4242.38,98.5,AED
+Feb-26,SP-022,Sales Rep 22,Dubai,Project,2843.64,2728.84,104.2,AED
+Feb-26,SP-022,Sales Rep 22,Dubai,Retail,5861.25,5524.13,106.1,AED
+Feb-26,SP-022,Sales Rep 22,Sharjah,Retail,4699.92,5354.4,87.8,AED
+Feb-26,SP-023,Sales Rep 23,Abu Dhabi,E-commerce,8415.69,8654.62,97.2,AED
+Feb-26,SP-023,Sales Rep 23,Abu Dhabi,Retail,6370.92,7179.92,88.7,AED
+Feb-26,SP-023,Sales Rep 23,Ajman,Retail,475.04,555.65,85.5,AED
+Feb-26,SP-023,Sales Rep 23,Dubai,Retail,23429.95,25854.68,90.6,AED
+Feb-26,SP-024,Sales Rep 24,Abu Dhabi,Distributor,13979.23,15379.06,90.9,AED
+Feb-26,SP-024,Sales Rep 24,Ajman,E-commerce,2956.64,3291.82,89.8,AED
+Feb-26,SP-024,Sales Rep 24,Ajman,Retail,3526.3,4264.05,82.7,AED
+Feb-26,SP-024,Sales Rep 24,Dubai,E-commerce,846.24,872.91,96.9,AED
+Feb-26,SP-024,Sales Rep 24,Umm Al Quwain,Distributor,2585.48,2820.38,91.7,AED
+Feb-26,SP-024,Sales Rep 24,Umm Al Quwain,Retail,1820.19,1735.28,104.9,AED
+Mar-26,SP-001,Sales Rep 01,Abu Dhabi,Distributor,2341.08,2511.05,93.2,AED
+Mar-26,SP-001,Sales Rep 01,Abu Dhabi,E-commerce,616.6,587,105,AED
+Mar-26,SP-001,Sales Rep 01,Dubai,Distributor,1206.74,1369.92,88.1,AED
+Mar-26,SP-001,Sales Rep 01,Dubai,E-commerce,5656.26,7233.43,78.2,AED
+Mar-26,SP-001,Sales Rep 01,Sharjah,Distributor,5413.5,5252.63,103.1,AED
+Mar-26,SP-001,Sales Rep 01,Sharjah,Project,6732.15,7973.53,84.4,AED
+Mar-26,SP-001,Sales Rep 01,Sharjah,Retail,3676.76,4317.42,85.2,AED
+Mar-26,SP-002,Sales Rep 02,Abu Dhabi,Project,3490.41,4378.84,79.7,AED
+Mar-26,SP-002,Sales Rep 02,Dubai,Distributor,1256.24,1436.32,87.5,AED
+Mar-26,SP-002,Sales Rep 02,Ras Al Khaimah,Distributor,12859.28,12198.72,105.4,AED
+Mar-26,SP-003,Sales Rep 03,Ajman,Distributor,5261.59,6621.6,79.5,AED
+Mar-26,SP-003,Sales Rep 03,Dubai,Distributor,2084.66,1860.78,112,AED
+Mar-26,SP-003,Sales Rep 03,Dubai,Project,3346.27,4090.96,81.8,AED
+Mar-26,SP-003,Sales Rep 03,Fujairah,Retail,6692.54,6571.57,101.8,AED
+Mar-26,SP-003,Sales Rep 03,Sharjah,Project,620.52,677.16,91.6,AED
+Mar-26,SP-004,Sales Rep 04,Abu Dhabi,Distributor,6909.9,8013.49,86.2,AED
+Mar-26,SP-004,Sales Rep 04,Abu Dhabi,E-commerce,2044.9,1967.37,103.9,AED
+Mar-26,SP-004,Sales Rep 04,Abu Dhabi,Project,2300.41,2610.27,88.1,AED
+Mar-26,SP-004,Sales Rep 04,Abu Dhabi,Retail,3620.22,3989.39,90.7,AED
+Mar-26,SP-004,Sales Rep 04,Dubai,Distributor,4113.16,4942.51,83.2,AED
+Mar-26,SP-004,Sales Rep 04,Dubai,E-commerce,1235.22,1235.46,100,AED
+Mar-26,SP-004,Sales Rep 04,Dubai,Retail,2256.33,2256.6,100,AED
+Mar-26,SP-004,Sales Rep 04,Ras Al Khaimah,Distributor,2866.78,2685.69,106.7,AED
+Mar-26,SP-005,Sales Rep 05,Dubai,Distributor,2722.02,2915.46,93.4,AED
+Mar-26,SP-005,Sales Rep 05,Dubai,E-commerce,3762.74,4236.56,88.8,AED
+Mar-26,SP-005,Sales Rep 05,Dubai,Project,13183.93,12889.37,102.3,AED
+Mar-26,SP-006,Sales Rep 06,Abu Dhabi,Retail,5588.73,6614.77,84.5,AED
+Mar-26,SP-006,Sales Rep 06,Dubai,Distributor,8494.56,8876.96,95.7,AED
+Mar-26,SP-006,Sales Rep 06,Ras Al Khaimah,Project,3016.58,3512.37,85.9,AED
+Mar-26,SP-007,Sales Rep 07,Abu Dhabi,Distributor,2001.96,1871.76,107,AED
+Mar-26,SP-007,Sales Rep 07,Abu Dhabi,Project,5854.64,5741.61,102,AED
+Mar-26,SP-007,Sales Rep 07,Ajman,Distributor,14636.6,13356.27,109.6,AED
+Mar-26,SP-007,Sales Rep 07,Dubai,Distributor,10880.83,12925.1,84.2,AED
+Mar-26,SP-007,Sales Rep 07,Dubai,Retail,17869.52,18849.65,94.8,AED
+Mar-26,SP-008,Sales Rep 08,Abu Dhabi,E-commerce,4375.74,4684.97,93.4,AED
+Mar-26,SP-008,Sales Rep 08,Abu Dhabi,Retail,5880.78,5585.15,105.3,AED
+Mar-26,SP-008,Sales Rep 08,Dubai,Project,4552.02,5862.59,77.6,AED
+Mar-26,SP-008,Sales Rep 08,Dubai,Retail,3093.89,3337.67,92.7,AED
+Mar-26,SP-008,Sales Rep 08,Fujairah,Retail,7086.48,7228.68,98,AED
+Mar-26,SP-009,Sales Rep 09,Abu Dhabi,Project,2766.65,3574.13,77.4,AED
+Mar-26,SP-009,Sales Rep 09,Abu Dhabi,Retail,11955.8,11654.68,102.6,AED
+Mar-26,SP-009,Sales Rep 09,Ajman,Distributor,9574.62,9369.37,102.2,AED
+Mar-26,SP-009,Sales Rep 09,Dubai,Retail,1403.66,1419,98.9,AED
+Mar-26,SP-009,Sales Rep 09,Fujairah,E-commerce,7562.91,6664.8,113.5,AED
+Mar-26,SP-009,Sales Rep 09,Ras Al Khaimah,Retail,2466.4,2574.87,95.8,AED
+Mar-26,SP-009,Sales Rep 09,Sharjah,Distributor,5172.76,4895.37,105.7,AED
+Mar-26,SP-010,Sales Rep 10,Abu Dhabi,Distributor,3210.33,3974.01,80.8,AED
+Mar-26,SP-010,Sales Rep 10,Ajman,Distributor,3837.3,4039.24,95,AED
+Mar-26,SP-010,Sales Rep 10,Dubai,Project,8127.95,7816.34,104,AED
+Mar-26,SP-010,Sales Rep 10,Dubai,Retail,6148.1,6107.96,100.7,AED
+Mar-26,SP-010,Sales Rep 10,Ras Al Khaimah,Distributor,6696.66,6059.29,110.5,AED
+Mar-26,SP-010,Sales Rep 10,Sharjah,Distributor,2581.75,2555.82,101,AED
+Mar-26,SP-011,Sales Rep 11,Ajman,Project,24628.56,30750.27,80.1,AED
+Mar-26,SP-011,Sales Rep 11,Umm Al Quwain,Project,979.43,899.69,108.9,AED
+Mar-26,SP-012,Sales Rep 12,Abu Dhabi,Distributor,5825.58,6101.19,95.5,AED
+Mar-26,SP-012,Sales Rep 12,Abu Dhabi,E-commerce,7538.04,7254.78,103.9,AED
+Mar-26,SP-012,Sales Rep 12,Dubai,Distributor,9879.88,12355.19,80,AED
+Mar-26,SP-012,Sales Rep 12,Ras Al Khaimah,E-commerce,2957.74,3826.37,77.3,AED
+Mar-26,SP-013,Sales Rep 13,Abu Dhabi,E-commerce,13496.2,12880.26,104.8,AED
+Mar-26,SP-013,Sales Rep 13,Dubai,Distributor,2394.6,2985.92,80.2,AED
+Mar-26,SP-013,Sales Rep 13,Dubai,Project,1764.23,1709.45,103.2,AED
+Mar-26,SP-013,Sales Rep 13,Dubai,Retail,15349.2,14611.79,105,AED
+Mar-26,SP-013,Sales Rep 13,Ras Al Khaimah,Project,14418.75,17949.49,80.3,AED
+Mar-26,SP-013,Sales Rep 13,Umm Al Quwain,Retail,1352.89,1506.81,89.8,AED
+Mar-26,SP-014,Sales Rep 14,Abu Dhabi,Distributor,3093.21,2958.4,104.6,AED
+Mar-26,SP-014,Sales Rep 14,Abu Dhabi,Retail,3495.02,3394.37,103,AED
+Mar-26,SP-014,Sales Rep 14,Dubai,Distributor,6158.53,6362.15,96.8,AED
+Mar-26,SP-014,Sales Rep 14,Sharjah,E-commerce,10358.27,9255.17,111.9,AED
+Mar-26,SP-015,Sales Rep 15,Abu Dhabi,Distributor,1228.1,1223.06,100.4,AED
+Mar-26,SP-015,Sales Rep 15,Ajman,Distributor,2931.06,3027.19,96.8,AED
+Mar-26,SP-015,Sales Rep 15,Dubai,E-commerce,14174.4,17231.38,82.3,AED
+Mar-26,SP-016,Sales Rep 16,Ajman,Distributor,3783.03,3515.27,107.6,AED
+Mar-26,SP-016,Sales Rep 16,Ajman,Retail,8345.16,10525.41,79.3,AED
+Mar-26,SP-016,Sales Rep 16,Dubai,Distributor,25784.06,29755.07,86.7,AED
+Mar-26,SP-016,Sales Rep 16,Ras Al Khaimah,Distributor,1191.7,1202.09,99.1,AED
+Mar-26,SP-017,Sales Rep 17,Abu Dhabi,Distributor,3971.14,3946.42,100.6,AED
+Mar-26,SP-017,Sales Rep 17,Dubai,Distributor,11447.68,11470.64,99.8,AED
+Mar-26,SP-017,Sales Rep 17,Dubai,Project,478.46,450.64,106.2,AED
+Mar-26,SP-018,Sales Rep 18,Abu Dhabi,Retail,841.16,767.6,109.6,AED
+Mar-26,SP-018,Sales Rep 18,Dubai,Project,5818.38,6261.85,92.9,AED
+Mar-26,SP-018,Sales Rep 18,Dubai,Retail,3078.57,3051.96,100.9,AED
+Mar-26,SP-018,Sales Rep 18,Fujairah,E-commerce,3791.19,4253.19,89.1,AED
+Mar-26,SP-018,Sales Rep 18,Fujairah,Retail,10126.38,10157.49,99.7,AED
+Mar-26,SP-018,Sales Rep 18,Ras Al Khaimah,E-commerce,16025.7,17923.21,89.4,AED
+Mar-26,SP-018,Sales Rep 18,Sharjah,Retail,3011.64,3254.92,92.5,AED
+Mar-26,SP-019,Sales Rep 19,Abu Dhabi,Distributor,1110.62,1112.07,99.9,AED
+Mar-26,SP-019,Sales Rep 19,Abu Dhabi,Project,3281.31,3942.26,83.2,AED
+Mar-26,SP-019,Sales Rep 19,Ajman,Project,18233.02,16665.75,109.4,AED
+Mar-26,SP-019,Sales Rep 19,Ajman,Retail,3102.68,3452.57,89.9,AED
+Mar-26,SP-019,Sales Rep 19,Dubai,Distributor,4958.58,5860.09,84.6,AED
+Mar-26,SP-019,Sales Rep 19,Dubai,Retail,14848.15,14186.6,104.7,AED
+Mar-26,SP-020,Sales Rep 20,Abu Dhabi,E-commerce,11761.56,13439.85,87.5,AED
+Mar-26,SP-021,Sales Rep 21,Dubai,E-commerce,32945.52,33146.72,99.4,AED
+Mar-26,SP-021,Sales Rep 21,Dubai,Retail,1283.55,1257.63,102.1,AED
+Mar-26,SP-022,Sales Rep 22,Abu Dhabi,E-commerce,5017.58,4646.57,108,AED
+Mar-26,SP-022,Sales Rep 22,Dubai,Project,3910.4,4044.04,96.7,AED
+Mar-26,SP-022,Sales Rep 22,Sharjah,Project,2727.22,2584.85,105.5,AED
+Mar-26,SP-023,Sales Rep 23,Dubai,Distributor,10484.88,9716.57,107.9,AED
+Mar-26,SP-023,Sales Rep 23,Dubai,E-commerce,3528.46,4555.44,77.5,AED
+Mar-26,SP-023,Sales Rep 23,Fujairah,E-commerce,2501.89,2630.25,95.1,AED
+Mar-26,SP-023,Sales Rep 23,Sharjah,Distributor,2586.38,3093.36,83.6,AED
+Mar-26,SP-024,Sales Rep 24,Abu Dhabi,Distributor,4682.78,5382.88,87,AED
+Mar-26,SP-024,Sales Rep 24,Abu Dhabi,E-commerce,4579.64,4364.07,104.9,AED
+Mar-26,SP-024,Sales Rep 24,Abu Dhabi,Retail,897.15,884.32,101.5,AED
+Mar-26,SP-024,Sales Rep 24,Dubai,Distributor,4583.35,4779.09,95.9,AED
+Mar-26,SP-024,Sales Rep 24,Dubai,E-commerce,18670.48,17826.09,104.7,AED
+Mar-26,SP-024,Sales Rep 24,Fujairah,E-commerce,5552.76,6276.94,88.5,AED
+Mar-26,SP-024,Sales Rep 24,Sharjah,Distributor,2446.94,2668.3,91.7,AED
+Apr-26,SP-001,Sales Rep 01,Dubai,E-commerce,4168.2,4442.08,93.8,AED
+Apr-26,SP-001,Sales Rep 01,Dubai,Retail,1206.74,1190.25,101.4,AED
+Apr-26,SP-001,Sales Rep 01,Umm Al Quwain,E-commerce,2030.7,2408.3,84.3,AED
+Apr-26,SP-002,Sales Rep 02,Abu Dhabi,Distributor,6045.16,6140.36,98.4,AED
+Apr-26,SP-002,Sales Rep 02,Abu Dhabi,Project,4360.25,5030.69,86.7,AED
+Apr-26,SP-002,Sales Rep 02,Ajman,Distributor,1013.18,1156.18,87.6,AED
+Apr-26,SP-002,Sales Rep 02,Dubai,Project,2469.97,2721.64,90.8,AED
+Apr-26,SP-002,Sales Rep 02,Dubai,Retail,9191.9,10003.12,91.9,AED
+Apr-26,SP-002,Sales Rep 02,Fujairah,Retail,9604.41,11536.46,83.3,AED
+Apr-26,SP-002,Sales Rep 02,Ras Al Khaimah,Retail,1538.54,1722.19,89.3,AED
+Apr-26,SP-002,Sales Rep 02,Sharjah,Distributor,2807.32,2609.87,107.6,AED
+Apr-26,SP-003,Sales Rep 03,Abu Dhabi,Distributor,18199.6,17849.14,102,AED
+Apr-26,SP-003,Sales Rep 03,Ajman,E-commerce,1927.72,1698.09,113.5,AED
+Apr-26,SP-003,Sales Rep 03,Dubai,E-commerce,9589.2,10310.13,93,AED
+Apr-26,SP-004,Sales Rep 04,Abu Dhabi,Retail,2771.08,3380.71,82,AED
+Apr-26,SP-004,Sales Rep 04,Ajman,E-commerce,3986.98,3945.75,101,AED
+Apr-26,SP-004,Sales Rep 04,Dubai,Distributor,8375.88,10823.82,77.4,AED
+Apr-26,SP-004,Sales Rep 04,Dubai,E-commerce,6903.12,7961.95,86.7,AED
+Apr-26,SP-004,Sales Rep 04,Dubai,Retail,10462.96,12709.5,82.3,AED
+Apr-26,SP-004,Sales Rep 04,Ras Al Khaimah,Project,917.22,892,102.8,AED
+Apr-26,SP-004,Sales Rep 04,Ras Al Khaimah,Retail,4918.03,4902.01,100.3,AED
+Apr-26,SP-005,Sales Rep 05,Dubai,E-commerce,23364.37,29229.91,79.9,AED
+Apr-26,SP-005,Sales Rep 05,Fujairah,E-commerce,6410.28,6118.72,104.8,AED
+Apr-26,SP-005,Sales Rep 05,Fujairah,Retail,1170.54,1368,85.6,AED
+Apr-26,SP-005,Sales Rep 05,Ras Al Khaimah,Distributor,1086.76,1063.43,102.2,AED
+Apr-26,SP-005,Sales Rep 05,Sharjah,Project,1915.88,1959.24,97.8,AED
+Apr-26,SP-006,Sales Rep 06,Abu Dhabi,Retail,1899.47,2042.93,93,AED
+Apr-26,SP-006,Sales Rep 06,Dubai,Distributor,2940.39,3684.99,79.8,AED
+Apr-26,SP-006,Sales Rep 06,Dubai,Project,11073.58,10542.46,105,AED
+Apr-26,SP-007,Sales Rep 07,Dubai,Distributor,4322.4,4392.42,98.4,AED
+Apr-26,SP-007,Sales Rep 07,Dubai,E-commerce,1885.08,1814.5,103.9,AED
+Apr-26,SP-007,Sales Rep 07,Sharjah,Distributor,629.7,574.29,109.6,AED
+Apr-26,SP-007,Sales Rep 07,Sharjah,E-commerce,2381.17,2819.71,84.4,AED
+Apr-26,SP-008,Sales Rep 08,Abu Dhabi,Distributor,2187.54,2009.37,108.9,AED
+Apr-26,SP-008,Sales Rep 08,Abu Dhabi,E-commerce,3537.4,3485.82,101.5,AED
+Apr-26,SP-008,Sales Rep 08,Abu Dhabi,Retail,6874.64,8878.4,77.4,AED
+Apr-26,SP-008,Sales Rep 08,Dubai,Distributor,4918.35,6195.73,79.4,AED
+Apr-26,SP-008,Sales Rep 08,Dubai,E-commerce,1953.75,1915.1,102,AED
+Apr-26,SP-008,Sales Rep 08,Ras Al Khaimah,Distributor,1632.6,1764.72,92.5,AED
+Apr-26,SP-009,Sales Rep 09,Ajman,Distributor,1757.62,2019.12,87,AED
+Apr-26,SP-009,Sales Rep 09,Fujairah,Distributor,1086.07,1332.47,81.5,AED
+Apr-26,SP-009,Sales Rep 09,Fujairah,E-commerce,963.86,1003.62,96,AED
+Apr-26,SP-009,Sales Rep 09,Ras Al Khaimah,E-commerce,4758.94,4523.64,105.2,AED
+Apr-26,SP-009,Sales Rep 09,Sharjah,E-commerce,4976.28,4808.81,103.5,AED
+Apr-26,SP-009,Sales Rep 09,Umm Al Quwain,Distributor,2291.3,2062,111.1,AED
+Apr-26,SP-010,Sales Rep 10,Dubai,Distributor,2554.15,3125.12,81.7,AED
+Apr-26,SP-010,Sales Rep 10,Ras Al Khaimah,E-commerce,5206.36,4736.88,109.9,AED
+Apr-26,SP-010,Sales Rep 10,Sharjah,Distributor,12148.72,12061.66,100.7,AED
+Apr-26,SP-010,Sales Rep 10,Umm Al Quwain,Retail,2803.21,2956.32,94.8,AED
+Apr-26,SP-011,Sales Rep 11,Abu Dhabi,Distributor,5045.24,5342.03,94.4,AED
+Apr-26,SP-011,Sales Rep 11,Dubai,Distributor,10019.4,11915.87,84.1,AED
+Apr-26,SP-011,Sales Rep 11,Umm Al Quwain,Distributor,2999.16,3382.88,88.7,AED
+Apr-26,SP-012,Sales Rep 12,Abu Dhabi,Retail,1145.01,1062.54,107.8,AED
+Apr-26,SP-012,Sales Rep 12,Dubai,E-commerce,4377.28,3900.7,112.2,AED
+Apr-26,SP-012,Sales Rep 12,Dubai,Retail,3388.68,4133.45,82,AED
+Apr-26,SP-012,Sales Rep 12,Ras Al Khaimah,E-commerce,244.67,276.45,88.5,AED
+Apr-26,SP-012,Sales Rep 12,Sharjah,Project,2017.46,2125.5,94.9,AED
+Apr-26,SP-013,Sales Rep 13,Abu Dhabi,Distributor,1588.7,1898.46,83.7,AED
+Apr-26,SP-013,Sales Rep 13,Abu Dhabi,Project,5275.4,6665.56,79.1,AED
+Apr-26,SP-013,Sales Rep 13,Dubai,Project,2152.06,2442.58,88.1,AED
+Apr-26,SP-013,Sales Rep 13,Ras Al Khaimah,Distributor,2021.46,2526.82,80,AED
+Apr-26,SP-013,Sales Rep 13,Ras Al Khaimah,Retail,1804.5,1699.4,106.2,AED
+Apr-26,SP-013,Sales Rep 13,Sharjah,Retail,1868.8,2318.22,80.6,AED
+Apr-26,SP-014,Sales Rep 14,Abu Dhabi,Project,10038.9,9103.49,110.3,AED
+Apr-26,SP-014,Sales Rep 14,Dubai,Project,582.79,736.3,79.2,AED
+Apr-26,SP-014,Sales Rep 14,Ras Al Khaimah,Distributor,1682.32,1902.78,88.4,AED
+Apr-26,SP-014,Sales Rep 14,Sharjah,Project,3346.27,3928.6,85.2,AED
+Apr-26,SP-014,Sales Rep 14,Sharjah,Retail,6226.7,5576.19,111.7,AED
+Apr-26,SP-015,Sales Rep 15,Ajman,E-commerce,11955.8,12219.18,97.8,AED
+Apr-26,SP-015,Sales Rep 15,Dubai,E-commerce,4346.38,4600.17,94.5,AED
+Apr-26,SP-015,Sales Rep 15,Fujairah,E-commerce,7403.1,9156.09,80.9,AED
+Apr-26,SP-015,Sales Rep 15,Sharjah,Distributor,3092.18,3066.91,100.8,AED
+Apr-26,SP-015,Sales Rep 15,Sharjah,Retail,11374.75,10408.81,109.3,AED
+Apr-26,SP-015,Sales Rep 15,Umm Al Quwain,Distributor,2522.62,2835.8,89,AED
+Apr-26,SP-016,Sales Rep 16,Abu Dhabi,Distributor,2126.26,1962.53,108.3,AED
+Apr-26,SP-016,Sales Rep 16,Abu Dhabi,Project,3961.26,4983.92,79.5,AED
+Apr-26,SP-016,Sales Rep 16,Abu Dhabi,Retail,7239.16,7338.6,98.6,AED
+Apr-26,SP-016,Sales Rep 16,Dubai,Distributor,6986.7,6555.57,106.6,AED
+Apr-26,SP-016,Sales Rep 16,Dubai,Retail,3530.32,4575.98,77.1,AED
+Apr-26,SP-016,Sales Rep 16,Sharjah,E-commerce,9588.24,8765.44,109.4,AED
+Apr-26,SP-017,Sales Rep 17,Abu Dhabi,Distributor,6928.25,6225.18,111.3,AED
+Apr-26,SP-017,Sales Rep 17,Abu Dhabi,E-commerce,3487.89,4402.08,79.2,AED
+Apr-26,SP-017,Sales Rep 17,Dubai,Distributor,1256.24,1507.3,83.3,AED
+Apr-26,SP-017,Sales Rep 17,Dubai,Retail,9300.6,8915.96,104.3,AED
+Apr-26,SP-017,Sales Rep 17,Sharjah,E-commerce,4089.8,5287.27,77.4,AED
+Apr-26,SP-018,Sales Rep 18,Abu Dhabi,Distributor,2829.64,2686.25,105.3,AED
+Apr-26,SP-018,Sales Rep 18,Abu Dhabi,Retail,3872.74,4918.03,78.7,AED
+Apr-26,SP-018,Sales Rep 18,Dubai,Distributor,2056.58,2346.17,87.7,AED
+Apr-26,SP-018,Sales Rep 18,Dubai,E-commerce,929.2,979.9,94.8,AED
+Apr-26,SP-018,Sales Rep 18,Sharjah,Distributor,10038.81,13029.5,77,AED
+Apr-26,SP-019,Sales Rep 19,Abu Dhabi,Distributor,1110.62,1378.53,80.6,AED
+Apr-26,SP-019,Sales Rep 19,Dubai,Distributor,818.76,1051.29,77.9,AED
+Apr-26,SP-019,Sales Rep 19,Dubai,E-commerce,2927.32,3361.52,87.1,AED
+Apr-26,SP-019,Sales Rep 19,Fujairah,Distributor,2804.45,2600.8,107.8,AED
+Apr-26,SP-020,Sales Rep 20,Fujairah,E-commerce,886.75,844.64,105,AED
+Apr-26,SP-020,Sales Rep 20,Fujairah,Retail,13852.12,15414.05,89.9,AED
+Apr-26,SP-021,Sales Rep 21,Abu Dhabi,E-commerce,629.7,789.14,79.8,AED
+Apr-26,SP-021,Sales Rep 21,Abu Dhabi,Retail,924.54,916.21,100.9,AED
+Apr-26,SP-021,Sales Rep 21,Dubai,Retail,683.82,803.38,85.1,AED
+Apr-26,SP-021,Sales Rep 21,Sharjah,Project,2806.78,3115.97,90.1,AED
+Apr-26,SP-022,Sales Rep 22,Abu Dhabi,Distributor,9099.8,8546.75,106.5,AED
+Apr-26,SP-022,Sales Rep 22,Abu Dhabi,E-commerce,3701.55,3314.4,111.7,AED
+Apr-26,SP-022,Sales Rep 22,Dubai,Retail,822.47,883.4,93.1,AED
+Apr-26,SP-023,Sales Rep 23,Sharjah,Distributor,2190.32,2290.88,95.6,AED
+Apr-26,SP-024,Sales Rep 24,Ajman,Retail,2647.37,2753.01,96.2,AED
+Apr-26,SP-024,Sales Rep 24,Dubai,Distributor,4302.59,4878.68,88.2,AED
+Apr-26,SP-024,Sales Rep 24,Dubai,Retail,8945.49,10263.99,87.2,AED
+Apr-26,SP-024,Sales Rep 24,Umm Al Quwain,Distributor,6622.42,8511.51,77.8,AED
+Apr-26,SP-024,Sales Rep 24,Umm Al Quwain,Retail,15498.96,16928.07,91.6,AED
+May-26,SP-001,Sales Rep 01,Dubai,Retail,516.35,511.05,101,AED
+May-26,SP-002,Sales Rep 02,Abu Dhabi,Retail,2670.81,2386.68,111.9,AED
+May-26,SP-002,Sales Rep 02,Dubai,Project,683.82,619.47,110.4,AED
+May-26,SP-002,Sales Rep 02,Sharjah,Distributor,2446.94,2222.63,110.1,AED
+May-26,SP-002,Sales Rep 02,Sharjah,Project,4730.46,4331.24,109.2,AED
+May-26,SP-002,Sales Rep 02,Sharjah,Retail,815.55,1004.78,81.2,AED
+May-26,SP-003,Sales Rep 03,Abu Dhabi,Retail,1965.65,1842.39,106.7,AED
+May-26,SP-003,Sales Rep 03,Ajman,Retail,5193.32,5425.71,95.7,AED
+May-26,SP-003,Sales Rep 03,Dubai,Distributor,5178.92,5953.11,87,AED
+May-26,SP-003,Sales Rep 03,Dubai,Project,7960.8,7750.57,102.7,AED
+May-26,SP-003,Sales Rep 03,Dubai,Retail,11879.21,12890.15,92.2,AED
+May-26,SP-003,Sales Rep 03,Ras Al Khaimah,Distributor,4907.6,4827.17,101.7,AED
+May-26,SP-004,Sales Rep 04,Abu Dhabi,Project,15795.15,19498.4,81,AED
+May-26,SP-004,Sales Rep 04,Abu Dhabi,Retail,1430.66,1810.2,79,AED
+May-26,SP-004,Sales Rep 04,Dubai,Distributor,2807.32,2550.3,110.1,AED
+May-26,SP-004,Sales Rep 04,Dubai,E-commerce,1862.25,2405.09,77.4,AED
+May-26,SP-004,Sales Rep 04,Dubai,Project,917.22,1030.13,89,AED
+May-26,SP-004,Sales Rep 04,Ras Al Khaimah,Retail,2123.64,2020.13,105.1,AED
+May-26,SP-005,Sales Rep 05,Abu Dhabi,Distributor,8818.02,10369.51,85,AED
+May-26,SP-005,Sales Rep 05,Dubai,E-commerce,2054.99,2536.03,81,AED
+May-26,SP-006,Sales Rep 06,Abu Dhabi,Distributor,10439.58,12430.87,84,AED
+May-26,SP-006,Sales Rep 06,Ajman,Distributor,5463.9,6434.56,84.9,AED
+May-26,SP-006,Sales Rep 06,Dubai,Distributor,21593.92,24440.89,88.4,AED
+May-26,SP-006,Sales Rep 06,Dubai,Retail,11171.32,11974.78,93.3,AED
+May-26,SP-007,Sales Rep 07,Abu Dhabi,Distributor,2024.36,2056.63,98.4,AED
+May-26,SP-007,Sales Rep 07,Abu Dhabi,Retail,7043.96,7590.75,92.8,AED
+May-26,SP-007,Sales Rep 07,Dubai,Distributor,1871.11,1989.86,94,AED
+May-26,SP-007,Sales Rep 07,Dubai,Retail,1320.42,1658.53,79.6,AED
+May-26,SP-007,Sales Rep 07,Umm Al Quwain,E-commerce,1706.82,2145.51,79.6,AED
+May-26,SP-008,Sales Rep 08,Abu Dhabi,Distributor,9916.39,11651.54,85.1,AED
+May-26,SP-008,Sales Rep 08,Dubai,Retail,1940.38,2203.69,88.1,AED
+May-26,SP-009,Sales Rep 09,Abu Dhabi,Distributor,2495.91,2375.07,105.1,AED
+May-26,SP-009,Sales Rep 09,Ajman,Retail,1820.19,1777.31,102.4,AED
+May-26,SP-009,Sales Rep 09,Dubai,E-commerce,510.83,522.48,97.8,AED
+May-26,SP-009,Sales Rep 09,Dubai,Retail,16025.7,17460.69,91.8,AED
+May-26,SP-010,Sales Rep 10,Abu Dhabi,Retail,3528.26,3956.62,89.2,AED
+May-26,SP-010,Sales Rep 10,Dubai,Distributor,3598.22,4163.98,86.4,AED
+May-26,SP-010,Sales Rep 10,Sharjah,E-commerce,2447.15,2771.01,88.3,AED
+May-26,SP-010,Sales Rep 10,Sharjah,Project,1723.7,1903.91,90.5,AED
+May-26,SP-011,Sales Rep 11,Abu Dhabi,Retail,5825.58,7161.75,81.3,AED
+May-26,SP-011,Sales Rep 11,Fujairah,E-commerce,11326.65,11822.53,95.8,AED
+May-26,SP-011,Sales Rep 11,Fujairah,Project,1817.44,1931.05,94.1,AED
+May-26,SP-011,Sales Rep 11,Sharjah,Distributor,2363.73,2545.74,92.9,AED
+May-26,SP-012,Sales Rep 12,Abu Dhabi,Distributor,10364.85,12254.92,84.6,AED
+May-26,SP-012,Sales Rep 12,Dubai,Distributor,3331.4,3071.14,108.5,AED
+May-26,SP-012,Sales Rep 12,Dubai,Retail,21035.6,21771.18,96.6,AED
+May-26,SP-012,Sales Rep 12,Sharjah,Distributor,12331.15,11982.62,102.9,AED
+May-26,SP-012,Sales Rep 12,Sharjah,Retail,1378.94,1371.34,100.6,AED
+May-26,SP-013,Sales Rep 13,Abu Dhabi,Retail,4052.8,4711.44,86,AED
+May-26,SP-013,Sales Rep 13,Dubai,Distributor,6786.84,6267.09,108.3,AED
+May-26,SP-013,Sales Rep 13,Dubai,Retail,7451.64,6571.34,113.4,AED
+May-26,SP-013,Sales Rep 13,Ras Al Khaimah,Retail,2508.48,2503.24,100.2,AED
+May-26,SP-014,Sales Rep 14,Abu Dhabi,Distributor,16390.95,20254.78,80.9,AED
+May-26,SP-014,Sales Rep 14,Abu Dhabi,E-commerce,4512.66,5051.09,89.3,AED
+May-26,SP-014,Sales Rep 14,Abu Dhabi,Project,11445.45,14760.07,77.5,AED
+May-26,SP-014,Sales Rep 14,Dubai,Distributor,11651.16,11921.7,97.7,AED
+May-26,SP-014,Sales Rep 14,Ras Al Khaimah,E-commerce,5066.28,6178.66,82,AED
+May-26,SP-014,Sales Rep 14,Sharjah,Project,5733.56,6832.52,83.9,AED
+May-26,SP-014,Sales Rep 14,Sharjah,Retail,13545.88,16896.05,80.2,AED
+May-26,SP-015,Sales Rep 15,Abu Dhabi,E-commerce,3205.14,3534.98,90.7,AED
+May-26,SP-015,Sales Rep 15,Abu Dhabi,Project,2806.78,3374.73,83.2,AED
+May-26,SP-015,Sales Rep 15,Abu Dhabi,Retail,8378.07,9598.95,87.3,AED
+May-26,SP-015,Sales Rep 15,Ajman,Distributor,999.82,1139.76,87.7,AED
+May-26,SP-015,Sales Rep 15,Ajman,Project,1268.62,1629.93,77.8,AED
+May-26,SP-015,Sales Rep 15,Ajman,Retail,5213.92,5520.11,94.5,AED
+May-26,SP-015,Sales Rep 15,Dubai,Distributor,19729.36,17486.78,112.8,AED
+May-26,SP-015,Sales Rep 15,Fujairah,E-commerce,8540.68,9730.47,87.8,AED
+May-26,SP-015,Sales Rep 15,Ras Al Khaimah,E-commerce,1668.26,1616.25,103.2,AED
+May-26,SP-015,Sales Rep 15,Sharjah,Distributor,1508.29,1521.94,99.1,AED
+May-26,SP-016,Sales Rep 16,Abu Dhabi,Retail,679.56,731.59,92.9,AED
+May-26,SP-016,Sales Rep 16,Ajman,Project,5396.34,6827.69,79,AED
+May-26,SP-016,Sales Rep 16,Ras Al Khaimah,Distributor,7037.79,6243.77,112.7,AED
+May-26,SP-016,Sales Rep 16,Sharjah,Distributor,2275.29,2466.85,92.2,AED
+May-26,SP-016,Sales Rep 16,Sharjah,E-commerce,3376.82,4170.4,81,AED
+May-26,SP-016,Sales Rep 16,Umm Al Quwain,Project,3912.32,4752.78,82.3,AED
+May-26,SP-017,Sales Rep 17,Abu Dhabi,E-commerce,2653.05,2431.71,109.1,AED
+May-26,SP-017,Sales Rep 17,Fujairah,Project,2381.17,2184.04,109,AED
+May-26,SP-017,Sales Rep 17,Sharjah,Retail,4853.66,4864.36,99.8,AED
+May-26,SP-018,Sales Rep 18,Abu Dhabi,Retail,3878.22,4047.14,95.8,AED
+May-26,SP-019,Sales Rep 19,Dubai,E-commerce,4455.52,5162.08,86.3,AED
+May-26,SP-019,Sales Rep 19,Dubai,Project,5971.58,6207.28,96.2,AED
+May-26,SP-019,Sales Rep 19,Ras Al Khaimah,Distributor,1110.62,1368.45,81.2,AED
+May-26,SP-019,Sales Rep 19,Sharjah,Project,717.39,717.39,100,AED
+May-26,SP-020,Sales Rep 20,Ajman,Distributor,1256.72,1160.69,108.3,AED
+May-26,SP-020,Sales Rep 20,Ajman,Retail,2644.65,2353.22,112.4,AED
+May-26,SP-020,Sales Rep 20,Dubai,Distributor,2097.06,2536.86,82.7,AED
+May-26,SP-020,Sales Rep 20,Dubai,E-commerce,8160.97,10110.91,80.7,AED
+May-26,SP-020,Sales Rep 20,Sharjah,Distributor,8655.74,8872.11,97.6,AED
+May-26,SP-020,Sales Rep 20,Sharjah,Retail,2738.78,2747.61,99.7,AED
+May-26,SP-021,Sales Rep 21,Abu Dhabi,Project,822.47,897.08,91.7,AED
+May-26,SP-021,Sales Rep 21,Dubai,E-commerce,13386.97,17305.61,77.4,AED
+May-26,SP-021,Sales Rep 21,Dubai,Retail,9448.18,10721.31,88.1,AED
+May-26,SP-021,Sales Rep 21,Fujairah,Distributor,4294.92,4201.87,102.2,AED
+May-26,SP-022,Sales Rep 22,Dubai,Distributor,20353.92,21376.04,95.2,AED
+May-26,SP-022,Sales Rep 22,Dubai,Project,5026.88,4931.21,101.9,AED
+May-26,SP-022,Sales Rep 22,Sharjah,E-commerce,7118.28,6734.89,105.7,AED
+May-26,SP-022,Sales Rep 22,Sharjah,Retail,14537.46,14480.71,100.4,AED
+May-26,SP-023,Sales Rep 23,Dubai,E-commerce,2917.16,2866.26,101.8,AED
+May-26,SP-023,Sales Rep 23,Fujairah,Distributor,9862.7,11880.71,83,AED
+May-26,SP-023,Sales Rep 23,Sharjah,Distributor,863.72,1037.15,83.3,AED
+May-26,SP-024,Sales Rep 24,Dubai,Distributor,2142.4,2735.82,78.3,AED
+May-26,SP-024,Sales Rep 24,Dubai,E-commerce,2323.83,2367.88,98.1,AED
+May-26,SP-024,Sales Rep 24,Fujairah,Retail,1408.88,1726.78,81.6,AED
+Jun-26,SP-001,Sales Rep 01,Abu Dhabi,E-commerce,5323,6300.03,84.5,AED
+Jun-26,SP-001,Sales Rep 01,Abu Dhabi,Project,2639.26,2785.18,94.8,AED
+Jun-26,SP-001,Sales Rep 01,Abu Dhabi,Retail,5606.42,6539.09,85.7,AED
+Jun-26,SP-001,Sales Rep 01,Dubai,Distributor,16657,17194.34,96.9,AED
+Jun-26,SP-001,Sales Rep 01,Dubai,E-commerce,2433.24,2932.32,83,AED
+Jun-26,SP-001,Sales Rep 01,Ras Al Khaimah,Distributor,2467.41,2646.73,93.2,AED
+Jun-26,SP-002,Sales Rep 02,Abu Dhabi,Retail,2270.89,2211.56,102.7,AED
+Jun-26,SP-002,Sales Rep 02,Dubai,Project,2544.24,3174.46,80.1,AED
+Jun-26,SP-003,Sales Rep 03,Abu Dhabi,Distributor,2173.19,2142.42,101.4,AED
+Jun-26,SP-003,Sales Rep 03,Dubai,Distributor,938.79,1146.46,81.9,AED
+Jun-26,SP-003,Sales Rep 03,Umm Al Quwain,E-commerce,5172.76,6287.69,82.3,AED
+Jun-26,SP-004,Sales Rep 04,Abu Dhabi,E-commerce,4541.78,4669.41,97.3,AED
+Jun-26,SP-004,Sales Rep 04,Dubai,Distributor,5020.4,6358.86,79,AED
+Jun-26,SP-004,Sales Rep 04,Dubai,E-commerce,6962.9,6579.79,105.8,AED
+Jun-26,SP-004,Sales Rep 04,Dubai,Retail,6752.15,6157.56,109.7,AED
+Jun-26,SP-005,Sales Rep 05,Abu Dhabi,Retail,4512.66,4294.35,105.1,AED
+Jun-26,SP-005,Sales Rep 05,Dubai,Distributor,6824.14,6953.81,98.1,AED
+Jun-26,SP-005,Sales Rep 05,Dubai,Project,4662.4,5704.27,81.7,AED
+Jun-26,SP-005,Sales Rep 05,Dubai,Retail,4487.86,4987.54,90,AED
+Jun-26,SP-005,Sales Rep 05,Sharjah,Retail,9476.65,9495.46,99.8,AED
+Jun-26,SP-006,Sales Rep 06,Abu Dhabi,Distributor,464.6,498.21,93.3,AED
+Jun-26,SP-006,Sales Rep 06,Dubai,Distributor,1248.94,1409.91,88.6,AED
+Jun-26,SP-006,Sales Rep 06,Dubai,E-commerce,2368.13,2720.73,87,AED
+Jun-26,SP-006,Sales Rep 06,Ras Al Khaimah,Distributor,1803.44,1649.36,109.3,AED
+Jun-26,SP-007,Sales Rep 07,Dubai,Distributor,13604.66,14782.08,92,AED
+Jun-26,SP-007,Sales Rep 07,Dubai,Retail,2456.2,2496.34,98.4,AED
+Jun-26,SP-007,Sales Rep 07,Fujairah,Distributor,6843.28,6510.4,105.1,AED
+Jun-26,SP-007,Sales Rep 07,Sharjah,Distributor,17407.25,16472.05,105.7,AED
+Jun-26,SP-008,Sales Rep 08,Abu Dhabi,Distributor,4366.05,4722.86,92.4,AED
+Jun-26,SP-008,Sales Rep 08,Dubai,Distributor,14140.65,16907.07,83.6,AED
+Jun-26,SP-008,Sales Rep 08,Dubai,E-commerce,4668.39,5888.09,79.3,AED
+Jun-26,SP-008,Sales Rep 08,Sharjah,E-commerce,3843.88,4385.44,87.7,AED
+Jun-26,SP-009,Sales Rep 09,Abu Dhabi,Distributor,36930.55,41225.4,89.6,AED
+Jun-26,SP-009,Sales Rep 09,Dubai,Retail,14576.65,17485.13,83.4,AED
+Jun-26,SP-009,Sales Rep 09,Sharjah,E-commerce,2705.78,3508.5,77.1,AED
+Jun-26,SP-010,Sales Rep 10,Abu Dhabi,Retail,4109.98,4182.55,98.3,AED
+Jun-26,SP-010,Sales Rep 10,Dubai,Distributor,815.55,773.21,105.5,AED
+Jun-26,SP-010,Sales Rep 10,Dubai,E-commerce,1799.51,2178.03,82.6,AED
+Jun-26,SP-010,Sales Rep 10,Dubai,Retail,5963.66,6243.42,95.5,AED
+Jun-26,SP-010,Sales Rep 10,Fujairah,Project,2910.94,2873.14,101.3,AED
+Jun-26,SP-010,Sales Rep 10,Sharjah,Distributor,1909.38,2380.69,80.2,AED
+Jun-26,SP-011,Sales Rep 11,Abu Dhabi,Retail,2319.57,2966.93,78.2,AED
+Jun-26,SP-011,Sales Rep 11,Sharjah,Distributor,2304.16,2573.22,89.5,AED
+Jun-26,SP-012,Sales Rep 12,Abu Dhabi,E-commerce,2544.24,2295.28,110.8,AED
+Jun-26,SP-012,Sales Rep 12,Abu Dhabi,Retail,2345.93,2123.75,110.5,AED
+Jun-26,SP-012,Sales Rep 12,Ajman,Distributor,7403.1,7211.43,102.7,AED
+Jun-26,SP-012,Sales Rep 12,Dubai,Distributor,797.1,874.53,91.1,AED
+Jun-26,SP-012,Sales Rep 12,Sharjah,E-commerce,10982,10905.85,100.7,AED
+Jun-26,SP-012,Sales Rep 12,Sharjah,Retail,2391.3,2543.9,94,AED
+Jun-26,SP-012,Sales Rep 12,Umm Al Quwain,Distributor,610.81,552.61,110.5,AED
+Jun-26,SP-013,Sales Rep 13,Abu Dhabi,E-commerce,6187.41,6126.38,101,AED
+Jun-26,SP-013,Sales Rep 13,Ajman,E-commerce,1312.72,1204.64,109,AED
+Jun-26,SP-013,Sales Rep 13,Dubai,Distributor,4252.18,4760.52,89.3,AED
+Jun-26,SP-013,Sales Rep 13,Ras Al Khaimah,Retail,2627.16,2402.54,109.3,AED
+Jun-26,SP-014,Sales Rep 14,Dubai,Distributor,7054.92,6590.28,107.1,AED
+Jun-26,SP-014,Sales Rep 14,Dubai,Project,4530.66,4260.05,106.4,AED
+Jun-26,SP-014,Sales Rep 14,Sharjah,Distributor,3383.46,3779.25,89.5,AED
+Jun-26,SP-015,Sales Rep 15,Abu Dhabi,Project,881.3,893.95,98.6,AED
+Jun-26,SP-015,Sales Rep 15,Dubai,Distributor,2276.01,2852.65,79.8,AED
+Jun-26,SP-015,Sales Rep 15,Ras Al Khaimah,E-commerce,614.7,598.09,102.8,AED
+Jun-26,SP-015,Sales Rep 15,Ras Al Khaimah,Retail,2845.75,3334.61,85.3,AED
+Jun-26,SP-015,Sales Rep 15,Sharjah,E-commerce,5278.52,5400.44,97.7,AED
+Jun-26,SP-016,Sales Rep 16,Abu Dhabi,Distributor,9025.32,10622.89,85,AED
+Jun-26,SP-016,Sales Rep 16,Ajman,E-commerce,1797.56,1734.14,103.7,AED
+Jun-26,SP-016,Sales Rep 16,Ajman,Retail,2173.19,2771.83,78.4,AED
+Jun-26,SP-016,Sales Rep 16,Dubai,Distributor,10334.03,12873.24,80.3,AED
+Jun-26,SP-016,Sales Rep 16,Ras Al Khaimah,Distributor,4730.46,4908.08,96.4,AED
+Jun-26,SP-017,Sales Rep 17,Abu Dhabi,Retail,6750.92,6643.02,101.6,AED
+Jun-26,SP-017,Sales Rep 17,Ajman,Project,7361.4,6975.89,105.5,AED
+Jun-26,SP-017,Sales Rep 17,Dubai,Distributor,10960.76,10954.34,100.1,AED
+Jun-26,SP-017,Sales Rep 17,Dubai,E-commerce,1947.55,1771.37,109.9,AED
+Jun-26,SP-017,Sales Rep 17,Dubai,Project,5881.55,5498.97,107,AED
+Jun-26,SP-017,Sales Rep 17,Sharjah,Distributor,18359.44,19505.84,94.1,AED
+Jun-26,SP-018,Sales Rep 18,Dubai,E-commerce,2931.06,2785.63,105.2,AED
+Jun-26,SP-018,Sales Rep 18,Sharjah,Distributor,6343.2,6304.32,100.6,AED
+Jun-26,SP-018,Sales Rep 18,Umm Al Quwain,Project,2910.94,3186.52,91.4,AED
+Jun-26,SP-019,Sales Rep 19,Dubai,Distributor,5958.5,5595.68,106.5,AED
+Jun-26,SP-019,Sales Rep 19,Dubai,Retail,10818.16,11327.76,95.5,AED
+Jun-26,SP-019,Sales Rep 19,Ras Al Khaimah,Retail,6622.42,6512.15,101.7,AED
+Jun-26,SP-019,Sales Rep 19,Umm Al Quwain,Distributor,1385.65,1372.7,100.9,AED
+Jun-26,SP-020,Sales Rep 20,Abu Dhabi,Project,5733.56,6027.11,95.1,AED
+Jun-26,SP-020,Sales Rep 20,Ajman,E-commerce,5003.78,4548.23,110,AED
+Jun-26,SP-020,Sales Rep 20,Dubai,E-commerce,1655.19,1872.85,88.4,AED
+Jun-26,SP-020,Sales Rep 20,Dubai,Project,566.73,623.82,90.8,AED
+Jun-26,SP-020,Sales Rep 20,Ras Al Khaimah,Retail,668.79,641.58,104.2,AED
+Jun-26,SP-021,Sales Rep 21,Ajman,Distributor,3638.07,3421.41,106.3,AED
+Jun-26,SP-021,Sales Rep 21,Dubai,E-commerce,527.54,504.02,104.7,AED
+Jun-26,SP-021,Sales Rep 21,Dubai,Project,14487.87,15076.18,96.1,AED
+Jun-26,SP-021,Sales Rep 21,Dubai,Retail,956.92,982.49,97.4,AED
+Jun-26,SP-021,Sales Rep 21,Sharjah,Retail,1696.71,1922.98,88.2,AED
+Jun-26,SP-022,Sales Rep 22,Abu Dhabi,Distributor,2453.8,3015.12,81.4,AED
+Jun-26,SP-022,Sales Rep 22,Dubai,Distributor,12764.58,14765.87,86.4,AED
+Jun-26,SP-022,Sales Rep 22,Dubai,Retail,3108.99,3638.91,85.4,AED
+Jun-26,SP-022,Sales Rep 22,Sharjah,Distributor,668.62,599.92,111.5,AED
+Jun-26,SP-022,Sales Rep 22,Umm Al Quwain,Project,1036.21,956.43,108.3,AED
+Jun-26,SP-023,Sales Rep 23,Abu Dhabi,Distributor,3193.02,4089.84,78.1,AED
+Jun-26,SP-023,Sales Rep 23,Ajman,Distributor,5976.28,5424.68,110.2,AED
+Jun-26,SP-023,Sales Rep 23,Ajman,E-commerce,8195.85,7505.04,109.2,AED
+Jun-26,SP-023,Sales Rep 23,Ajman,Project,2038.34,2550.8,79.9,AED
+Jun-26,SP-023,Sales Rep 23,Ras Al Khaimah,Distributor,18208.08,18964.24,96,AED
+Jun-26,SP-024,Sales Rep 24,Abu Dhabi,Retail,5534.12,7176.65,77.1,AED
+Jun-26,SP-024,Sales Rep 24,Ajman,Distributor,21157.2,20416.27,103.6,AED
+Jun-26,SP-024,Sales Rep 24,Dubai,Distributor,19639.35,24114.65,81.4,AED
+Jul-26,SP-001,Sales Rep 01,Dubai,Distributor,9333.4,11362.65,82.1,AED
+Jul-26,SP-001,Sales Rep 01,Dubai,Retail,14386.43,14058.29,102.3,AED
+Jul-26,SP-001,Sales Rep 01,Sharjah,Distributor,9616.86,10500.97,91.6,AED
+Jul-26,SP-001,Sales Rep 01,Sharjah,Retail,3361.07,3485.28,96.4,AED
+Jul-26,SP-002,Sales Rep 02,Ajman,E-commerce,2199.18,2195.17,100.2,AED
+Jul-26,SP-002,Sales Rep 02,Dubai,Retail,4232.76,4665.51,90.7,AED
+Jul-26,SP-002,Sales Rep 02,Sharjah,Distributor,775.67,780.77,99.3,AED
+Jul-26,SP-003,Sales Rep 03,Abu Dhabi,Retail,12163.9,12848.1,94.7,AED
+Jul-26,SP-003,Sales Rep 03,Dubai,Retail,17016.07,20722.56,82.1,AED
+Jul-26,SP-004,Sales Rep 04,Abu Dhabi,Retail,1316.2,1395.9,94.3,AED
+Jul-26,SP-004,Sales Rep 04,Ajman,Distributor,28348.8,32864.41,86.3,AED
+Jul-26,SP-004,Sales Rep 04,Ajman,Retail,31440.1,36606.75,85.9,AED
+Jul-26,SP-004,Sales Rep 04,Fujairah,Retail,7430.6,8506.5,87.4,AED
+Jul-26,SP-005,Sales Rep 05,Fujairah,Distributor,610.81,773.02,79,AED
+Jul-26,SP-005,Sales Rep 05,Sharjah,E-commerce,2084.66,1910.82,109.1,AED
+Jul-26,SP-006,Sales Rep 06,Abu Dhabi,Project,3762.74,4055.91,92.8,AED
+Jul-26,SP-006,Sales Rep 06,Dubai,Distributor,1764.23,1962.52,89.9,AED
+Jul-26,SP-007,Sales Rep 07,Abu Dhabi,Distributor,2586.38,2328.46,111.1,AED
+Jul-26,SP-007,Sales Rep 07,Sharjah,Retail,2056.58,1946.56,105.7,AED
+Jul-26,SP-008,Sales Rep 08,Ajman,Retail,1706.82,2153.28,79.3,AED
+Jul-26,SP-008,Sales Rep 08,Dubai,Retail,6232.12,5566.49,112,AED
+Jul-26,SP-008,Sales Rep 08,Fujairah,E-commerce,4798.54,4707,101.9,AED
+Jul-26,SP-009,Sales Rep 09,Abu Dhabi,Distributor,271.85,286.67,94.8,AED
+Jul-26,SP-009,Sales Rep 09,Abu Dhabi,Project,9012.4,10674.68,84.4,AED
+Jul-26,SP-009,Sales Rep 09,Ajman,Distributor,3936.9,4660.29,84.5,AED
+Jul-26,SP-009,Sales Rep 09,Dubai,Distributor,1556.13,1639.45,94.9,AED
+Jul-26,SP-009,Sales Rep 09,Fujairah,Distributor,6060.5,7724.76,78.5,AED
+Jul-26,SP-009,Sales Rep 09,Sharjah,E-commerce,6551.1,7919.7,82.7,AED
+Jul-26,SP-010,Sales Rep 10,Abu Dhabi,Distributor,2469.97,2645.5,93.4,AED
+Jul-26,SP-010,Sales Rep 10,Abu Dhabi,Project,10111.74,12522.29,80.7,AED
+Jul-26,SP-010,Sales Rep 10,Dubai,Distributor,2478.07,2536.72,97.7,AED
+Jul-26,SP-010,Sales Rep 10,Sharjah,Distributor,2705.78,3465.39,78.1,AED
+Jul-26,SP-011,Sales Rep 11,Dubai,E-commerce,14069.57,14611.81,96.3,AED
+Jul-26,SP-011,Sales Rep 11,Dubai,Project,2360.32,2431.07,97.1,AED
+Jul-26,SP-011,Sales Rep 11,Ras Al Khaimah,Distributor,3880.76,3902.08,99.5,AED
+Jul-26,SP-011,Sales Rep 11,Sharjah,E-commerce,3701.55,4217.33,87.8,AED
+Jul-26,SP-011,Sales Rep 11,Umm Al Quwain,Distributor,4893.88,4426.18,110.6,AED
+Jul-26,SP-012,Sales Rep 12,Abu Dhabi,Distributor,957.94,943.65,101.5,AED
+Jul-26,SP-012,Sales Rep 12,Abu Dhabi,Project,616.6,791.93,77.9,AED
+Jul-26,SP-012,Sales Rep 12,Dubai,Distributor,1245.87,1154.36,107.9,AED
+Jul-26,SP-012,Sales Rep 12,Dubai,Retail,6402.94,6524.25,98.1,AED
+Jul-26,SP-012,Sales Rep 12,Sharjah,Retail,2582.24,3206.02,80.5,AED
+Jul-26,SP-013,Sales Rep 13,Ajman,Distributor,721.81,711.02,101.5,AED
+Jul-26,SP-013,Sales Rep 13,Dubai,Distributor,16823.64,17336.02,97,AED
+Jul-26,SP-013,Sales Rep 13,Dubai,E-commerce,3503.09,4170.12,84,AED
+Jul-26,SP-013,Sales Rep 13,Dubai,Retail,2820.52,2613.6,107.9,AED
+Jul-26,SP-013,Sales Rep 13,Fujairah,E-commerce,2265.33,2851.44,79.4,AED
+Jul-26,SP-013,Sales Rep 13,Ras Al Khaimah,Retail,1923.65,1805.69,106.5,AED
+Jul-26,SP-013,Sales Rep 13,Sharjah,Project,2340.7,2673.52,87.6,AED
+Jul-26,SP-013,Sales Rep 13,Umm Al Quwain,Distributor,5613.33,6293.46,89.2,AED
+Jul-26,SP-014,Sales Rep 14,Abu Dhabi,E-commerce,1137.88,1178.86,96.5,AED
+Jul-26,SP-014,Sales Rep 14,Dubai,E-commerce,19688.4,19269.36,102.2,AED
+Jul-26,SP-014,Sales Rep 14,Ras Al Khaimah,E-commerce,4250.44,3828.43,111,AED
+Jul-26,SP-015,Sales Rep 15,Abu Dhabi,Distributor,5769.26,6575.07,87.7,AED
+Jul-26,SP-015,Sales Rep 15,Abu Dhabi,Project,8134.86,9724.94,83.6,AED
+Jul-26,SP-015,Sales Rep 15,Dubai,E-commerce,7670.12,7368.68,104.1,AED
+Jul-26,SP-015,Sales Rep 15,Ras Al Khaimah,Distributor,1571.69,1547.78,101.5,AED
+Jul-26,SP-015,Sales Rep 15,Ras Al Khaimah,E-commerce,16062.24,18538.66,86.6,AED
+Jul-26,SP-015,Sales Rep 15,Sharjah,E-commerce,9186.84,11475.16,80.1,AED
+Jul-26,SP-016,Sales Rep 16,Abu Dhabi,Distributor,7464.42,7213.81,103.5,AED
+Jul-26,SP-016,Sales Rep 16,Dubai,Project,734.01,855.17,85.8,AED
+Jul-26,SP-016,Sales Rep 16,Fujairah,Project,5888.92,7614.53,77.3,AED
+Jul-26,SP-016,Sales Rep 16,Sharjah,E-commerce,7525.48,7606.43,98.9,AED
+Jul-26,SP-017,Sales Rep 17,Abu Dhabi,Retail,1380.44,1594.44,86.6,AED
+Jul-26,SP-017,Sales Rep 17,Dubai,E-commerce,3784.19,3830.58,98.8,AED
+Jul-26,SP-017,Sales Rep 17,Dubai,Project,5464.95,6523.07,83.8,AED
+Jul-26,SP-017,Sales Rep 17,Ras Al Khaimah,E-commerce,2155.98,1923.06,112.1,AED
+Jul-26,SP-017,Sales Rep 17,Ras Al Khaimah,Retail,9536.95,8483.99,112.4,AED
+Jul-26,SP-018,Sales Rep 18,Abu Dhabi,Project,11067.55,11489.63,96.3,AED
+Jul-26,SP-018,Sales Rep 18,Abu Dhabi,Retail,1320.42,1171.6,112.7,AED
+Jul-26,SP-018,Sales Rep 18,Ajman,Distributor,934.62,876.88,106.6,AED
+Jul-26,SP-018,Sales Rep 18,Dubai,Project,3260.28,3958.53,82.4,AED
+Jul-26,SP-018,Sales Rep 18,Fujairah,Distributor,12186.4,10796.74,112.9,AED
+Jul-26,SP-018,Sales Rep 18,Sharjah,E-commerce,11011.98,11725.63,93.9,AED
+Jul-26,SP-019,Sales Rep 19,Abu Dhabi,Distributor,9587.65,11325.57,84.7,AED
+Jul-26,SP-019,Sales Rep 19,Dubai,Project,2265.33,2297.79,98.6,AED
+Jul-26,SP-019,Sales Rep 19,Dubai,Retail,16025.7,20827.18,76.9,AED
+Jul-26,SP-019,Sales Rep 19,Fujairah,Distributor,12368.72,14761.66,83.8,AED
+Jul-26,SP-019,Sales Rep 19,Sharjah,Retail,1042.3,1047.22,99.5,AED
+Jul-26,SP-020,Sales Rep 20,Ajman,Retail,5134.2,6275.46,81.8,AED
+Jul-26,SP-020,Sales Rep 20,Dubai,Distributor,5152.55,5567.61,92.5,AED
+Jul-26,SP-020,Sales Rep 20,Dubai,Project,1286.5,1217.05,105.7,AED
+Jul-26,SP-020,Sales Rep 20,Dubai,Retail,3178.48,4041.97,78.6,AED
+Jul-26,SP-021,Sales Rep 21,Abu Dhabi,Distributor,2586.38,3258.52,79.4,AED
+Jul-26,SP-021,Sales Rep 21,Dubai,Distributor,12057.92,12738.32,94.7,AED
+Jul-26,SP-021,Sales Rep 21,Dubai,Retail,2038.34,2038.28,100,AED
+Jul-26,SP-021,Sales Rep 21,Ras Al Khaimah,E-commerce,2024.9,2618.82,77.3,AED
+Jul-26,SP-021,Sales Rep 21,Sharjah,Distributor,1061.93,1262.21,84.1,AED
+Jul-26,SP-021,Sales Rep 21,Sharjah,E-commerce,1230.34,1214.46,101.3,AED
+Jul-26,SP-021,Sales Rep 21,Umm Al Quwain,Distributor,4842.06,4537.2,106.7,AED
+Jul-26,SP-022,Sales Rep 22,Abu Dhabi,E-commerce,4549.9,5336.35,85.3,AED
+Jul-26,SP-022,Sales Rep 22,Abu Dhabi,Retail,2876.47,3540.41,81.2,AED
+Jul-26,SP-022,Sales Rep 22,Dubai,Retail,2405.99,2702.26,89,AED
+Jul-26,SP-022,Sales Rep 22,Sharjah,Project,7632.72,7515.82,101.6,AED
+Jul-26,SP-023,Sales Rep 23,Abu Dhabi,Retail,2116.38,2017.31,104.9,AED
+Jul-26,SP-023,Sales Rep 23,Dubai,Distributor,1958.86,1955.7,100.2,AED
+Jul-26,SP-024,Sales Rep 24,Dubai,Distributor,8680.28,9231.03,94,AED
+Aug-26,SP-001,Sales Rep 01,Abu Dhabi,Retail,4874.56,4959.48,98.3,AED
+Aug-26,SP-001,Sales Rep 01,Dubai,Distributor,1544.31,1669.02,92.5,AED
+Aug-26,SP-001,Sales Rep 01,Fujairah,Retail,9701.9,9225.8,105.2,AED
+Aug-26,SP-001,Sales Rep 01,Ras Al Khaimah,Project,1813.16,1723.31,105.2,AED
+Aug-26,SP-002,Sales Rep 02,Sharjah,Project,9001.23,8048.02,111.8,AED
+Aug-26,SP-002,Sales Rep 02,Sharjah,Retail,14579.28,14231.33,102.4,AED
+Aug-26,SP-003,Sales Rep 03,Abu Dhabi,Distributor,2698.17,3278.26,82.3,AED
+Aug-26,SP-003,Sales Rep 03,Sharjah,Retail,5213.92,6685.65,78,AED
+Aug-26,SP-004,Sales Rep 04,Abu Dhabi,Distributor,7756.7,8478.41,91.5,AED
+Aug-26,SP-005,Sales Rep 05,Dubai,Retail,3230.21,3122.4,103.5,AED
+Aug-26,SP-005,Sales Rep 05,Sharjah,Project,5752.94,6179.12,93.1,AED
+Aug-26,SP-006,Sales Rep 06,Dubai,E-commerce,7434.21,6890.74,107.9,AED
+Aug-26,SP-006,Sales Rep 06,Sharjah,Distributor,4067.93,4219.18,96.4,AED
+Aug-26,SP-007,Sales Rep 07,Abu Dhabi,Project,3083,2947.07,104.6,AED
+Aug-26,SP-007,Sales Rep 07,Ajman,E-commerce,463.43,459.29,100.9,AED
+Aug-26,SP-007,Sales Rep 07,Dubai,Distributor,2123.64,2748.57,77.3,AED
+Aug-26,SP-007,Sales Rep 07,Fujairah,E-commerce,3405.77,3797.17,89.7,AED
+Aug-26,SP-008,Sales Rep 08,Abu Dhabi,E-commerce,7236.46,9085.27,79.7,AED
+Aug-26,SP-008,Sales Rep 08,Abu Dhabi,Project,9346.2,10547.48,88.6,AED
+Aug-26,SP-008,Sales Rep 08,Abu Dhabi,Retail,6108.1,7659.2,79.7,AED
+Aug-26,SP-008,Sales Rep 08,Ajman,Distributor,1576.82,1863.32,84.6,AED
+Aug-26,SP-008,Sales Rep 08,Dubai,Retail,2488.14,3186.22,78.1,AED
+Aug-26,SP-008,Sales Rep 08,Sharjah,Distributor,2426.33,2441.05,99.4,AED
+Aug-26,SP-009,Sales Rep 09,Abu Dhabi,Distributor,884.35,1002.33,88.2,AED
+Aug-26,SP-009,Sales Rep 09,Dubai,Distributor,2981.83,3815.89,78.1,AED
+Aug-26,SP-009,Sales Rep 09,Ras Al Khaimah,Project,1474.02,1534.93,96,AED
+Aug-26,SP-010,Sales Rep 10,Ajman,Retail,2603.18,3083.72,84.4,AED
+Aug-26,SP-010,Sales Rep 10,Dubai,Distributor,4907.4,5606.58,87.5,AED
+Aug-26,SP-010,Sales Rep 10,Dubai,E-commerce,1354.21,1229.94,110.1,AED
+Aug-26,SP-011,Sales Rep 11,Ajman,Distributor,2238.93,2634.96,85,AED
+Aug-26,SP-011,Sales Rep 11,Dubai,E-commerce,3618.23,4071.49,88.9,AED
+Aug-26,SP-011,Sales Rep 11,Ras Al Khaimah,Retail,704.44,712.68,98.8,AED
+Aug-26,SP-013,Sales Rep 13,Abu Dhabi,Distributor,3112.26,3806.08,81.8,AED
+Aug-26,SP-013,Sales Rep 13,Sharjah,Retail,3178.96,3674.44,86.5,AED
+Aug-26,SP-014,Sales Rep 14,Abu Dhabi,Distributor,3859.09,3871.23,99.7,AED
+Aug-26,SP-014,Sales Rep 14,Abu Dhabi,E-commerce,4309.25,4332.44,99.5,AED
+Aug-26,SP-014,Sales Rep 14,Abu Dhabi,Retail,1054.16,1038.98,101.5,AED
+Aug-26,SP-014,Sales Rep 14,Ras Al Khaimah,Distributor,2197.37,2230.33,98.5,AED
+Aug-26,SP-015,Sales Rep 15,Abu Dhabi,Distributor,2466.17,2417.01,102,AED
+Aug-26,SP-015,Sales Rep 15,Abu Dhabi,E-commerce,292.88,329.59,88.9,AED
+Aug-26,SP-015,Sales Rep 15,Abu Dhabi,Project,1931.4,1724.11,112,AED
+Aug-26,SP-015,Sales Rep 15,Abu Dhabi,Retail,5865.6,5340.46,109.8,AED
+Aug-26,SP-015,Sales Rep 15,Ajman,Retail,7324.11,7584.62,96.6,AED
+Aug-26,SP-015,Sales Rep 15,Dubai,Distributor,288.02,290.13,99.3,AED
+Aug-26,SP-015,Sales Rep 15,Sharjah,Distributor,2507.92,2371.51,105.8,AED
+Aug-26,SP-015,Sales Rep 15,Sharjah,Retail,1747.51,2180.79,80.1,AED
+Aug-26,SP-015,Sales Rep 15,Umm Al Quwain,Retail,2220.4,2750.19,80.7,AED
+Aug-26,SP-016,Sales Rep 16,Abu Dhabi,Distributor,3196.08,3519.06,90.8,AED
+Aug-26,SP-016,Sales Rep 16,Abu Dhabi,E-commerce,1001.72,1089.99,91.9,AED
+Aug-26,SP-016,Sales Rep 16,Dubai,Distributor,6071.06,6274.45,96.8,AED
+Aug-26,SP-016,Sales Rep 16,Dubai,Retail,5765.82,5693.01,101.3,AED
+Aug-26,SP-016,Sales Rep 16,Fujairah,Distributor,6959.72,8727.79,79.7,AED
+Aug-26,SP-016,Sales Rep 16,Umm Al Quwain,Retail,7113.33,8612.35,82.6,AED
+Aug-26,SP-017,Sales Rep 17,Abu Dhabi,Distributor,8023.06,8752.23,91.7,AED
+Aug-26,SP-017,Sales Rep 17,Abu Dhabi,E-commerce,835.99,900.67,92.8,AED
+Aug-26,SP-017,Sales Rep 17,Abu Dhabi,Retail,7487.73,8124.1,92.2,AED
+Aug-26,SP-017,Sales Rep 17,Ajman,Project,5463.9,6385.92,85.6,AED
+Aug-26,SP-018,Sales Rep 18,Abu Dhabi,Distributor,9875.79,11861.71,83.3,AED
+Aug-26,SP-018,Sales Rep 18,Abu Dhabi,E-commerce,1045.2,974.62,107.2,AED
+Aug-26,SP-018,Sales Rep 18,Ajman,Project,2549.92,2977.39,85.6,AED
+Aug-26,SP-018,Sales Rep 18,Dubai,Distributor,2296.24,2383.07,96.4,AED
+Aug-26,SP-018,Sales Rep 18,Dubai,E-commerce,10735.48,13680.57,78.5,AED
+Aug-26,SP-018,Sales Rep 18,Sharjah,Distributor,2639.26,3152.38,83.7,AED
+Aug-26,SP-019,Sales Rep 19,Abu Dhabi,Distributor,1171.52,1334.07,87.8,AED
+Aug-26,SP-019,Sales Rep 19,Abu Dhabi,E-commerce,1067.17,1276.8,83.6,AED
+Aug-26,SP-019,Sales Rep 19,Ajman,Distributor,4780.82,5057.52,94.5,AED
+Aug-26,SP-019,Sales Rep 19,Dubai,E-commerce,5180.24,4870.29,106.4,AED
+Aug-26,SP-019,Sales Rep 19,Dubai,Project,1042.3,1198.13,87,AED
+Aug-26,SP-019,Sales Rep 19,Ras Al Khaimah,E-commerce,23727.6,24305.58,97.6,AED
+Aug-26,SP-020,Sales Rep 20,Ras Al Khaimah,Distributor,9864.68,8865.13,111.3,AED
+Aug-26,SP-021,Sales Rep 21,Ras Al Khaimah,Retail,2705.78,2526.75,107.1,AED
+Aug-26,SP-022,Sales Rep 22,Abu Dhabi,Retail,3814.78,4163.73,91.6,AED
+Aug-26,SP-022,Sales Rep 22,Dubai,Distributor,3330.6,2969.9,112.1,AED
+Aug-26,SP-022,Sales Rep 22,Sharjah,E-commerce,4477.86,5440.29,82.3,AED
+Aug-26,SP-023,Sales Rep 23,Abu Dhabi,Distributor,555.31,560.88,99,AED
+Aug-26,SP-023,Sales Rep 23,Abu Dhabi,E-commerce,13078.7,11930.67,109.6,AED
+Aug-26,SP-023,Sales Rep 23,Dubai,Distributor,12030.67,13030.35,92.3,AED
+Aug-26,SP-023,Sales Rep 23,Sharjah,Retail,7676.2,9047.6,84.8,AED
+Aug-26,SP-024,Sales Rep 24,Abu Dhabi,Distributor,5139.61,6311.62,81.4,AED
+Aug-26,SP-024,Sales Rep 24,Abu Dhabi,E-commerce,1643.13,1787.76,91.9,AED
+Aug-26,SP-024,Sales Rep 24,Abu Dhabi,Project,1378.26,1369.08,100.7,AED
+Aug-26,SP-024,Sales Rep 24,Abu Dhabi,Retail,5752.59,7117.44,80.8,AED
+Aug-26,SP-024,Sales Rep 24,Ajman,E-commerce,2441.37,2192.39,111.4,AED
+Aug-26,SP-024,Sales Rep 24,Dubai,Distributor,3572.02,3515.72,101.6,AED
+Aug-26,SP-024,Sales Rep 24,Dubai,E-commerce,2488.14,2621.79,94.9,AED
+Aug-26,SP-024,Sales Rep 24,Dubai,Project,2999.16,2918.35,102.8,AED
+Aug-26,SP-024,Sales Rep 24,Dubai,Retail,554.14,557.02,99.5,AED
+Aug-26,SP-024,Sales Rep 24,Sharjah,Retail,5307.2,6334.36,83.8,AED
+Sep-26,SP-001,Sales Rep 01,Abu Dhabi,Project,3561.8,4013.12,88.8,AED
+Sep-26,SP-001,Sales Rep 01,Abu Dhabi,Retail,1594.2,1488.27,107.1,AED
+Sep-26,SP-001,Sales Rep 01,Dubai,E-commerce,3305.87,3860.59,85.6,AED
+Sep-26,SP-001,Sales Rep 01,Fujairah,Project,5747.16,5269.44,109.1,AED
+Sep-26,SP-001,Sales Rep 01,Ras Al Khaimah,E-commerce,8785.6,10997.83,79.9,AED
+Sep-26,SP-001,Sales Rep 01,Sharjah,E-commerce,8500.88,8730.58,97.4,AED
+Sep-26,SP-003,Sales Rep 03,Dubai,Distributor,1960.26,1991.46,98.4,AED
+Sep-26,SP-003,Sales Rep 03,Dubai,E-commerce,13510.14,12896.03,104.8,AED
+Sep-26,SP-003,Sales Rep 03,Sharjah,Retail,292.88,300.21,97.6,AED
+Sep-26,SP-004,Sales Rep 04,Abu Dhabi,E-commerce,14081.45,16221.7,86.8,AED
+Sep-26,SP-004,Sales Rep 04,Dubai,Retail,3666.65,4331.69,84.6,AED
+Sep-26,SP-004,Sales Rep 04,Ras Al Khaimah,E-commerce,4811.98,5672.77,84.8,AED
+Sep-26,SP-004,Sales Rep 04,Sharjah,Project,4149.5,4813.37,86.2,AED
+Sep-26,SP-004,Sales Rep 04,Sharjah,Retail,999.82,964.34,103.7,AED
+Sep-26,SP-005,Sales Rep 05,Ajman,Project,576.04,537.28,107.2,AED
+Sep-26,SP-005,Sales Rep 05,Dubai,Retail,5272.86,5883.72,89.6,AED
+Sep-26,SP-005,Sales Rep 05,Sharjah,Distributor,2522.62,2643.3,95.4,AED
+Sep-26,SP-006,Sales Rep 06,Abu Dhabi,Distributor,22004.8,25715.95,85.6,AED
+Sep-26,SP-006,Sales Rep 06,Abu Dhabi,Retail,1206.74,1316.42,91.7,AED
+Sep-26,SP-006,Sales Rep 06,Dubai,Distributor,2951.02,3737.7,79,AED
+Sep-26,SP-006,Sales Rep 06,Dubai,E-commerce,7420.26,9520.03,77.9,AED
+Sep-26,SP-006,Sales Rep 06,Ras Al Khaimah,Distributor,6427.76,7492.35,85.8,AED
+Sep-26,SP-006,Sales Rep 06,Sharjah,E-commerce,2726.44,2883.54,94.6,AED
+Sep-26,SP-007,Sales Rep 07,Dubai,Project,7143.51,8940.07,79.9,AED
+Sep-26,SP-008,Sales Rep 08,Abu Dhabi,Project,1594.2,1751.78,91,AED
+Sep-26,SP-008,Sales Rep 08,Abu Dhabi,Retail,1838.38,2010.08,91.5,AED
+Sep-26,SP-009,Sales Rep 09,Abu Dhabi,Distributor,11281.65,11574.53,97.5,AED
+Sep-26,SP-009,Sales Rep 09,Abu Dhabi,E-commerce,2470.44,2944.62,83.9,AED
+Sep-26,SP-009,Sales Rep 09,Dubai,Project,3784.1,3504.53,108,AED
+Sep-26,SP-009,Sales Rep 09,Dubai,Retail,1454.82,1478.89,98.4,AED
+Sep-26,SP-010,Sales Rep 10,Abu Dhabi,Retail,1764.23,2171.87,81.2,AED
+Sep-26,SP-010,Sales Rep 10,Ajman,E-commerce,2302.68,2681.43,85.9,AED
+Sep-26,SP-010,Sales Rep 10,Dubai,Distributor,3310.38,3025.69,109.4,AED
+Sep-26,SP-010,Sales Rep 10,Dubai,Retail,595.75,629.69,94.6,AED
+Sep-26,SP-010,Sales Rep 10,Sharjah,Retail,1292.74,1441.49,89.7,AED
+Sep-26,SP-011,Sales Rep 11,Abu Dhabi,Distributor,2129.2,2394.4,88.9,AED
+Sep-26,SP-011,Sales Rep 11,Abu Dhabi,Retail,1108.28,1115.64,99.3,AED
+Sep-26,SP-011,Sales Rep 11,Dubai,E-commerce,3571.62,3207.75,111.3,AED
+Sep-26,SP-011,Sales Rep 11,Sharjah,E-commerce,1087.4,1066.3,102,AED
+Sep-26,SP-011,Sales Rep 11,Sharjah,Project,11161.1,14201.09,78.6,AED
+Sep-26,SP-012,Sales Rep 12,Abu Dhabi,Retail,2265.33,2220.87,102,AED
+Sep-26,SP-012,Sales Rep 12,Dubai,E-commerce,4681.4,4612.92,101.5,AED
+Sep-26,SP-012,Sales Rep 12,Sharjah,Project,1958.55,2249.35,87.1,AED
+Sep-26,SP-013,Sales Rep 13,Abu Dhabi,Retail,2996.19,3066.56,97.7,AED
+Sep-26,SP-013,Sales Rep 13,Ajman,Distributor,3523.79,4407.19,80,AED
+Sep-26,SP-013,Sales Rep 13,Ajman,E-commerce,34878.9,35287.16,98.8,AED
+Sep-26,SP-013,Sales Rep 13,Dubai,Distributor,12489.2,14639.25,85.3,AED
+Sep-26,SP-013,Sales Rep 13,Dubai,Project,7933.95,7370.31,107.6,AED
+Sep-26,SP-013,Sales Rep 13,Dubai,Retail,2110.47,2660.74,79.3,AED
+Sep-26,SP-013,Sales Rep 13,Ras Al Khaimah,E-commerce,11217.8,10903.87,102.9,AED
+Sep-26,SP-013,Sales Rep 13,Sharjah,Project,15370.25,17315.28,88.8,AED
+Sep-26,SP-014,Sales Rep 14,Ajman,Project,1086.76,1145.92,94.8,AED
+Sep-26,SP-014,Sales Rep 14,Dubai,Retail,3833.65,3676.12,104.3,AED
+Sep-26,SP-014,Sales Rep 14,Sharjah,E-commerce,4946.43,4626.46,106.9,AED
+Sep-26,SP-014,Sales Rep 14,Sharjah,Retail,655,825.72,79.3,AED
+Sep-26,SP-014,Sales Rep 14,Umm Al Quwain,Retail,863.72,1097.84,78.7,AED
+Sep-26,SP-015,Sales Rep 15,Dubai,E-commerce,4179.95,4575.04,91.4,AED
+Sep-26,SP-015,Sales Rep 15,Fujairah,E-commerce,5818.38,6032.15,96.5,AED
+Sep-26,SP-016,Sales Rep 16,Abu Dhabi,E-commerce,11651.16,13223.33,88.1,AED
+Sep-26,SP-016,Sales Rep 16,Abu Dhabi,Project,5741.98,5215.43,110.1,AED
+Sep-26,SP-016,Sales Rep 16,Ajman,Retail,2713.9,2534.88,107.1,AED
+Sep-26,SP-016,Sales Rep 16,Dubai,Distributor,6413.42,8199.52,78.2,AED
+Sep-26,SP-016,Sales Rep 16,Dubai,Retail,668.79,768.65,87,AED
+Sep-26,SP-016,Sales Rep 16,Fujairah,Distributor,1844.1,1955.59,94.3,AED
+Sep-26,SP-016,Sales Rep 16,Fujairah,E-commerce,9826.56,10989.57,89.4,AED
+Sep-26,SP-016,Sales Rep 16,Fujairah,Retail,2731.95,3374.45,81,AED
+Sep-26,SP-017,Sales Rep 17,Abu Dhabi,Retail,26630.16,33411.05,79.7,AED
+Sep-26,SP-017,Sales Rep 17,Dubai,Project,12869.21,14341.17,89.7,AED
+Sep-26,SP-018,Sales Rep 18,Sharjah,Project,2220.4,2662.53,83.4,AED
+Sep-26,SP-019,Sales Rep 19,Abu Dhabi,Distributor,5818.38,7264.19,80.1,AED
+Sep-26,SP-019,Sales Rep 19,Abu Dhabi,Retail,1430.52,1607.17,89,AED
+Sep-26,SP-019,Sales Rep 19,Ajman,E-commerce,6824.85,7592.29,89.9,AED
+Sep-26,SP-019,Sales Rep 19,Dubai,Distributor,1471.64,1619.91,90.8,AED
+Sep-26,SP-019,Sales Rep 19,Dubai,Project,4141.32,4637.65,89.3,AED
+Sep-26,SP-019,Sales Rep 19,Sharjah,Distributor,3116.06,3824.83,81.5,AED
+Sep-26,SP-019,Sales Rep 19,Sharjah,E-commerce,3479.86,3979.35,87.4,AED
+Sep-26,SP-019,Sales Rep 19,Umm Al Quwain,Distributor,2565.56,3324.89,77.2,AED
+Sep-26,SP-020,Sales Rep 20,Abu Dhabi,Retail,773.19,920.56,84,AED
+Sep-26,SP-020,Sales Rep 20,Ajman,Distributor,6741.16,6173.66,109.2,AED
+Sep-26,SP-020,Sales Rep 20,Ajman,E-commerce,2582.24,2733.15,94.5,AED
+Sep-26,SP-020,Sales Rep 20,Dubai,Distributor,5410.32,5271.15,102.6,AED
+Sep-26,SP-020,Sales Rep 20,Fujairah,Distributor,2457.06,2520.83,97.5,AED
+Sep-26,SP-020,Sales Rep 20,Sharjah,Distributor,2024.36,2202.01,91.9,AED
+Sep-26,SP-020,Sales Rep 20,Sharjah,E-commerce,2197.23,1980.58,110.9,AED
+Sep-26,SP-021,Sales Rep 21,Abu Dhabi,E-commerce,3257.36,3835.94,84.9,AED
+Sep-26,SP-021,Sales Rep 21,Dubai,Distributor,2845.75,2968.82,95.9,AED
+Sep-26,SP-021,Sales Rep 21,Umm Al Quwain,Project,1442.72,1799.83,80.2,AED
+Sep-26,SP-022,Sales Rep 22,Dubai,Distributor,4541.78,5883.77,77.2,AED
+Sep-26,SP-022,Sales Rep 22,Dubai,Retail,2174.27,2078.13,104.6,AED
+Sep-26,SP-022,Sales Rep 22,Fujairah,E-commerce,6611.74,6783.44,97.5,AED
+Sep-26,SP-023,Sales Rep 23,Abu Dhabi,Retail,3022.83,3375.38,89.6,AED
+Sep-26,SP-023,Sales Rep 23,Ajman,Project,2554.15,2331.95,109.5,AED
+Sep-26,SP-023,Sales Rep 23,Dubai,E-commerce,3509.68,3457.68,101.5,AED
+Sep-26,SP-023,Sales Rep 23,Dubai,Project,6824.14,6678.96,102.2,AED
+Sep-26,SP-023,Sales Rep 23,Dubai,Retail,759.8,969.01,78.4,AED
+Sep-26,SP-023,Sales Rep 23,Umm Al Quwain,Retail,2255.16,2111.6,106.8,AED
+Sep-26,SP-024,Sales Rep 24,Ajman,Retail,6410.28,6399.12,100.2,AED
+Sep-26,SP-024,Sales Rep 24,Dubai,Distributor,527.38,593.98,88.8,AED
+Sep-26,SP-024,Sales Rep 24,Dubai,E-commerce,2804.45,3314.2,84.6,AED
+Sep-26,SP-024,Sales Rep 24,Dubai,Project,5177.34,4577.76,113.1,AED
+Sep-26,SP-024,Sales Rep 24,Fujairah,Project,1110.62,1204.91,92.2,AED
+Sep-26,SP-024,Sales Rep 24,Umm Al Quwain,Distributor,7181,6933.94,103.6,AED
+Oct-26,SP-001,Sales Rep 01,Abu Dhabi,Retail,2714.69,2511.97,108.1,AED
+Oct-26,SP-001,Sales Rep 01,Dubai,Distributor,2992.19,3394.62,88.1,AED
+Oct-26,SP-001,Sales Rep 01,Dubai,E-commerce,8788.1,9839.86,89.3,AED
+Oct-26,SP-002,Sales Rep 02,Abu Dhabi,Project,815.55,889.77,91.7,AED
+Oct-26,SP-002,Sales Rep 02,Dubai,Distributor,2555.87,2705.65,94.5,AED
+Oct-26,SP-002,Sales Rep 02,Dubai,E-commerce,4322.4,4650.95,92.9,AED
+Oct-26,SP-003,Sales Rep 03,Abu Dhabi,Distributor,3874.11,4519.2,85.7,AED
+Oct-26,SP-003,Sales Rep 03,Ajman,Distributor,3715.3,3295.96,112.7,AED
+Oct-26,SP-003,Sales Rep 03,Dubai,Distributor,1378.94,1517.04,90.9,AED
+Oct-26,SP-004,Sales Rep 04,Ajman,Retail,2625.44,3046.27,86.2,AED
+Oct-26,SP-004,Sales Rep 04,Dubai,Retail,2937.45,2864.05,102.6,AED
+Oct-26,SP-004,Sales Rep 04,Ras Al Khaimah,Distributor,29244.61,30504.72,95.9,AED
+Oct-26,SP-004,Sales Rep 04,Ras Al Khaimah,Retail,3541.4,3741.23,94.7,AED
+Oct-26,SP-004,Sales Rep 04,Sharjah,Distributor,4345.87,4097.98,106,AED
+Oct-26,SP-005,Sales Rep 05,Ajman,E-commerce,2068.41,1987.56,104.1,AED
+Oct-26,SP-005,Sales Rep 05,Dubai,E-commerce,3256.73,3431.15,94.9,AED
+Oct-26,SP-005,Sales Rep 05,Dubai,Retail,1508.29,1547.94,97.4,AED
+Oct-26,SP-005,Sales Rep 05,Fujairah,Retail,5041.94,5433.14,92.8,AED
+Oct-26,SP-006,Sales Rep 06,Ajman,Project,3907.5,4490.86,87,AED
+Oct-26,SP-006,Sales Rep 06,Dubai,Distributor,1706.38,1754.45,97.3,AED
+Oct-26,SP-006,Sales Rep 06,Dubai,E-commerce,2517.96,2696.75,93.4,AED
+Oct-26,SP-006,Sales Rep 06,Dubai,Project,3794.52,3963.26,95.7,AED
+Oct-26,SP-006,Sales Rep 06,Fujairah,Distributor,2134.34,2533.87,84.2,AED
+Oct-26,SP-006,Sales Rep 06,Sharjah,Distributor,2316.29,2200.02,105.3,AED
+Oct-26,SP-007,Sales Rep 07,Abu Dhabi,Distributor,5131.12,5825.64,88.1,AED
+Oct-26,SP-008,Sales Rep 08,Dubai,Distributor,5984.95,6044.46,99,AED
+Oct-26,SP-008,Sales Rep 08,Dubai,E-commerce,2070.37,1878.35,110.2,AED
+Oct-26,SP-008,Sales Rep 08,Fujairah,Distributor,1644.94,1999.74,82.3,AED
+Oct-26,SP-008,Sales Rep 08,Fujairah,Project,1849.08,2310.51,80,AED
+Oct-26,SP-009,Sales Rep 09,Abu Dhabi,Distributor,9235.71,11821.71,78.1,AED
+Oct-26,SP-009,Sales Rep 09,Dubai,E-commerce,490.53,627.88,78.1,AED
+Oct-26,SP-009,Sales Rep 09,Dubai,Project,5099.84,6527.8,78.1,AED
+Oct-26,SP-009,Sales Rep 09,Ras Al Khaimah,Project,3450.06,4416.08,78.1,AED
+Oct-26,SP-010,Sales Rep 10,Ajman,Retail,4025.67,4335.18,92.9,AED
+Oct-26,SP-010,Sales Rep 10,Dubai,E-commerce,2371.11,2104.97,112.6,AED
+Oct-26,SP-010,Sales Rep 10,Dubai,Retail,2187.51,2616.28,83.6,AED
+Oct-26,SP-010,Sales Rep 10,Fujairah,Distributor,3931.3,3968.99,99.1,AED
+Oct-26,SP-010,Sales Rep 10,Ras Al Khaimah,Retail,585.76,644.32,90.9,AED
+Oct-26,SP-010,Sales Rep 10,Sharjah,Distributor,7759.14,9140.02,84.9,AED
+Oct-26,SP-011,Sales Rep 11,Abu Dhabi,Distributor,3724.5,3754.05,99.2,AED
+Oct-26,SP-011,Sales Rep 11,Abu Dhabi,Retail,6513.46,7632.48,85.3,AED
+Oct-26,SP-011,Sales Rep 11,Dubai,Distributor,742.73,772.43,96.2,AED
+Oct-26,SP-011,Sales Rep 11,Dubai,Retail,3601.63,4301.15,83.7,AED
+Oct-26,SP-011,Sales Rep 11,Sharjah,Retail,1525.08,1550.17,98.4,AED
+Oct-26,SP-012,Sales Rep 12,Abu Dhabi,E-commerce,239.23,279.2,85.7,AED
+Oct-26,SP-012,Sales Rep 12,Abu Dhabi,Project,1672.32,1632.67,102.4,AED
+Oct-26,SP-012,Sales Rep 12,Dubai,E-commerce,3131.87,3205.3,97.7,AED
+Oct-26,SP-012,Sales Rep 12,Fujairah,Project,1387.35,1461.61,94.9,AED
+Oct-26,SP-012,Sales Rep 12,Sharjah,Distributor,2009.88,1866.56,107.7,AED
+Oct-26,SP-012,Sales Rep 12,Umm Al Quwain,Distributor,10557.04,11573.03,91.2,AED
+Oct-26,SP-013,Sales Rep 13,Abu Dhabi,Distributor,4280.5,5120.22,83.6,AED
+Oct-26,SP-013,Sales Rep 13,Ajman,E-commerce,593.86,525.81,112.9,AED
+Oct-26,SP-013,Sales Rep 13,Dubai,E-commerce,11396.8,11191.55,101.8,AED
+Oct-26,SP-014,Sales Rep 14,Abu Dhabi,Distributor,6496.17,8378.44,77.5,AED
+Oct-26,SP-014,Sales Rep 14,Abu Dhabi,Project,2624.69,2313.37,113.5,AED
+Oct-26,SP-014,Sales Rep 14,Dubai,Distributor,783.9,967.4,81,AED
+Oct-26,SP-014,Sales Rep 14,Ras Al Khaimah,E-commerce,2456.2,3045.49,80.7,AED
+Oct-26,SP-015,Sales Rep 15,Abu Dhabi,Distributor,11258.5,13087.91,86,AED
+Oct-26,SP-015,Sales Rep 15,Abu Dhabi,E-commerce,17951.44,21224.83,84.6,AED
+Oct-26,SP-015,Sales Rep 15,Fujairah,E-commerce,7403.73,7539.93,98.2,AED
+Oct-26,SP-015,Sales Rep 15,Fujairah,Retail,13444.28,15592.71,86.2,AED
+Oct-26,SP-015,Sales Rep 15,Sharjah,Distributor,5307.88,5591.81,94.9,AED
+Oct-26,SP-015,Sales Rep 15,Sharjah,E-commerce,292.88,274.8,106.6,AED
+Oct-26,SP-015,Sales Rep 15,Sharjah,Project,421.49,382.79,110.1,AED
+Oct-26,SP-015,Sales Rep 15,Umm Al Quwain,Distributor,27766.16,28339.06,98,AED
+Oct-26,SP-016,Sales Rep 16,Ajman,Distributor,10199.68,12910.36,79,AED
+Oct-26,SP-016,Sales Rep 16,Dubai,Retail,2048.18,2634.91,77.7,AED
+Oct-26,SP-016,Sales Rep 16,Fujairah,Project,2056.58,2565.26,80.2,AED
+Oct-26,SP-017,Sales Rep 17,Ajman,Distributor,5849.98,6892.87,84.9,AED
+Oct-26,SP-017,Sales Rep 17,Dubai,Distributor,10964.44,10081.06,108.8,AED
+Oct-26,SP-017,Sales Rep 17,Dubai,E-commerce,3832.56,4869.84,78.7,AED
+Oct-26,SP-018,Sales Rep 18,Abu Dhabi,Project,5920.52,6459.62,91.7,AED
+Oct-26,SP-018,Sales Rep 18,Abu Dhabi,Retail,3093.89,2824.76,109.5,AED
+Oct-26,SP-018,Sales Rep 18,Dubai,Distributor,737.01,798.52,92.3,AED
+Oct-26,SP-018,Sales Rep 18,Fujairah,Distributor,11777.76,13346.75,88.2,AED
+Oct-26,SP-018,Sales Rep 18,Ras Al Khaimah,Distributor,1901.45,2319.78,82,AED
+Oct-26,SP-018,Sales Rep 18,Ras Al Khaimah,Retail,1354.21,1310.63,103.3,AED
+Oct-26,SP-018,Sales Rep 18,Sharjah,E-commerce,6307.28,6587,95.8,AED
+Oct-26,SP-019,Sales Rep 19,Dubai,Distributor,2029.64,2114.22,96,AED
+Oct-26,SP-019,Sales Rep 19,Fujairah,Retail,2570.58,2508.85,102.5,AED
+Oct-26,SP-019,Sales Rep 19,Sharjah,Project,12855.52,14827.44,86.7,AED
+Oct-26,SP-020,Sales Rep 20,Sharjah,Distributor,4305.2,5485.58,78.5,AED
+Oct-26,SP-020,Sales Rep 20,Sharjah,Retail,5045.24,5083.39,99.2,AED
+Oct-26,SP-021,Sales Rep 21,Abu Dhabi,Distributor,5849.98,5578.42,104.9,AED
+Oct-26,SP-021,Sales Rep 21,Abu Dhabi,Retail,271.85,247.64,109.8,AED
+Oct-26,SP-021,Sales Rep 21,Dubai,Distributor,2024.36,1990.82,101.7,AED
+Oct-26,SP-021,Sales Rep 21,Dubai,E-commerce,1912.7,2015.87,94.9,AED
+Oct-26,SP-021,Sales Rep 21,Ras Al Khaimah,Project,2187.51,2705.08,80.9,AED
+Oct-26,SP-022,Sales Rep 22,Dubai,Distributor,11524.66,12956.43,88.9,AED
+Oct-26,SP-022,Sales Rep 22,Dubai,Project,2469.97,2463.92,100.2,AED
+Oct-26,SP-022,Sales Rep 22,Sharjah,Retail,6060.5,5359.13,113.1,AED
+Oct-26,SP-023,Sales Rep 23,Ajman,E-commerce,2640.84,2546.94,103.7,AED
+Oct-26,SP-023,Sales Rep 23,Dubai,E-commerce,777.35,907.34,85.7,AED
+Oct-26,SP-023,Sales Rep 23,Dubai,Retail,2251.7,2559.43,88,AED
+Oct-26,SP-023,Sales Rep 23,Ras Al Khaimah,Retail,957.94,1131.51,84.7,AED
+Oct-26,SP-023,Sales Rep 23,Sharjah,Retail,2309,2679.58,86.2,AED
+Oct-26,SP-024,Sales Rep 24,Dubai,Distributor,6810.86,7713.38,88.3,AED
+Oct-26,SP-024,Sales Rep 24,Dubai,E-commerce,2489.32,3223.45,77.2,AED
+Oct-26,SP-024,Sales Rep 24,Dubai,Retail,2151.37,1921.1,112,AED
+Oct-26,SP-024,Sales Rep 24,Fujairah,Retail,3251.18,3168.16,102.6,AED
+Oct-26,SP-999,Sales Rep 13,Dubai,Distributor,3159.03,3259.22,96.9,AED
+Nov-26,SP-001,Sales Rep 01,Abu Dhabi,E-commerce,1398.04,1432.87,97.6,AED
+Nov-26,SP-001,Sales Rep 01,Abu Dhabi,Retail,978.08,1143.54,85.5,AED
+Nov-26,SP-001,Sales Rep 01,Ajman,E-commerce,1668.26,1934.92,86.2,AED
+Nov-26,SP-001,Sales Rep 01,Dubai,Distributor,10268.4,9500.48,108.1,AED
+Nov-26,SP-001,Sales Rep 01,Ras Al Khaimah,Retail,29127.9,28089.93,103.7,AED
+Nov-26,SP-002,Sales Rep 02,Abu Dhabi,Retail,11145.9,13134.41,84.9,AED
+Nov-26,SP-002,Sales Rep 02,Dubai,E-commerce,6463.7,7696,84,AED
+Nov-26,SP-002,Sales Rep 02,Sharjah,Distributor,1983.55,1850.61,107.2,AED
+Nov-26,SP-002,Sales Rep 02,Umm Al Quwain,Distributor,5877.1,6873.24,85.5,AED
+Nov-26,SP-002,Sales Rep 02,Umm Al Quwain,E-commerce,10153.5,12998.5,78.1,AED
+Nov-26,SP-003,Sales Rep 03,Dubai,Distributor,1869.88,1904.68,98.2,AED
+Nov-26,SP-003,Sales Rep 03,Dubai,E-commerce,3620.22,3872.49,93.5,AED
+Nov-26,SP-003,Sales Rep 03,Sharjah,Distributor,10498.76,9671.67,108.6,AED
+Nov-26,SP-003,Sales Rep 03,Sharjah,Project,1837.51,2104.26,87.3,AED
+Nov-26,SP-004,Sales Rep 04,Abu Dhabi,Retail,2064.99,2787.74,74.1,AED
+Nov-26,SP-004,Sales Rep 04,Dubai,E-commerce,258.26,348.65,74.1,AED
+Nov-26,SP-004,Sales Rep 04,Sharjah,Distributor,6134.7,8281.85,74.1,AED
+Nov-26,SP-004,Sales Rep 04,Sharjah,Retail,3011.64,4065.71,74.1,AED
+Nov-26,SP-005,Sales Rep 05,Abu Dhabi,Distributor,7127.64,7377.42,96.6,AED
+Nov-26,SP-005,Sales Rep 05,Dubai,Distributor,2066.08,2253.18,91.7,AED
+Nov-26,SP-005,Sales Rep 05,Dubai,E-commerce,11721.67,13049.6,89.8,AED
+Nov-26,SP-005,Sales Rep 05,Dubai,Project,6217.98,6662.9,93.3,AED
+Nov-26,SP-005,Sales Rep 05,Dubai,Retail,954.69,867.02,110.1,AED
+Nov-26,SP-005,Sales Rep 05,Sharjah,E-commerce,10619.3,12471.56,85.1,AED
+Nov-26,SP-006,Sales Rep 06,Abu Dhabi,E-commerce,1594.2,1920.38,83,AED
+Nov-26,SP-006,Sales Rep 06,Abu Dhabi,Retail,2231.34,2272.62,98.2,AED
+Nov-26,SP-006,Sales Rep 06,Dubai,Distributor,7525.48,7520.18,100.1,AED
+Nov-26,SP-006,Sales Rep 06,Dubai,Retail,11204.58,13880.38,80.7,AED
+Nov-26,SP-006,Sales Rep 06,Fujairah,E-commerce,1723.76,1728.39,99.7,AED
+Nov-26,SP-007,Sales Rep 07,Abu Dhabi,Project,3331.4,3689.73,90.3,AED
+Nov-26,SP-007,Sales Rep 07,Ajman,Distributor,1781.91,1622.15,109.8,AED
+Nov-26,SP-007,Sales Rep 07,Dubai,Distributor,4549.9,4683.33,97.2,AED
+Nov-26,SP-007,Sales Rep 07,Dubai,E-commerce,4084.65,4965.77,82.3,AED
+Nov-26,SP-007,Sales Rep 07,Dubai,Project,4762.34,5389.76,88.4,AED
+Nov-26,SP-007,Sales Rep 07,Ras Al Khaimah,Project,3159.03,3450.42,91.6,AED
+Nov-26,SP-007,Sales Rep 07,Sharjah,Distributor,11325.7,12381.54,91.5,AED
+Nov-26,SP-008,Sales Rep 08,Abu Dhabi,Distributor,10654.95,13401.51,79.5,AED
+Nov-26,SP-008,Sales Rep 08,Ajman,Project,834.13,1052.6,79.2,AED
+Nov-26,SP-008,Sales Rep 08,Sharjah,Retail,2153.49,2715.36,79.3,AED
+Nov-26,SP-009,Sales Rep 09,Dubai,E-commerce,4589.86,4181.42,109.8,AED
+Nov-26,SP-009,Sales Rep 09,Ras Al Khaimah,E-commerce,3361.07,3128.27,107.4,AED
+Nov-26,SP-009,Sales Rep 09,Sharjah,E-commerce,2549.92,2872.7,88.8,AED
+Nov-26,SP-009,Sales Rep 09,Umm Al Quwain,Distributor,1361.55,1450.76,93.9,AED
+Nov-26,SP-010,Sales Rep 10,Abu Dhabi,E-commerce,2301.74,2425.43,94.9,AED
+Nov-26,SP-010,Sales Rep 10,Abu Dhabi,Project,3677.45,4123.25,89.2,AED
+Nov-26,SP-010,Sales Rep 10,Ajman,Distributor,9395.61,9239.25,101.7,AED
+Nov-26,SP-010,Sales Rep 10,Ajman,Retail,7171.23,8496.98,84.4,AED
+Nov-26,SP-010,Sales Rep 10,Dubai,E-commerce,3196.08,3360.51,95.1,AED
+Nov-26,SP-010,Sales Rep 10,Sharjah,Distributor,2489.4,2558.76,97.3,AED
+Nov-26,SP-011,Sales Rep 11,Abu Dhabi,E-commerce,2221.32,2340.94,94.9,AED
+Nov-26,SP-011,Sales Rep 11,Abu Dhabi,Retail,2405.99,2467.29,97.5,AED
+Nov-26,SP-011,Sales Rep 11,Fujairah,Distributor,3361.07,3675.06,91.5,AED
+Nov-26,SP-011,Sales Rep 11,Ras Al Khaimah,Distributor,4250.44,5516.86,77,AED
+Nov-26,SP-012,Sales Rep 12,Dubai,Distributor,2417.03,3100.32,78,AED
+Nov-26,SP-013,Sales Rep 13,Abu Dhabi,Distributor,4365.42,5130.76,85.1,AED
+Nov-26,SP-013,Sales Rep 13,Abu Dhabi,Retail,10224.12,12453.81,82.1,AED
+Nov-26,SP-013,Sales Rep 13,Ajman,E-commerce,4792.98,4996.33,95.9,AED
+Nov-26,SP-013,Sales Rep 13,Dubai,Project,1378.94,1699.77,81.1,AED
+Nov-26,SP-013,Sales Rep 13,Sharjah,Retail,526.63,608.42,86.6,AED
+Nov-26,SP-014,Sales Rep 14,Abu Dhabi,Distributor,3464.86,4004.51,86.5,AED
+Nov-26,SP-014,Sales Rep 14,Abu Dhabi,Project,6909.9,8136.7,84.9,AED
+Nov-26,SP-014,Sales Rep 14,Ajman,Project,13797.45,15407.51,89.6,AED
+Nov-26,SP-014,Sales Rep 14,Dubai,E-commerce,5600.01,6843.96,81.8,AED
+Nov-26,SP-014,Sales Rep 14,Dubai,Project,1191.7,1493.84,79.8,AED
+Nov-26,SP-014,Sales Rep 14,Ras Al Khaimah,Project,5731.84,7347.85,78,AED
+Nov-26,SP-014,Sales Rep 14,Sharjah,Project,9067.74,10122.71,89.6,AED
+Nov-26,SP-014,Sales Rep 14,Umm Al Quwain,E-commerce,4370.78,4877.78,89.6,AED
+Nov-26,SP-015,Sales Rep 15,Abu Dhabi,Retail,9690.14,9599.9,100.9,AED
+Nov-26,SP-015,Sales Rep 15,Ajman,Distributor,2581.75,3116.31,82.8,AED
+Nov-26,SP-015,Sales Rep 15,Dubai,Distributor,2924.99,2807.05,104.2,AED
+Nov-26,SP-015,Sales Rep 15,Dubai,Retail,8124.15,10057.96,80.8,AED
+Nov-26,SP-015,Sales Rep 15,Sharjah,Distributor,4742.22,5795.22,81.8,AED
+Nov-26,SP-015,Sales Rep 15,Sharjah,E-commerce,4541.78,5409.03,84,AED
+Nov-26,SP-016,Sales Rep 16,Abu Dhabi,Distributor,3737.61,5307.41,70.4,AED
+Nov-26,SP-016,Sales Rep 16,Abu Dhabi,E-commerce,11457.32,16269.39,70.4,AED
+Nov-26,SP-016,Sales Rep 16,Abu Dhabi,Project,3400.22,4828.31,70.4,AED
+Nov-26,SP-016,Sales Rep 16,Abu Dhabi,Retail,4579.64,6503.09,70.4,AED
+Nov-26,SP-016,Sales Rep 16,Dubai,E-commerce,1622.16,2303.47,70.4,AED
+Nov-26,SP-016,Sales Rep 16,Dubai,Retail,2084.1,2959.42,70.4,AED
+Nov-26,SP-016,Sales Rep 16,Ras Al Khaimah,Retail,2017.46,2864.79,70.4,AED
+Nov-26,SP-017,Sales Rep 17,Abu Dhabi,E-commerce,5052.2,5596.72,90.3,AED
+Nov-26,SP-017,Sales Rep 17,Abu Dhabi,Project,263.69,325.55,81,AED
+Nov-26,SP-017,Sales Rep 17,Abu Dhabi,Retail,4637.4,4749.48,97.6,AED
+Nov-26,SP-017,Sales Rep 17,Ajman,Retail,9222.15,9432.17,97.8,AED
+Nov-26,SP-017,Sales Rep 17,Sharjah,E-commerce,1869.24,2254.89,82.9,AED
+Nov-26,SP-017,Sales Rep 17,Umm Al Quwain,E-commerce,797.1,1021.71,78,AED
+Nov-26,SP-018,Sales Rep 18,Dubai,E-commerce,2300.41,2909.02,79.1,AED
+Nov-26,SP-018,Sales Rep 18,Dubai,Project,32323.32,38043.07,85,AED
+Nov-26,SP-018,Sales Rep 18,Ras Al Khaimah,Distributor,2988.95,3361.67,88.9,AED
+Nov-26,SP-018,Sales Rep 18,Sharjah,Retail,11794.92,10827.38,108.9,AED
+Nov-26,SP-019,Sales Rep 19,Abu Dhabi,Distributor,606.73,627.57,96.7,AED
+Nov-26,SP-019,Sales Rep 19,Abu Dhabi,Project,2074.75,2127.87,97.5,AED
+Nov-26,SP-019,Sales Rep 19,Abu Dhabi,Retail,1053.41,1104.1,95.4,AED
+Nov-26,SP-019,Sales Rep 19,Ajman,Distributor,2059.93,2196.53,93.8,AED
+Nov-26,SP-019,Sales Rep 19,Dubai,Distributor,12353.26,11843.73,104.3,AED
+Nov-26,SP-019,Sales Rep 19,Dubai,Retail,15406.95,19680.19,78.3,AED
+Nov-26,SP-019,Sales Rep 19,Ras Al Khaimah,Distributor,8260.23,9226.8,89.5,AED
+Nov-26,SP-020,Sales Rep 20,Ajman,Retail,4394.46,5068.98,86.7,AED
+Nov-26,SP-020,Sales Rep 20,Dubai,Distributor,7763.28,9248.58,83.9,AED
+Nov-26,SP-020,Sales Rep 20,Dubai,E-commerce,18736.5,22500.31,83.3,AED
+Nov-26,SP-020,Sales Rep 20,Fujairah,Retail,10364.85,13297.01,77.9,AED
+Nov-26,SP-021,Sales Rep 21,Dubai,Distributor,4442.48,5321.44,83.5,AED
+Nov-26,SP-021,Sales Rep 21,Dubai,Retail,4834.06,5790.13,83.5,AED
+Nov-26,SP-022,Sales Rep 22,Ajman,Distributor,10982,11433.6,96.1,AED
+Nov-26,SP-022,Sales Rep 22,Sharjah,Retail,867.47,768.94,112.8,AED
+Nov-26,SP-023,Sales Rep 23,Dubai,E-commerce,11699.96,10871.01,107.6,AED
+Nov-26,SP-023,Sales Rep 23,Dubai,Project,2231.34,2694.75,82.8,AED
+Nov-26,SP-023,Sales Rep 23,Dubai,Retail,957.94,877.97,109.1,AED
+Nov-26,SP-024,Sales Rep 24,Dubai,Project,2862.23,3284.66,87.1,AED
+Nov-26,SP-024,Sales Rep 24,Fujairah,Project,2341.39,2090.6,112,AED
+Nov-26,SP-024,Sales Rep 24,Fujairah,Retail,3715.3,3866.89,96.1,AED
+Dec-26,SP-001,Sales Rep 01,Ajman,E-commerce,2909.64,3247.18,89.6,AED
+Dec-26,SP-001,Sales Rep 01,Dubai,Distributor,2488.14,2531.47,98.3,AED
+Dec-26,SP-001,Sales Rep 01,Dubai,E-commerce,5567.14,5436.26,102.4,AED
+Dec-26,SP-001,Sales Rep 01,Fujairah,Retail,2279.4,2038.75,111.8,AED
+Dec-26,SP-001,Sales Rep 01,Ras Al Khaimah,Retail,1170.54,1291.16,90.7,AED
+Dec-26,SP-001,Sales Rep 01,Sharjah,Retail,6187.41,6834.99,90.5,AED
+Dec-26,SP-002,Sales Rep 02,Ajman,E-commerce,2173.52,2821.24,77,AED
+Dec-26,SP-002,Sales Rep 02,Dubai,E-commerce,4736.26,5039.87,94,AED
+Dec-26,SP-002,Sales Rep 02,Ras Al Khaimah,Distributor,6392.16,5627.03,113.6,AED
+Dec-26,SP-002,Sales Rep 02,Sharjah,E-commerce,2238.93,2101.77,106.5,AED
+Dec-26,SP-002,Sales Rep 02,Sharjah,Retail,6942.05,8740.04,79.4,AED
+Dec-26,SP-003,Sales Rep 03,Abu Dhabi,Distributor,5698.4,7176.21,79.4,AED
+Dec-26,SP-003,Sales Rep 03,Dubai,Retail,8483.55,10766.43,78.8,AED
+Dec-26,SP-003,Sales Rep 03,Fujairah,Retail,733.33,864.61,84.8,AED
+Dec-26,SP-003,Sales Rep 03,Ras Al Khaimah,E-commerce,3606.88,4008.12,90,AED
+Dec-26,SP-003,Sales Rep 03,Ras Al Khaimah,Project,7674.6,8523.68,90,AED
+Dec-26,SP-003,Sales Rep 03,Ras Al Khaimah,Retail,1862.91,2377.58,78.4,AED
+Dec-26,SP-003,Sales Rep 03,Sharjah,Distributor,5518.46,5222.32,105.7,AED
+Dec-26,SP-003,Sales Rep 03,Sharjah,Project,861.85,1032.93,83.4,AED
+Dec-26,SP-003,Sales Rep 03,Sharjah,Retail,3304.56,3710.01,89.1,AED
+Dec-26,SP-004,Sales Rep 04,Dubai,Retail,21717.52,23005.54,94.4,AED
+Dec-26,SP-004,Sales Rep 04,Sharjah,Project,8115.48,10047.12,80.8,AED
+Dec-26,SP-004,Sales Rep 04,Sharjah,Retail,8506.28,9016.8,94.3,AED
+Dec-26,SP-005,Sales Rep 05,Abu Dhabi,Retail,2022.74,1966.78,102.8,AED
+Dec-26,SP-005,Sales Rep 05,Dubai,Distributor,15345.39,14560.24,105.4,AED
+Dec-26,SP-005,Sales Rep 05,Dubai,E-commerce,5428.61,4816.97,112.7,AED
+Dec-26,SP-005,Sales Rep 05,Dubai,Retail,7812.97,8998.08,86.8,AED
+Dec-26,SP-005,Sales Rep 05,Ras Al Khaimah,Retail,14772.75,14387.02,102.7,AED
+Dec-26,SP-005,Sales Rep 05,Sharjah,Retail,2417.03,2913.06,83,AED
+Dec-26,SP-005,Sales Rep 05,Umm Al Quwain,Distributor,13107.44,14305.21,91.6,AED
+Dec-26,SP-006,Sales Rep 06,Abu Dhabi,Retail,556.57,720.49,77.2,AED
+Dec-26,SP-006,Sales Rep 06,Ajman,E-commerce,1365.9,1417.31,96.4,AED
+Dec-26,SP-006,Sales Rep 06,Sharjah,Distributor,7505.67,7930.65,94.6,AED
+Dec-26,SP-007,Sales Rep 07,Abu Dhabi,Project,5880.78,5177.46,113.6,AED
+Dec-26,SP-007,Sales Rep 07,Dubai,Project,3680.82,4229.45,87,AED
+Dec-26,SP-007,Sales Rep 07,Sharjah,Retail,7181,8066.48,89,AED
+Dec-26,SP-008,Sales Rep 08,Abu Dhabi,Project,1337.58,1568.36,85.3,AED
+Dec-26,SP-008,Sales Rep 08,Dubai,Distributor,500.3,513.28,97.5,AED
+Dec-26,SP-008,Sales Rep 08,Dubai,Project,616.6,713.36,86.4,AED
+Dec-26,SP-008,Sales Rep 08,Fujairah,Project,4647.66,4726.25,98.3,AED
+Dec-26,SP-008,Sales Rep 08,Ras Al Khaimah,Project,2508.48,3056.14,82.1,AED
+Dec-26,SP-009,Sales Rep 09,Abu Dhabi,Distributor,4977.18,6133.76,81.1,AED
+Dec-26,SP-009,Sales Rep 09,Dubai,Distributor,7548.04,9325.87,80.9,AED
+Dec-26,SP-009,Sales Rep 09,Sharjah,E-commerce,10203.08,11502.55,88.7,AED
+Dec-26,SP-009,Sales Rep 09,Sharjah,Retail,9310.96,10106.39,92.1,AED
+Dec-26,SP-009,Sales Rep 09,Umm Al Quwain,E-commerce,5052.2,4518.01,111.8,AED
+Dec-26,SP-010,Sales Rep 10,Dubai,Retail,5411.74,5354.75,101.1,AED
+Dec-26,SP-010,Sales Rep 10,Sharjah,Retail,5014.59,6137.13,81.7,AED
+Dec-26,SP-011,Sales Rep 11,Abu Dhabi,Distributor,5623.61,5424.06,103.7,AED
+Dec-26,SP-011,Sales Rep 11,Abu Dhabi,E-commerce,2275.22,2235.35,101.8,AED
+Dec-26,SP-011,Sales Rep 11,Ajman,Retail,917.22,958.35,95.7,AED
+Dec-26,SP-011,Sales Rep 11,Ras Al Khaimah,Retail,5636.39,6678.21,84.4,AED
+Dec-26,SP-011,Sales Rep 11,Sharjah,Distributor,9641.64,8507.47,113.3,AED
+Dec-26,SP-011,Sales Rep 11,Sharjah,Retail,3931.3,5021.98,78.3,AED
+Dec-26,SP-012,Sales Rep 12,Abu Dhabi,Project,3784.1,4910.7,77.1,AED
+Dec-26,SP-012,Sales Rep 12,Abu Dhabi,Retail,1191.7,1184.11,100.6,AED
+Dec-26,SP-012,Sales Rep 12,Dubai,Retail,2062.47,2183.74,94.4,AED
+Dec-26,SP-012,Sales Rep 12,Sharjah,Distributor,3967,4406.92,90,AED
+Dec-26,SP-012,Sales Rep 12,Umm Al Quwain,Distributor,10463.67,11549.02,90.6,AED
+Dec-26,SP-012,Sales Rep 12,Umm Al Quwain,E-commerce,4618,5511.26,83.8,AED
+Dec-26,SP-013,Sales Rep 13,Fujairah,E-commerce,757.25,743.06,101.9,AED
+Dec-26,SP-013,Sales Rep 13,Ras Al Khaimah,E-commerce,14544.5,16837.5,86.4,AED
+Dec-26,SP-014,Sales Rep 14,Abu Dhabi,Retail,13241.52,15851.72,83.5,AED
+Dec-26,SP-014,Sales Rep 14,Dubai,Distributor,8261.28,9065.46,91.1,AED
+Dec-26,SP-014,Sales Rep 14,Ras Al Khaimah,Project,1757.62,1917.74,91.7,AED
+Dec-26,SP-014,Sales Rep 14,Umm Al Quwain,Distributor,7134.06,7877.4,90.6,AED
+Dec-26,SP-015,Sales Rep 15,Abu Dhabi,E-commerce,9395.61,8497.54,110.6,AED
+Dec-26,SP-015,Sales Rep 15,Ras Al Khaimah,E-commerce,2441.37,2313.31,105.5,AED
+Dec-26,SP-015,Sales Rep 15,Umm Al Quwain,Distributor,5222.8,5061.86,103.2,AED
+Dec-26,SP-016,Sales Rep 16,Abu Dhabi,Project,3528.26,3244.93,108.7,AED
+Dec-26,SP-016,Sales Rep 16,Dubai,Distributor,1556.13,2001.8,77.7,AED
+Dec-26,SP-016,Sales Rep 16,Ras Al Khaimah,E-commerce,4370.78,5316.34,82.2,AED
+Dec-26,SP-017,Sales Rep 17,Ajman,Retail,1032.7,1091.99,94.6,AED
+Dec-26,SP-017,Sales Rep 17,Dubai,Distributor,463.43,579.53,80,AED
+Dec-26,SP-017,Sales Rep 17,Fujairah,Retail,7874.07,7351.76,107.1,AED
+Dec-26,SP-017,Sales Rep 17,Ras Al Khaimah,Distributor,3928.3,3905.87,100.6,AED
+Dec-26,SP-018,Sales Rep 18,Abu Dhabi,Distributor,861.85,937.73,91.9,AED
+Dec-26,SP-018,Sales Rep 18,Ajman,E-commerce,3725.82,4074.27,91.4,AED
+Dec-26,SP-019,Sales Rep 19,Abu Dhabi,Distributor,4426.53,3985.89,111.1,AED
+Dec-26,SP-019,Sales Rep 19,Abu Dhabi,Retail,5292.69,4730.18,111.9,AED
+Dec-26,SP-019,Sales Rep 19,Dubai,Project,292.88,298.05,98.3,AED
+Dec-26,SP-019,Sales Rep 19,Sharjah,Distributor,3343.06,3014.55,110.9,AED
+Dec-26,SP-019,Sales Rep 19,Umm Al Quwain,Distributor,8192.72,7258.21,112.9,AED
+Dec-26,SP-020,Sales Rep 20,Ajman,Distributor,1471.64,1351.06,108.9,AED
+Dec-26,SP-021,Sales Rep 21,Dubai,Retail,4939.94,4956.88,99.7,AED
+Dec-26,SP-021,Sales Rep 21,Sharjah,Project,1544.31,1438.22,107.4,AED
+Dec-26,SP-021,Sales Rep 21,Umm Al Quwain,Distributor,11013.64,11151.35,98.8,AED
+Dec-26,SP-022,Sales Rep 22,Abu Dhabi,Distributor,15016.1,18180.5,82.6,AED
+Dec-26,SP-022,Sales Rep 22,Sharjah,Distributor,2379.47,2862.02,83.1,AED
+Dec-26,SP-022,Sales Rep 22,Sharjah,Retail,9222.45,8166.1,112.9,AED
+Dec-26,SP-023,Sales Rep 23,Dubai,Distributor,3453.57,3076.24,112.3,AED
+Dec-26,SP-023,Sales Rep 23,Fujairah,E-commerce,2981.83,3771.64,79.1,AED
+Dec-26,SP-023,Sales Rep 23,Sharjah,Distributor,6467.94,7516,86.1,AED
+Dec-26,SP-023,Sales Rep 23,Sharjah,Project,4622.7,5943.84,77.8,AED
+Dec-26,SP-023,Sales Rep 23,Umm Al Quwain,Retail,2161.2,2741.68,78.8,AED
+Dec-26,SP-024,Sales Rep 24,Abu Dhabi,Distributor,4200.02,4491.14,93.5,AED
+Dec-26,SP-024,Sales Rep 24,Ajman,Retail,6857.07,7529.08,91.1,AED
+Dec-26,SP-024,Sales Rep 24,Sharjah,Distributor,5131.12,6537.24,78.5,AED
+Dec-26,SP-024,Sales Rep 24,Umm Al Quwain,Retail,1348.28,1332.38,101.2,AED
+NaT,SP-001,Sales Rep 01,Abu Dhabi,Distributor,29997.6,31954.4,93.9,AED
+NaT,SP-001,Sales Rep 01,Abu Dhabi,E-commerce,15474.93,18546.33,83.4,AED
+NaT,SP-001,Sales Rep 01,Abu Dhabi,Project,34803.34,34015.14,102.3,AED
+NaT,SP-001,Sales Rep 01,Abu Dhabi,Retail,45314.98,45758.74,99,AED
+NaT,SP-001,Sales Rep 01,Ajman,Distributor,8061.29,8773.76,91.9,AED
+NaT,SP-001,Sales Rep 01,Ajman,E-commerce,15159.43,14893.91,101.8,AED
+NaT,SP-001,Sales Rep 01,Ajman,Project,14639.3,15353.58,95.3,AED
+NaT,SP-001,Sales Rep 01,Ajman,Retail,6268.44,7023.36,89.3,AED
+NaT,SP-001,Sales Rep 01,Dubai,Distributor,102857.14,125950.43,81.7,AED
+NaT,SP-001,Sales Rep 01,Dubai,E-commerce,27799.99,31892.58,87.2,AED
+NaT,SP-001,Sales Rep 01,Dubai,Project,34020.19,30401.18,111.9,AED
+NaT,SP-001,Sales Rep 01,Dubai,Retail,52478.91,59502.72,88.2,AED
+NaT,SP-001,Sales Rep 01,Fujairah,Distributor,9608.03,8877.31,108.2,AED
+NaT,SP-001,Sales Rep 01,Fujairah,Project,3257.36,3013.29,108.1,AED
+NaT,SP-001,Sales Rep 01,Ras Al Khaimah,Distributor,8401.59,9267.58,90.7,AED
+NaT,SP-001,Sales Rep 01,Ras Al Khaimah,Project,7158.2,9144.26,78.3,AED
+NaT,SP-001,Sales Rep 01,Sharjah,Distributor,23089.19,23983.77,96.3,AED
+NaT,SP-001,Sales Rep 01,Sharjah,E-commerce,9645.48,8762.22,110.1,AED
+NaT,SP-001,Sales Rep 01,Sharjah,Project,4156.57,4040.16,102.9,AED
+NaT,SP-001,Sales Rep 01,Sharjah,Retail,31580.08,29239,108,AED
+NaT,SP-001,Sales Rep 01,Umm Al Quwain,Retail,624.47,801.07,78,AED
+NaT,SP-002,Sales Rep 02,Abu Dhabi,Distributor,53683.23,55136.12,97.4,AED
+NaT,SP-002,Sales Rep 02,Abu Dhabi,E-commerce,51435.42,47981.95,107.2,AED
+NaT,SP-002,Sales Rep 02,Abu Dhabi,Project,9637.11,11153.26,86.4,AED
+NaT,SP-002,Sales Rep 02,Abu Dhabi,Retail,34400.43,39481.66,87.1,AED
+NaT,SP-002,Sales Rep 02,Ajman,Distributor,16756.86,19354.06,86.6,AED
+NaT,SP-002,Sales Rep 02,Ajman,Retail,38389.08,45225.61,84.9,AED
+NaT,SP-002,Sales Rep 02,Dubai,Distributor,120794.77,124485.53,97,AED
+NaT,SP-002,Sales Rep 02,Dubai,E-commerce,45705.92,41522.04,110.1,AED
+NaT,SP-002,Sales Rep 02,Dubai,Project,30714.15,28145.41,109.1,AED
+NaT,SP-002,Sales Rep 02,Dubai,Retail,36866.82,46424.77,79.4,AED
+NaT,SP-002,Sales Rep 02,Fujairah,Distributor,1942.65,2244.95,86.5,AED
+NaT,SP-002,Sales Rep 02,Fujairah,Project,8105.6,7801.27,103.9,AED
+NaT,SP-002,Sales Rep 02,Fujairah,Retail,14692.09,15109.59,97.2,AED
+NaT,SP-002,Sales Rep 02,Ras Al Khaimah,Distributor,13150.77,13230.95,99.4,AED
+NaT,SP-002,Sales Rep 02,Ras Al Khaimah,E-commerce,38386.8,45839.81,83.7,AED
+NaT,SP-002,Sales Rep 02,Ras Al Khaimah,Project,7453.35,8367.77,89.1,AED
+NaT,SP-002,Sales Rep 02,Ras Al Khaimah,Retail,5643.39,5359.76,105.3,AED
+NaT,SP-002,Sales Rep 02,Sharjah,Distributor,44267.06,49690.37,89.1,AED
+NaT,SP-002,Sales Rep 02,Sharjah,E-commerce,4835.4,4383.21,110.3,AED
+NaT,SP-002,Sales Rep 02,Sharjah,Project,5601.9,5356.57,104.6,AED
+NaT,SP-002,Sales Rep 02,Sharjah,Retail,28007.24,31289.16,89.5,AED
+NaT,SP-002,Sales Rep 02,Umm Al Quwain,Distributor,8754.56,9989.02,87.6,AED
+NaT,SP-002,Sales Rep 02,Umm Al Quwain,E-commerce,5396.34,6422.18,84,AED
+NaT,SP-002,Sales Rep 02,Umm Al Quwain,Project,7019.36,7915.34,88.7,AED
+NaT,SP-002,Sales Rep 02,Umm Al Quwain,Retail,760.07,901.48,84.3,AED
+NaT,SP-003,Sales Rep 03,Abu Dhabi,Distributor,11594.67,11314.93,102.5,AED
+NaT,SP-003,Sales Rep 03,Abu Dhabi,E-commerce,41733.75,50250.44,83.1,AED
+NaT,SP-003,Sales Rep 03,Abu Dhabi,Project,6132.2,6032.24,101.7,AED
+NaT,SP-003,Sales Rep 03,Abu Dhabi,Retail,37697.18,41758.73,90.3,AED
+NaT,SP-003,Sales Rep 03,Ajman,Distributor,46684.78,49860.11,93.6,AED
+NaT,SP-003,Sales Rep 03,Ajman,E-commerce,22887.56,24166.28,94.7,AED
+NaT,SP-003,Sales Rep 03,Ajman,Project,1719.7,1851.55,92.9,AED
+NaT,SP-003,Sales Rep 03,Ajman,Retail,8609.44,10659.22,80.8,AED
+NaT,SP-003,Sales Rep 03,Dubai,Distributor,77331.05,69229.46,111.7,AED
+NaT,SP-003,Sales Rep 03,Dubai,E-commerce,27601,31624.06,87.3,AED
+NaT,SP-003,Sales Rep 03,Dubai,Project,49728.81,61125.87,81.4,AED
+NaT,SP-003,Sales Rep 03,Dubai,Retail,16524,20381.5,81.1,AED
+NaT,SP-003,Sales Rep 03,Fujairah,Distributor,16040.06,17642.58,90.9,AED
+NaT,SP-003,Sales Rep 03,Fujairah,E-commerce,820.53,1045.29,78.5,AED
+NaT,SP-003,Sales Rep 03,Fujairah,Retail,2251.38,2828.71,79.6,AED
+NaT,SP-003,Sales Rep 03,Ras Al Khaimah,Distributor,21841.83,26903.95,81.2,AED
+NaT,SP-003,Sales Rep 03,Ras Al Khaimah,E-commerce,6355.02,7979.25,79.6,AED
+NaT,SP-003,Sales Rep 03,Ras Al Khaimah,Project,12326.97,14891.74,82.8,AED
+NaT,SP-003,Sales Rep 03,Ras Al Khaimah,Retail,10583.32,13009.1,81.4,AED
+NaT,SP-003,Sales Rep 03,Sharjah,Distributor,35566.18,31547.63,112.7,AED
+NaT,SP-003,Sales Rep 03,Sharjah,E-commerce,21162.07,20510.91,103.2,AED
+NaT,SP-003,Sales Rep 03,Sharjah,Project,28558.07,32470.4,88,AED
+NaT,SP-003,Sales Rep 03,Sharjah,Retail,1734.94,2236.31,77.6,AED
+NaT,SP-003,Sales Rep 03,Umm Al Quwain,Distributor,4398.36,4886.79,90,AED
+NaT,SP-004,Sales Rep 04,Abu Dhabi,Distributor,40860.38,45117.06,90.6,AED
+NaT,SP-004,Sales Rep 04,Abu Dhabi,E-commerce,24546.11,24556.99,100,AED
+NaT,SP-004,Sales Rep 04,Abu Dhabi,Project,9830.62,11413.65,86.1,AED
+NaT,SP-004,Sales Rep 04,Abu Dhabi,Retail,7055.76,8142.63,86.7,AED
+NaT,SP-004,Sales Rep 04,Ajman,Distributor,14967.52,13305.61,112.5,AED
+NaT,SP-004,Sales Rep 04,Ajman,E-commerce,296.93,273.76,108.5,AED
+NaT,SP-004,Sales Rep 04,Ajman,Retail,3493.35,3362.53,103.9,AED
+NaT,SP-004,Sales Rep 04,Dubai,Distributor,63297.18,62050.46,102,AED
+NaT,SP-004,Sales Rep 04,Dubai,E-commerce,34247.58,40071.18,85.5,AED
+NaT,SP-004,Sales Rep 04,Dubai,Project,12647.18,14149.15,89.4,AED
+NaT,SP-004,Sales Rep 04,Dubai,Retail,81107.52,78341.92,103.5,AED
+NaT,SP-004,Sales Rep 04,Fujairah,Distributor,12587.83,14373.58,87.6,AED
+NaT,SP-004,Sales Rep 04,Fujairah,E-commerce,3274.08,3821.88,85.7,AED
+NaT,SP-004,Sales Rep 04,Fujairah,Retail,979.43,1046.07,93.6,AED
+NaT,SP-004,Sales Rep 04,Ras Al Khaimah,Distributor,15435.75,13638.72,113.2,AED
+NaT,SP-004,Sales Rep 04,Ras Al Khaimah,E-commerce,628.12,654.27,96,AED
+NaT,SP-004,Sales Rep 04,Ras Al Khaimah,Retail,2776.55,2888.69,96.1,AED
+NaT,SP-004,Sales Rep 04,Sharjah,Distributor,16726.87,18301.13,91.4,AED
+NaT,SP-004,Sales Rep 04,Sharjah,E-commerce,25705.55,32094.21,80.1,AED
+NaT,SP-004,Sales Rep 04,Sharjah,Project,14309.33,15428.43,92.7,AED
+NaT,SP-004,Sales Rep 04,Sharjah,Retail,8190.37,8405.49,97.4,AED
+NaT,SP-004,Sales Rep 04,Umm Al Quwain,Distributor,8031.12,8109.39,99,AED
+NaT,SP-004,Sales Rep 04,Umm Al Quwain,E-commerce,3561.8,3253.83,109.5,AED
+NaT,SP-005,Sales Rep 05,Abu Dhabi,Distributor,28500.83,28979.52,98.3,AED
+NaT,SP-005,Sales Rep 05,Abu Dhabi,E-commerce,43444.97,42290.81,102.7,AED
+NaT,SP-005,Sales Rep 05,Abu Dhabi,Project,1837.51,2253.63,81.5,AED
+NaT,SP-005,Sales Rep 05,Abu Dhabi,Retail,18729.03,17310.95,108.2,AED
+NaT,SP-005,Sales Rep 05,Ajman,Distributor,5095.25,6223.02,81.9,AED
+NaT,SP-005,Sales Rep 05,Ajman,E-commerce,11795.67,12903.63,91.4,AED
+NaT,SP-005,Sales Rep 05,Ajman,Project,5299.98,4789.71,110.7,AED
+NaT,SP-005,Sales Rep 05,Ajman,Retail,1723.7,1833.74,94,AED
+NaT,SP-005,Sales Rep 05,Dubai,Distributor,37765.53,40356.7,93.6,AED
+NaT,SP-005,Sales Rep 05,Dubai,E-commerce,23603.39,29120.23,81.1,AED
+NaT,SP-005,Sales Rep 05,Dubai,Project,18884.46,20530.86,92,AED
+NaT,SP-005,Sales Rep 05,Dubai,Retail,34793.61,39282.84,88.6,AED
+NaT,SP-005,Sales Rep 05,Fujairah,Distributor,11757.78,15223.57,77.2,AED
+NaT,SP-005,Sales Rep 05,Fujairah,E-commerce,16328.59,19733.73,82.7,AED
+NaT,SP-005,Sales Rep 05,Fujairah,Project,6817.14,8326.28,81.9,AED
+NaT,SP-005,Sales Rep 05,Fujairah,Retail,10825.81,12066.95,89.7,AED
+NaT,SP-005,Sales Rep 05,Ras Al Khaimah,Distributor,20507.65,23273.02,88.1,AED
+NaT,SP-005,Sales Rep 05,Ras Al Khaimah,E-commerce,24883.2,29873.79,83.3,AED
+NaT,SP-005,Sales Rep 05,Ras Al Khaimah,Retail,8425.62,10509.45,80.2,AED
+NaT,SP-005,Sales Rep 05,Sharjah,Distributor,10641.52,9628.57,110.5,AED
+NaT,SP-005,Sales Rep 05,Sharjah,E-commerce,4157.4,3931.05,105.8,AED
+NaT,SP-005,Sales Rep 05,Sharjah,Project,4679.58,6024.73,77.7,AED
+NaT,SP-005,Sales Rep 05,Sharjah,Retail,6372.11,8259.58,77.1,AED
+NaT,SP-005,Sales Rep 05,Umm Al Quwain,Distributor,3025.26,3068.3,98.6,AED
+NaT,SP-005,Sales Rep 05,Umm Al Quwain,E-commerce,585.76,623.19,94,AED
+NaT,SP-005,Sales Rep 05,Umm Al Quwain,Retail,6200.4,5543.58,111.8,AED
+NaT,SP-006,Sales Rep 06,Abu Dhabi,Distributor,33267.07,36309.75,91.6,AED
+NaT,SP-006,Sales Rep 06,Abu Dhabi,E-commerce,34654.24,41446.77,83.6,AED
+NaT,SP-006,Sales Rep 06,Abu Dhabi,Project,24116.35,23103.31,104.4,AED
+NaT,SP-006,Sales Rep 06,Abu Dhabi,Retail,65626.27,76482.28,85.8,AED
+NaT,SP-006,Sales Rep 06,Ajman,Distributor,15146.44,13411.18,112.9,AED
+NaT,SP-006,Sales Rep 06,Ajman,Project,16673.31,17597.2,94.7,AED
+NaT,SP-006,Sales Rep 06,Ajman,Retail,8837.25,9180.05,96.3,AED
+NaT,SP-006,Sales Rep 06,Dubai,Distributor,37187.69,40359.7,92.1,AED
+NaT,SP-006,Sales Rep 06,Dubai,E-commerce,26091.88,28244.81,92.4,AED
+NaT,SP-006,Sales Rep 06,Dubai,Project,46846.95,52925.16,88.5,AED
+NaT,SP-006,Sales Rep 06,Dubai,Retail,70110.76,80643.59,86.9,AED
+NaT,SP-006,Sales Rep 06,Fujairah,Distributor,9596.83,9518.53,100.8,AED
+NaT,SP-006,Sales Rep 06,Fujairah,E-commerce,11241.79,12712.01,88.4,AED
+NaT,SP-006,Sales Rep 06,Ras Al Khaimah,Distributor,17075.39,19776.78,86.3,AED
+NaT,SP-006,Sales Rep 06,Ras Al Khaimah,E-commerce,13516.6,12887.89,104.9,AED
+NaT,SP-006,Sales Rep 06,Ras Al Khaimah,Project,2992.19,3039.84,98.4,AED
+NaT,SP-006,Sales Rep 06,Ras Al Khaimah,Retail,14928.65,17843.81,83.7,AED
+NaT,SP-006,Sales Rep 06,Sharjah,Distributor,22361.84,24048.83,93,AED
+NaT,SP-006,Sales Rep 06,Sharjah,E-commerce,13021.27,12494.22,104.2,AED
+NaT,SP-006,Sales Rep 06,Sharjah,Retail,29043.62,30497.18,95.2,AED
+NaT,SP-006,Sales Rep 06,Umm Al Quwain,Distributor,4852.66,5444.68,89.1,AED
+NaT,SP-006,Sales Rep 06,Umm Al Quwain,Retail,13390.21,14112.84,94.9,AED
+NaT,SP-007,Sales Rep 07,Abu Dhabi,Distributor,26715.53,34147.01,78.2,AED
+NaT,SP-007,Sales Rep 07,Abu Dhabi,E-commerce,13202.66,15488.91,85.2,AED
+NaT,SP-007,Sales Rep 07,Abu Dhabi,Project,464.72,427.45,108.7,AED
+NaT,SP-007,Sales Rep 07,Abu Dhabi,Retail,15539.11,18537.26,83.8,AED
+NaT,SP-007,Sales Rep 07,Ajman,Distributor,2876.76,2913.78,98.7,AED
+NaT,SP-007,Sales Rep 07,Ajman,E-commerce,27067.81,28965.13,93.4,AED
+NaT,SP-007,Sales Rep 07,Ajman,Project,10679.92,12832.11,83.2,AED
+NaT,SP-007,Sales Rep 07,Ajman,Retail,10033.28,10327.12,97.2,AED
+NaT,SP-007,Sales Rep 07,Dubai,Distributor,83416.39,98602.67,84.6,AED
+NaT,SP-007,Sales Rep 07,Dubai,E-commerce,33900.86,43680.44,77.6,AED
+NaT,SP-007,Sales Rep 07,Dubai,Project,39368.68,39558.12,99.5,AED
+NaT,SP-007,Sales Rep 07,Dubai,Retail,37458.22,45720.29,81.9,AED
+NaT,SP-007,Sales Rep 07,Fujairah,Distributor,19685.56,24132.76,81.6,AED
+NaT,SP-007,Sales Rep 07,Fujairah,Project,2251.38,2484.11,90.6,AED
+NaT,SP-007,Sales Rep 07,Fujairah,Retail,489.34,632.67,77.3,AED
+NaT,SP-007,Sales Rep 07,Ras Al Khaimah,Distributor,5748.86,5839.22,98.5,AED
+NaT,SP-007,Sales Rep 07,Ras Al Khaimah,E-commerce,1430.52,1691.63,84.6,AED
+NaT,SP-007,Sales Rep 07,Ras Al Khaimah,Project,12852.9,14844.74,86.6,AED
+NaT,SP-007,Sales Rep 07,Ras Al Khaimah,Retail,3847.3,4917.69,78.2,AED
+NaT,SP-007,Sales Rep 07,Sharjah,Distributor,44243.41,49590.09,89.2,AED
+NaT,SP-007,Sales Rep 07,Sharjah,E-commerce,2441.37,2198.17,111.1,AED
+NaT,SP-007,Sales Rep 07,Sharjah,Project,4918.35,4560.54,107.8,AED
+NaT,SP-007,Sales Rep 07,Sharjah,Retail,20919.23,22983.18,91,AED
+NaT,SP-007,Sales Rep 07,Umm Al Quwain,Distributor,5828.64,7450.62,78.2,AED
+NaT,SP-007,Sales Rep 07,Umm Al Quwain,E-commerce,11169.97,13403.93,83.3,AED
+NaT,SP-007,Sales Rep 07,Umm Al Quwain,Project,17162.56,15845.69,108.3,AED
+NaT,SP-007,Sales Rep 07,Umm Al Quwain,Retail,4170.65,3866.74,107.9,AED
+NaT,SP-008,Sales Rep 08,Abu Dhabi,Distributor,55327.13,65786.26,84.1,AED
+NaT,SP-008,Sales Rep 08,Abu Dhabi,E-commerce,5881.93,6352.81,92.6,AED
+NaT,SP-008,Sales Rep 08,Abu Dhabi,Project,13430.15,13226.76,101.5,AED
+NaT,SP-008,Sales Rep 08,Abu Dhabi,Retail,16411.34,16042.64,102.3,AED
+NaT,SP-008,Sales Rep 08,Ajman,Distributor,9898.43,12305.06,80.4,AED
+NaT,SP-008,Sales Rep 08,Ajman,E-commerce,18080.67,16477.25,109.7,AED
+NaT,SP-008,Sales Rep 08,Ajman,Project,3574.6,3836.18,93.2,AED
+NaT,SP-008,Sales Rep 08,Ajman,Retail,12096.11,12101.88,100,AED
+NaT,SP-008,Sales Rep 08,Dubai,Distributor,61679.59,65170.23,94.6,AED
+NaT,SP-008,Sales Rep 08,Dubai,E-commerce,25131.83,32599.46,77.1,AED
+NaT,SP-008,Sales Rep 08,Dubai,Project,25246.45,29098.65,86.8,AED
+NaT,SP-008,Sales Rep 08,Dubai,Retail,52201.42,47258.96,110.5,AED
+NaT,SP-008,Sales Rep 08,Fujairah,Distributor,6641.48,6998.51,94.9,AED
+NaT,SP-008,Sales Rep 08,Fujairah,E-commerce,2699.24,3356.71,80.4,AED
+NaT,SP-008,Sales Rep 08,Fujairah,Project,3044.88,3945.43,77.2,AED
+NaT,SP-008,Sales Rep 08,Fujairah,Retail,455.02,402.18,113.1,AED
+NaT,SP-008,Sales Rep 08,Ras Al Khaimah,Distributor,3388.37,3847.76,88.1,AED
+NaT,SP-008,Sales Rep 08,Ras Al Khaimah,E-commerce,17786.73,17163.39,103.6,AED
+NaT,SP-008,Sales Rep 08,Ras Al Khaimah,Project,1725.03,2050.71,84.1,AED
+NaT,SP-008,Sales Rep 08,Ras Al Khaimah,Retail,4113.16,5334.13,77.1,AED
+NaT,SP-008,Sales Rep 08,Sharjah,Distributor,32570.98,40420,80.6,AED
+NaT,SP-008,Sales Rep 08,Sharjah,E-commerce,8058.22,7847.12,102.7,AED
+NaT,SP-008,Sales Rep 08,Sharjah,Project,10590.69,11249.91,94.1,AED
+NaT,SP-008,Sales Rep 08,Sharjah,Retail,33537.28,39408.65,85.1,AED
+NaT,SP-008,Sales Rep 08,Umm Al Quwain,Distributor,11936.72,11394.08,104.8,AED
+NaT,SP-008,Sales Rep 08,Umm Al Quwain,E-commerce,8118.56,8797.63,92.3,AED
+NaT,SP-008,Sales Rep 08,Umm Al Quwain,Retail,14739.61,16122.79,91.4,AED
+NaT,SP-009,Sales Rep 09,Abu Dhabi,Distributor,25193.73,26702.76,94.3,AED
+NaT,SP-009,Sales Rep 09,Abu Dhabi,E-commerce,19290.4,18989.9,101.6,AED
+NaT,SP-009,Sales Rep 09,Abu Dhabi,Project,19351.87,22114.43,87.5,AED
+NaT,SP-009,Sales Rep 09,Abu Dhabi,Retail,34347.06,40995.03,83.8,AED
+NaT,SP-009,Sales Rep 09,Ajman,Distributor,4671.87,5877.11,79.5,AED
+NaT,SP-009,Sales Rep 09,Ajman,Project,16128.67,16745.84,96.3,AED
+NaT,SP-009,Sales Rep 09,Ajman,Retail,6469.26,7562.72,85.5,AED
+NaT,SP-009,Sales Rep 09,Dubai,Distributor,59072.88,73175.13,80.7,AED
+NaT,SP-009,Sales Rep 09,Dubai,E-commerce,27731.03,33458.01,82.9,AED
+NaT,SP-009,Sales Rep 09,Dubai,Project,15324.15,17205.88,89.1,AED
+NaT,SP-009,Sales Rep 09,Dubai,Retail,18510.57,18187.9,101.8,AED
+NaT,SP-009,Sales Rep 09,Fujairah,Distributor,7743.7,8842.85,87.6,AED
+NaT,SP-009,Sales Rep 09,Fujairah,E-commerce,1951.43,2443.21,79.9,AED
+NaT,SP-009,Sales Rep 09,Fujairah,Retail,2570.58,2411.54,106.6,AED
+NaT,SP-009,Sales Rep 09,Ras Al Khaimah,Distributor,6767.36,8141.87,83.1,AED
+NaT,SP-009,Sales Rep 09,Ras Al Khaimah,E-commerce,4521.57,4837.49,93.5,AED
+NaT,SP-009,Sales Rep 09,Ras Al Khaimah,Retail,2319.3,2371.21,97.8,AED
+NaT,SP-009,Sales Rep 09,Sharjah,Distributor,61132.79,61930.74,98.7,AED
+NaT,SP-009,Sales Rep 09,Sharjah,E-commerce,5006.23,6257.11,80,AED
+NaT,SP-009,Sales Rep 09,Sharjah,Project,3482.95,3558.33,97.9,AED
+NaT,SP-009,Sales Rep 09,Sharjah,Retail,5206.36,5610.44,92.8,AED
+NaT,SP-009,Sales Rep 09,Umm Al Quwain,Distributor,34163.9,37675.8,90.7,AED
+NaT,SP-009,Sales Rep 09,Umm Al Quwain,E-commerce,5992.13,7670.71,78.1,AED
+NaT,SP-009,Sales Rep 09,Umm Al Quwain,Retail,4034.74,3776.76,106.8,AED
+NaT,SP-010,Sales Rep 10,Abu Dhabi,Distributor,15495.59,14888.15,104.1,AED
+NaT,SP-010,Sales Rep 10,Abu Dhabi,E-commerce,19463.22,21573.9,90.2,AED
+NaT,SP-010,Sales Rep 10,Abu Dhabi,Project,5029.18,6165.94,81.6,AED
+NaT,SP-010,Sales Rep 10,Abu Dhabi,Retail,40095.38,38694.55,103.6,AED
+NaT,SP-010,Sales Rep 10,Ajman,Distributor,12807.68,12164.72,105.3,AED
+NaT,SP-010,Sales Rep 10,Ajman,E-commerce,5184.6,5148.95,100.7,AED
+NaT,SP-010,Sales Rep 10,Ajman,Retail,3229.63,3760.7,85.9,AED
+NaT,SP-010,Sales Rep 10,Dubai,Distributor,70648.17,88099.65,80.2,AED
+NaT,SP-010,Sales Rep 10,Dubai,E-commerce,9601.13,9035.09,106.3,AED
+NaT,SP-010,Sales Rep 10,Dubai,Project,17454.5,16010.01,109,AED
+NaT,SP-010,Sales Rep 10,Dubai,Retail,69712.53,64570.72,108,AED
+NaT,SP-010,Sales Rep 10,Fujairah,Distributor,6174.56,6795.97,90.9,AED
+NaT,SP-010,Sales Rep 10,Fujairah,E-commerce,4281.87,4976.05,86,AED
+NaT,SP-010,Sales Rep 10,Fujairah,Project,29302.63,35298.46,83,AED
+NaT,SP-010,Sales Rep 10,Ras Al Khaimah,Distributor,30355.3,35831.63,84.7,AED
+NaT,SP-010,Sales Rep 10,Ras Al Khaimah,E-commerce,8833.38,10325.94,85.5,AED
+NaT,SP-010,Sales Rep 10,Ras Al Khaimah,Retail,9706.43,12248.5,79.2,AED
+NaT,SP-010,Sales Rep 10,Sharjah,Distributor,25015.94,25983.81,96.3,AED
+NaT,SP-010,Sales Rep 10,Sharjah,Project,8650.1,11010.89,78.6,AED
+NaT,SP-010,Sales Rep 10,Sharjah,Retail,22463.2,28811.41,78,AED
+NaT,SP-010,Sales Rep 10,Umm Al Quwain,Distributor,6368.08,6275.07,101.5,AED
+NaT,SP-010,Sales Rep 10,Umm Al Quwain,E-commerce,2019.95,2132.15,94.7,AED
+NaT,SP-011,Sales Rep 11,Abu Dhabi,Distributor,25093.77,30571.28,82.1,AED
+NaT,SP-011,Sales Rep 11,Abu Dhabi,E-commerce,17705.2,22664.84,78.1,AED
+NaT,SP-011,Sales Rep 11,Abu Dhabi,Project,10193.74,13241.83,77,AED
+NaT,SP-011,Sales Rep 11,Abu Dhabi,Retail,19960.82,22868.91,87.3,AED
+NaT,SP-011,Sales Rep 11,Ajman,Distributor,2166.68,1929.05,112.3,AED
+NaT,SP-011,Sales Rep 11,Ajman,E-commerce,1380.44,1611.67,85.7,AED
+NaT,SP-011,Sales Rep 11,Ajman,Project,6148.3,6300.21,97.6,AED
+NaT,SP-011,Sales Rep 11,Ajman,Retail,17994.16,23343.86,77.1,AED
+NaT,SP-011,Sales Rep 11,Dubai,Distributor,32629.98,35149.84,92.8,AED
+NaT,SP-011,Sales Rep 11,Dubai,E-commerce,37174.41,44539.34,83.5,AED
+NaT,SP-011,Sales Rep 11,Dubai,Project,2511.84,3003.86,83.6,AED
+NaT,SP-011,Sales Rep 11,Dubai,Retail,16987.81,19908.47,85.3,AED
+NaT,SP-011,Sales Rep 11,Fujairah,Distributor,12468.18,13135.82,94.9,AED
+NaT,SP-011,Sales Rep 11,Fujairah,E-commerce,12822.52,11800.73,108.7,AED
+NaT,SP-011,Sales Rep 11,Fujairah,Retail,5416.6,7020.83,77.2,AED
+NaT,SP-011,Sales Rep 11,Ras Al Khaimah,Distributor,4020.64,3857.68,104.2,AED
+NaT,SP-011,Sales Rep 11,Ras Al Khaimah,E-commerce,629.7,586.63,107.3,AED
+NaT,SP-011,Sales Rep 11,Ras Al Khaimah,Project,3825.4,4347.56,88,AED
+NaT,SP-011,Sales Rep 11,Ras Al Khaimah,Retail,50422.39,48159.35,104.7,AED
+NaT,SP-011,Sales Rep 11,Sharjah,Distributor,20039.54,22448.35,89.3,AED
+NaT,SP-011,Sales Rep 11,Sharjah,E-commerce,6402.94,6388.97,100.2,AED
+NaT,SP-011,Sales Rep 11,Sharjah,Project,19133.1,23039.99,83,AED
+NaT,SP-011,Sales Rep 11,Sharjah,Retail,32950.81,38860.35,84.8,AED
+NaT,SP-011,Sales Rep 11,Umm Al Quwain,Distributor,16967.94,16183.93,104.8,AED
+NaT,SP-011,Sales Rep 11,Umm Al Quwain,Project,6224.52,7993.91,77.9,AED
+NaT,SP-011,Sales Rep 11,Umm Al Quwain,Retail,9491.04,9240.73,102.7,AED
+NaT,SP-012,Sales Rep 12,Abu Dhabi,Distributor,61727.05,67552.85,91.4,AED
+NaT,SP-012,Sales Rep 12,Abu Dhabi,E-commerce,17793.52,20868.72,85.3,AED
+NaT,SP-012,Sales Rep 12,Abu Dhabi,Project,30338.24,37745.53,80.4,AED
+NaT,SP-012,Sales Rep 12,Abu Dhabi,Retail,44351.84,53266.66,83.3,AED
+NaT,SP-012,Sales Rep 12,Ajman,Distributor,15447.7,19143.16,80.7,AED
+NaT,SP-012,Sales Rep 12,Ajman,E-commerce,13890.67,13305.6,104.4,AED
+NaT,SP-012,Sales Rep 12,Ajman,Retail,1544.31,1515.08,101.9,AED
+NaT,SP-012,Sales Rep 12,Dubai,Distributor,33132.96,37224.93,89,AED
+NaT,SP-012,Sales Rep 12,Dubai,E-commerce,38039.19,47334.73,80.4,AED
+NaT,SP-012,Sales Rep 12,Dubai,Project,15215.23,13995.17,108.7,AED
+NaT,SP-012,Sales Rep 12,Dubai,Retail,37009.18,40367.99,91.7,AED
+NaT,SP-012,Sales Rep 12,Fujairah,Distributor,9265.04,9221.69,100.5,AED
+NaT,SP-012,Sales Rep 12,Fujairah,E-commerce,2466.17,2551.46,96.7,AED
+NaT,SP-012,Sales Rep 12,Fujairah,Retail,1880.16,1705.41,110.2,AED
+NaT,SP-012,Sales Rep 12,Ras Al Khaimah,Distributor,8384.65,9277.16,90.4,AED
+NaT,SP-012,Sales Rep 12,Ras Al Khaimah,E-commerce,6060.02,5750.71,105.4,AED
+NaT,SP-012,Sales Rep 12,Ras Al Khaimah,Project,2956.84,3271.11,90.4,AED
+NaT,SP-012,Sales Rep 12,Ras Al Khaimah,Retail,20519.49,22623.39,90.7,AED
+NaT,SP-012,Sales Rep 12,Sharjah,Distributor,18845.95,23885.96,78.9,AED
+NaT,SP-012,Sales Rep 12,Sharjah,E-commerce,17531.06,17187.37,102,AED
+NaT,SP-012,Sales Rep 12,Sharjah,Project,9469.12,9371.94,101,AED
+NaT,SP-012,Sales Rep 12,Sharjah,Retail,30953.25,27285.66,113.4,AED
+NaT,SP-012,Sales Rep 12,Umm Al Quwain,Distributor,16617.42,20838.69,79.7,AED
+NaT,SP-012,Sales Rep 12,Umm Al Quwain,E-commerce,9244.17,9482.72,97.5,AED
+NaT,SP-013,Sales Rep 13,Abu Dhabi,Distributor,64395.53,62744.19,102.6,AED
+NaT,SP-013,Sales Rep 13,Abu Dhabi,E-commerce,45224.56,43653.94,103.6,AED
+NaT,SP-013,Sales Rep 13,Abu Dhabi,Project,25250.21,31922.31,79.1,AED
+NaT,SP-013,Sales Rep 13,Abu Dhabi,Retail,24751.69,27032.22,91.6,AED
+NaT,SP-013,Sales Rep 13,Ajman,Distributor,2006.37,2128.88,94.2,AED
+NaT,SP-013,Sales Rep 13,Ajman,Project,1972.54,1893.89,104.2,AED
+NaT,SP-013,Sales Rep 13,Ajman,Retail,10753.27,12478.63,86.2,AED
+NaT,SP-013,Sales Rep 13,Dubai,Distributor,20668.51,25749.92,80.3,AED
+NaT,SP-013,Sales Rep 13,Dubai,E-commerce,21952.16,19401.54,113.1,AED
+NaT,SP-013,Sales Rep 13,Dubai,Project,10373.84,13415.64,77.3,AED
+NaT,SP-013,Sales Rep 13,Dubai,Retail,33510.43,37646.29,89,AED
+NaT,SP-013,Sales Rep 13,Fujairah,Distributor,13558.62,16231.08,83.5,AED
+NaT,SP-013,Sales Rep 13,Fujairah,Project,12435.96,15911.98,78.2,AED
+NaT,SP-013,Sales Rep 13,Fujairah,Retail,2726.98,2812.39,97,AED
+NaT,SP-013,Sales Rep 13,Ras Al Khaimah,Distributor,16653.88,15356.71,108.4,AED
+NaT,SP-013,Sales Rep 13,Ras Al Khaimah,E-commerce,2655.33,3260.46,81.4,AED
+NaT,SP-013,Sales Rep 13,Ras Al Khaimah,Project,1402.9,1531.37,91.6,AED
+NaT,SP-013,Sales Rep 13,Ras Al Khaimah,Retail,2924.99,3450.88,84.8,AED
+NaT,SP-013,Sales Rep 13,Sharjah,Distributor,27213.88,31426.12,86.6,AED
+NaT,SP-013,Sales Rep 13,Sharjah,E-commerce,12032.03,11055.02,108.8,AED
+NaT,SP-013,Sales Rep 13,Sharjah,Project,3903.75,3677.56,106.2,AED
+NaT,SP-013,Sales Rep 13,Sharjah,Retail,46428.53,55270.42,84,AED
+NaT,SP-013,Sales Rep 13,Umm Al Quwain,Distributor,10202.34,10549.3,96.7,AED
+NaT,SP-013,Sales Rep 13,Umm Al Quwain,E-commerce,1923.65,2116.58,90.9,AED
+NaT,SP-013,Sales Rep 13,Umm Al Quwain,Retail,15931.37,15174.63,105,AED
+NaT,SP-014,Sales Rep 14,Abu Dhabi,Distributor,32628.83,36112.15,90.4,AED
+NaT,SP-014,Sales Rep 14,Abu Dhabi,E-commerce,8401.59,10594.69,79.3,AED
+NaT,SP-014,Sales Rep 14,Abu Dhabi,Project,16732.36,16929.23,98.8,AED
+NaT,SP-014,Sales Rep 14,Abu Dhabi,Retail,44503.75,44624.46,99.7,AED
+NaT,SP-014,Sales Rep 14,Ajman,Distributor,10343.75,11818.2,87.5,AED
+NaT,SP-014,Sales Rep 14,Ajman,Project,12872.5,12939.23,99.5,AED
+NaT,SP-014,Sales Rep 14,Ajman,Retail,10657.71,11109.3,95.9,AED
+NaT,SP-014,Sales Rep 14,Dubai,Distributor,53385.99,62343.81,85.6,AED
+NaT,SP-014,Sales Rep 14,Dubai,E-commerce,33441.64,36786.39,90.9,AED
+NaT,SP-014,Sales Rep 14,Dubai,Project,7024.01,8757.22,80.2,AED
+NaT,SP-014,Sales Rep 14,Dubai,Retail,36838.19,40745.67,90.4,AED
+NaT,SP-014,Sales Rep 14,Fujairah,Distributor,26622.93,25786.39,103.2,AED
+NaT,SP-014,Sales Rep 14,Fujairah,Retail,2714.69,3046.37,89.1,AED
+NaT,SP-014,Sales Rep 14,Ras Al Khaimah,Distributor,18109.58,22409.45,80.8,AED
+NaT,SP-014,Sales Rep 14,Ras Al Khaimah,E-commerce,2250.45,2494.93,90.2,AED
+NaT,SP-014,Sales Rep 14,Ras Al Khaimah,Project,9263.63,8841.02,104.8,AED
+NaT,SP-014,Sales Rep 14,Ras Al Khaimah,Retail,14273.45,16145.47,88.4,AED
+NaT,SP-014,Sales Rep 14,Sharjah,Distributor,3493.35,4029.4,86.7,AED
+NaT,SP-014,Sales Rep 14,Sharjah,E-commerce,4859.76,4867.45,99.8,AED
+NaT,SP-014,Sales Rep 14,Sharjah,Project,11513.46,12389.28,92.9,AED
+NaT,SP-014,Sales Rep 14,Sharjah,Retail,4142.45,5167.92,80.2,AED
+NaT,SP-014,Sales Rep 14,Umm Al Quwain,Distributor,1538.54,1491.86,103.1,AED
+NaT,SP-014,Sales Rep 14,Umm Al Quwain,E-commerce,2783.89,2694.59,103.3,AED
+NaT,SP-015,Sales Rep 15,Abu Dhabi,Distributor,32738.89,34263.96,95.5,AED
+NaT,SP-015,Sales Rep 15,Abu Dhabi,E-commerce,19987.26,19637.81,101.8,AED
+NaT,SP-015,Sales Rep 15,Abu Dhabi,Project,6901.74,8543.05,80.8,AED
+NaT,SP-015,Sales Rep 15,Abu Dhabi,Retail,38946.95,39074.53,99.7,AED
+NaT,SP-015,Sales Rep 15,Ajman,Distributor,21941.56,19694.52,111.4,AED
+NaT,SP-015,Sales Rep 15,Ajman,E-commerce,4716.75,5080.02,92.8,AED
+NaT,SP-015,Sales Rep 15,Ajman,Retail,15207.13,18135.6,83.9,AED
+NaT,SP-015,Sales Rep 15,Dubai,Distributor,31630.52,40687.22,77.7,AED
+NaT,SP-015,Sales Rep 15,Dubai,E-commerce,51622.05,48728.35,105.9,AED
+NaT,SP-015,Sales Rep 15,Dubai,Project,45119.4,54286.98,83.1,AED
+NaT,SP-015,Sales Rep 15,Dubai,Retail,29708.47,29083.37,102.1,AED
+NaT,SP-015,Sales Rep 15,Fujairah,Distributor,1696.71,1640.96,103.4,AED
+NaT,SP-015,Sales Rep 15,Fujairah,E-commerce,6268.76,7861.22,79.7,AED
+NaT,SP-015,Sales Rep 15,Fujairah,Retail,1403.66,1418.92,98.9,AED
+NaT,SP-015,Sales Rep 15,Ras Al Khaimah,Distributor,19716.78,17757.38,111,AED
+NaT,SP-015,Sales Rep 15,Ras Al Khaimah,E-commerce,22103.17,27112.99,81.5,AED
+NaT,SP-015,Sales Rep 15,Ras Al Khaimah,Project,3460.02,3457.5,100.1,AED
+NaT,SP-015,Sales Rep 15,Ras Al Khaimah,Retail,17869.52,22376.86,79.9,AED
+NaT,SP-015,Sales Rep 15,Sharjah,Distributor,21156.26,23056.86,91.8,AED
+NaT,SP-015,Sales Rep 15,Sharjah,E-commerce,22551,25252.71,89.3,AED
+NaT,SP-015,Sales Rep 15,Sharjah,Project,11900.9,13630.21,87.3,AED
+NaT,SP-015,Sales Rep 15,Sharjah,Retail,16817.32,17858.4,94.2,AED
+NaT,SP-015,Sales Rep 15,Umm Al Quwain,Distributor,674.14,876.03,77,AED
+NaT,SP-015,Sales Rep 15,Umm Al Quwain,Project,2341.08,2310.02,101.3,AED
+NaT,SP-015,Sales Rep 15,Umm Al Quwain,Retail,2488.14,2870.91,86.7,AED
+NaT,SP-016,Sales Rep 16,Abu Dhabi,Distributor,39489.64,38442.35,102.7,AED
+NaT,SP-016,Sales Rep 16,Abu Dhabi,E-commerce,12252.35,15913.78,77,AED
+NaT,SP-016,Sales Rep 16,Abu Dhabi,Project,20627.35,18451.56,111.8,AED
+NaT,SP-016,Sales Rep 16,Abu Dhabi,Retail,46772.4,59680.17,78.4,AED
+NaT,SP-016,Sales Rep 16,Ajman,Distributor,36090.74,32685.45,110.4,AED
+NaT,SP-016,Sales Rep 16,Ajman,E-commerce,5915.48,7567.76,78.2,AED
+NaT,SP-016,Sales Rep 16,Ajman,Project,3214.3,2960.78,108.6,AED
+NaT,SP-016,Sales Rep 16,Ajman,Retail,9613.04,10123.11,95,AED
+NaT,SP-016,Sales Rep 16,Dubai,Distributor,37235.74,44787.65,83.1,AED
+NaT,SP-016,Sales Rep 16,Dubai,E-commerce,22702.5,24092.89,94.2,AED
+NaT,SP-016,Sales Rep 16,Dubai,Project,6748.88,8730.27,77.3,AED
+NaT,SP-016,Sales Rep 16,Dubai,Retail,26514.51,34146.97,77.6,AED
+NaT,SP-016,Sales Rep 16,Fujairah,Distributor,3370.01,3707.51,90.9,AED
+NaT,SP-016,Sales Rep 16,Fujairah,Retail,27741.38,28639.92,96.9,AED
+NaT,SP-016,Sales Rep 16,Ras Al Khaimah,Distributor,14342.84,14538.26,98.7,AED
+NaT,SP-016,Sales Rep 16,Ras Al Khaimah,E-commerce,6573.1,5984.12,109.8,AED
+NaT,SP-016,Sales Rep 16,Ras Al Khaimah,Retail,277.47,331.59,83.7,AED
+NaT,SP-016,Sales Rep 16,Sharjah,Distributor,19229.69,21230.29,90.6,AED
+NaT,SP-016,Sales Rep 16,Sharjah,E-commerce,14094.33,14364.12,98.1,AED
+NaT,SP-016,Sales Rep 16,Sharjah,Project,9440.91,10747.86,87.8,AED
+NaT,SP-016,Sales Rep 16,Sharjah,Retail,35255.44,44742.73,78.8,AED
+NaT,SP-016,Sales Rep 16,Umm Al Quwain,Distributor,3383.71,4329.64,78.2,AED
+NaT,SP-016,Sales Rep 16,Umm Al Quwain,E-commerce,6187.41,5840.61,105.9,AED
+NaT,SP-016,Sales Rep 16,Umm Al Quwain,Retail,20120.03,25269.29,79.6,AED
+NaT,SP-017,Sales Rep 17,Abu Dhabi,Distributor,68561.04,70469.64,97.3,AED
+NaT,SP-017,Sales Rep 17,Abu Dhabi,E-commerce,14175.3,17021.69,83.3,AED
+NaT,SP-017,Sales Rep 17,Abu Dhabi,Project,20378.01,18823.55,108.3,AED
+NaT,SP-017,Sales Rep 17,Abu Dhabi,Retail,47546.48,41877.5,113.5,AED
+NaT,SP-017,Sales Rep 17,Ajman,Distributor,28841.44,29162.26,98.9,AED
+NaT,SP-017,Sales Rep 17,Ajman,E-commerce,3994.36,4231.37,94.4,AED
+NaT,SP-017,Sales Rep 17,Ajman,Project,8247.42,7383.76,111.7,AED
+NaT,SP-017,Sales Rep 17,Ajman,Retail,6607.29,7843.3,84.2,AED
+NaT,SP-017,Sales Rep 17,Dubai,Distributor,18345.59,22108.96,83,AED
+NaT,SP-017,Sales Rep 17,Dubai,E-commerce,12847.68,15339.26,83.8,AED
+NaT,SP-017,Sales Rep 17,Dubai,Project,7593.26,9041.33,84,AED
+NaT,SP-017,Sales Rep 17,Dubai,Retail,20703.69,25092.05,82.5,AED
+NaT,SP-017,Sales Rep 17,Fujairah,Distributor,6824.85,6529.44,104.5,AED
+NaT,SP-017,Sales Rep 17,Fujairah,E-commerce,3524.07,3677.63,95.8,AED
+NaT,SP-017,Sales Rep 17,Fujairah,Project,11141.03,9832.78,113.3,AED
+NaT,SP-017,Sales Rep 17,Fujairah,Retail,926.71,978.52,94.7,AED
+NaT,SP-017,Sales Rep 17,Ras Al Khaimah,Distributor,27469.53,24376.1,112.7,AED
+NaT,SP-017,Sales Rep 17,Sharjah,Distributor,29086.57,26865.51,108.3,AED
+NaT,SP-017,Sales Rep 17,Sharjah,E-commerce,8967.46,8877.57,101,AED
+NaT,SP-017,Sales Rep 17,Sharjah,Project,18658.55,21592.63,86.4,AED
+NaT,SP-017,Sales Rep 17,Sharjah,Retail,7682.7,7403.71,103.8,AED
+NaT,SP-017,Sales Rep 17,Umm Al Quwain,Distributor,40455.5,49691.93,81.4,AED
+NaT,SP-017,Sales Rep 17,Umm Al Quwain,Retail,8550.4,9766.17,87.6,AED
+NaT,SP-018,Sales Rep 18,Abu Dhabi,Distributor,57907.46,73066.82,79.3,AED
+NaT,SP-018,Sales Rep 18,Abu Dhabi,E-commerce,20593.93,24342.09,84.6,AED
+NaT,SP-018,Sales Rep 18,Abu Dhabi,Project,3875.35,4860.88,79.7,AED
+NaT,SP-018,Sales Rep 18,Abu Dhabi,Retail,26021.82,24364.78,106.8,AED
+NaT,SP-018,Sales Rep 18,Ajman,Distributor,22253.58,22501.72,98.9,AED
+NaT,SP-018,Sales Rep 18,Ajman,E-commerce,2290.02,2085.04,109.8,AED
+NaT,SP-018,Sales Rep 18,Ajman,Retail,757.25,673.98,112.4,AED
+NaT,SP-018,Sales Rep 18,Dubai,Distributor,37437.2,39059.05,95.8,AED
+NaT,SP-018,Sales Rep 18,Dubai,E-commerce,10852.51,11790.98,92,AED
+NaT,SP-018,Sales Rep 18,Dubai,Project,32242.35,35744.71,90.2,AED
+NaT,SP-018,Sales Rep 18,Dubai,Retail,32842.42,33307.76,98.6,AED
+NaT,SP-018,Sales Rep 18,Fujairah,Distributor,13094.02,14111.01,92.8,AED
+NaT,SP-018,Sales Rep 18,Ras Al Khaimah,Distributor,21001.79,26684.02,78.7,AED
+NaT,SP-018,Sales Rep 18,Ras Al Khaimah,E-commerce,4183.51,5172.14,80.9,AED
+NaT,SP-018,Sales Rep 18,Ras Al Khaimah,Project,11937.85,11244.86,106.2,AED
+NaT,SP-018,Sales Rep 18,Ras Al Khaimah,Retail,35322.03,32213.14,109.7,AED
+NaT,SP-018,Sales Rep 18,Sharjah,Distributor,17909.41,18386.54,97.4,AED
+NaT,SP-018,Sales Rep 18,Sharjah,E-commerce,6709.54,8369.73,80.2,AED
+NaT,SP-018,Sales Rep 18,Sharjah,Project,14406.52,18191.02,79.2,AED
+NaT,SP-018,Sales Rep 18,Sharjah,Retail,29195.06,29049.04,100.5,AED
+NaT,SP-018,Sales Rep 18,Umm Al Quwain,E-commerce,757.25,951.64,79.6,AED
+NaT,SP-018,Sales Rep 18,Umm Al Quwain,Project,5948.24,7168.57,83,AED
+NaT,SP-019,Sales Rep 19,Abu Dhabi,Distributor,27953.39,31317.27,89.3,AED
+NaT,SP-019,Sales Rep 19,Abu Dhabi,E-commerce,18446.14,18917.42,97.5,AED
+NaT,SP-019,Sales Rep 19,Abu Dhabi,Project,14293.49,17035.91,83.9,AED
+NaT,SP-019,Sales Rep 19,Abu Dhabi,Retail,12934.65,15984.61,80.9,AED
+NaT,SP-019,Sales Rep 19,Ajman,Distributor,2075.82,1838.92,112.9,AED
+NaT,SP-019,Sales Rep 19,Ajman,E-commerce,10823.48,9871.35,109.6,AED
+NaT,SP-019,Sales Rep 19,Ajman,Project,6666.27,6055.79,110.1,AED
+NaT,SP-019,Sales Rep 19,Ajman,Retail,12985.18,16471.73,78.8,AED
+NaT,SP-019,Sales Rep 19,Dubai,Distributor,36826.25,43033.21,85.6,AED
+NaT,SP-019,Sales Rep 19,Dubai,E-commerce,26313.3,31510.14,83.5,AED
+NaT,SP-019,Sales Rep 19,Dubai,Project,13404.77,15267.35,87.8,AED
+NaT,SP-019,Sales Rep 19,Dubai,Retail,29552.66,30659.18,96.4,AED
+NaT,SP-019,Sales Rep 19,Fujairah,Distributor,32162.04,30584.52,105.2,AED
+NaT,SP-019,Sales Rep 19,Fujairah,E-commerce,14906.38,17257.32,86.4,AED
+NaT,SP-019,Sales Rep 19,Fujairah,Project,5160.15,4596.27,112.3,AED
+NaT,SP-019,Sales Rep 19,Fujairah,Retail,1799.51,1845.12,97.5,AED
+NaT,SP-019,Sales Rep 19,Ras Al Khaimah,Distributor,1458.58,1853.35,78.7,AED
+NaT,SP-019,Sales Rep 19,Ras Al Khaimah,E-commerce,13317.66,11889.76,112,AED
+NaT,SP-019,Sales Rep 19,Ras Al Khaimah,Retail,6014.01,6367.47,94.4,AED
+NaT,SP-019,Sales Rep 19,Sharjah,Distributor,20228.72,21577.83,93.7,AED
+NaT,SP-019,Sales Rep 19,Sharjah,E-commerce,3840.93,3787.48,101.4,AED
+NaT,SP-019,Sales Rep 19,Sharjah,Project,7464.42,7634.04,97.8,AED
+NaT,SP-019,Sales Rep 19,Sharjah,Retail,30203.94,38378.29,78.7,AED
+NaT,SP-019,Sales Rep 19,Umm Al Quwain,Distributor,2615.74,3023.7,86.5,AED
+NaT,SP-019,Sales Rep 19,Umm Al Quwain,E-commerce,1115.67,1345.5,82.9,AED
+NaT,SP-020,Sales Rep 20,Abu Dhabi,Distributor,66688.21,72679.39,91.8,AED
+NaT,SP-020,Sales Rep 20,Abu Dhabi,E-commerce,24814.72,22676.76,109.4,AED
+NaT,SP-020,Sales Rep 20,Abu Dhabi,Project,30329.52,32486.99,93.4,AED
+NaT,SP-020,Sales Rep 20,Abu Dhabi,Retail,38320.42,45959.58,83.4,AED
+NaT,SP-020,Sales Rep 20,Ajman,Distributor,3412.76,3514.7,97.1,AED
+NaT,SP-020,Sales Rep 20,Ajman,E-commerce,1662.51,1976.6,84.1,AED
+NaT,SP-020,Sales Rep 20,Ajman,Project,4672.49,4241.29,110.2,AED
+NaT,SP-020,Sales Rep 20,Ajman,Retail,10073.51,11246.28,89.6,AED
+NaT,SP-020,Sales Rep 20,Dubai,Distributor,43733.06,53172.8,82.2,AED
+NaT,SP-020,Sales Rep 20,Dubai,E-commerce,69522.89,77310.1,89.9,AED
+NaT,SP-020,Sales Rep 20,Dubai,Project,17886.19,16985.63,105.3,AED
+NaT,SP-020,Sales Rep 20,Dubai,Retail,47440.94,56766.5,83.6,AED
+NaT,SP-020,Sales Rep 20,Fujairah,Distributor,46503.69,52231.82,89,AED
+NaT,SP-020,Sales Rep 20,Ras Al Khaimah,Distributor,11840.41,11198.4,105.7,AED
+NaT,SP-020,Sales Rep 20,Ras Al Khaimah,E-commerce,7999.86,9797.35,81.7,AED
+NaT,SP-020,Sales Rep 20,Ras Al Khaimah,Project,14676.82,14024.57,104.7,AED
+NaT,SP-020,Sales Rep 20,Ras Al Khaimah,Retail,40850.56,52388.68,78,AED
+NaT,SP-020,Sales Rep 20,Sharjah,Distributor,26629.93,33505.67,79.5,AED
+NaT,SP-020,Sales Rep 20,Sharjah,E-commerce,1495.54,1361.44,109.8,AED
+NaT,SP-020,Sales Rep 20,Sharjah,Project,3786.25,4582.04,82.6,AED
+NaT,SP-020,Sales Rep 20,Sharjah,Retail,6567.67,6278.82,104.6,AED
+NaT,SP-020,Sales Rep 20,Umm Al Quwain,Distributor,9441.28,10326.73,91.4,AED
+NaT,SP-020,Sales Rep 20,Umm Al Quwain,E-commerce,7136.45,8856.34,80.6,AED
+NaT,SP-020,Sales Rep 20,Umm Al Quwain,Retail,1799.58,2097.64,85.8,AED
+NaT,SP-021,Sales Rep 21,Abu Dhabi,Distributor,35933.4,33714.53,106.6,AED
+NaT,SP-021,Sales Rep 21,Abu Dhabi,E-commerce,3891.44,4805.12,81,AED
+NaT,SP-021,Sales Rep 21,Abu Dhabi,Project,2722.58,3394.06,80.2,AED
+NaT,SP-021,Sales Rep 21,Abu Dhabi,Retail,3202.31,3554.46,90.1,AED
+NaT,SP-021,Sales Rep 21,Ajman,Distributor,20840.1,19391.36,107.5,AED
+NaT,SP-021,Sales Rep 21,Ajman,E-commerce,12820.56,15672.44,81.8,AED
+NaT,SP-021,Sales Rep 21,Ajman,Project,3497.38,3690.31,94.8,AED
+NaT,SP-021,Sales Rep 21,Ajman,Retail,12082.55,12815.32,94.3,AED
+NaT,SP-021,Sales Rep 21,Dubai,Distributor,63191.55,64477.44,98,AED
+NaT,SP-021,Sales Rep 21,Dubai,E-commerce,15476.46,13914.96,111.2,AED
+NaT,SP-021,Sales Rep 21,Dubai,Project,16199.11,16484.15,98.3,AED
+NaT,SP-021,Sales Rep 21,Dubai,Retail,60934.72,55082.5,110.6,AED
+NaT,SP-021,Sales Rep 21,Fujairah,Distributor,16749.06,19921.35,84.1,AED
+NaT,SP-021,Sales Rep 21,Fujairah,E-commerce,21190.08,27430.09,77.3,AED
+NaT,SP-021,Sales Rep 21,Fujairah,Project,18115.81,16975.71,106.7,AED
+NaT,SP-021,Sales Rep 21,Fujairah,Retail,2345.93,2803.22,83.7,AED
+NaT,SP-021,Sales Rep 21,Ras Al Khaimah,Distributor,21259.86,24067.44,88.3,AED
+NaT,SP-021,Sales Rep 21,Ras Al Khaimah,E-commerce,16784.97,16404.07,102.3,AED
+NaT,SP-021,Sales Rep 21,Ras Al Khaimah,Project,7773.44,8802.1,88.3,AED
+NaT,SP-021,Sales Rep 21,Ras Al Khaimah,Retail,14186.8,13906.13,102,AED
+NaT,SP-021,Sales Rep 21,Sharjah,Distributor,22341.8,21979.13,101.7,AED
+NaT,SP-021,Sales Rep 21,Sharjah,E-commerce,9290.72,11938.3,77.8,AED
+NaT,SP-021,Sales Rep 21,Sharjah,Project,35835.06,42828.94,83.7,AED
+NaT,SP-021,Sales Rep 21,Sharjah,Retail,33192.79,34303.33,96.8,AED
+NaT,SP-021,Sales Rep 21,Umm Al Quwain,Distributor,5431.95,6472.63,83.9,AED
+NaT,SP-021,Sales Rep 21,Umm Al Quwain,Retail,2489.4,2366.73,105.2,AED
+NaT,SP-022,Sales Rep 22,Abu Dhabi,Distributor,3023.34,2978.75,101.5,AED
+NaT,SP-022,Sales Rep 22,Abu Dhabi,E-commerce,34408.34,36022.85,95.5,AED
+NaT,SP-022,Sales Rep 22,Abu Dhabi,Project,13054.16,12320.82,106,AED
+NaT,SP-022,Sales Rep 22,Abu Dhabi,Retail,14911.05,19216.36,77.6,AED
+NaT,SP-022,Sales Rep 22,Ajman,Distributor,3860.77,4307.4,89.6,AED
+NaT,SP-022,Sales Rep 22,Ajman,E-commerce,8523.37,9311.34,91.5,AED
+NaT,SP-022,Sales Rep 22,Ajman,Project,7080.96,7069.06,100.2,AED
+NaT,SP-022,Sales Rep 22,Ajman,Retail,23125.38,20809.48,111.1,AED
+NaT,SP-022,Sales Rep 22,Dubai,Distributor,62366.21,78786.53,79.2,AED
+NaT,SP-022,Sales Rep 22,Dubai,E-commerce,17583.58,22480.6,78.2,AED
+NaT,SP-022,Sales Rep 22,Dubai,Project,4883.06,6285.35,77.7,AED
+NaT,SP-022,Sales Rep 22,Dubai,Retail,74216.6,91487.6,81.1,AED
+NaT,SP-022,Sales Rep 22,Fujairah,Distributor,3971.75,4298.9,92.4,AED
+NaT,SP-022,Sales Rep 22,Fujairah,E-commerce,6725.19,7028.18,95.7,AED
+NaT,SP-022,Sales Rep 22,Fujairah,Project,8176.35,8077.37,101.2,AED
+NaT,SP-022,Sales Rep 22,Ras Al Khaimah,Distributor,7900.26,8930.23,88.5,AED
+NaT,SP-022,Sales Rep 22,Ras Al Khaimah,E-commerce,10987.17,12399.96,88.6,AED
+NaT,SP-022,Sales Rep 22,Ras Al Khaimah,Project,974.79,921.01,105.8,AED
+NaT,SP-022,Sales Rep 22,Sharjah,Distributor,15047.45,17863.79,84.2,AED
+NaT,SP-022,Sales Rep 22,Sharjah,E-commerce,47586.72,57016.33,83.5,AED
+NaT,SP-022,Sales Rep 22,Sharjah,Project,25749.19,30633.77,84.1,AED
+NaT,SP-022,Sales Rep 22,Sharjah,Retail,30591.54,27166.7,112.6,AED
+NaT,SP-022,Sales Rep 22,Umm Al Quwain,Distributor,717.39,699.03,102.6,AED
+NaT,SP-022,Sales Rep 22,Umm Al Quwain,Project,863.72,769.61,112.2,AED
+NaT,SP-023,Sales Rep 23,Abu Dhabi,Distributor,4265.01,4489.23,95,AED
+NaT,SP-023,Sales Rep 23,Abu Dhabi,E-commerce,16178.27,15967.26,101.3,AED
+NaT,SP-023,Sales Rep 23,Abu Dhabi,Project,3638.07,3348.23,108.7,AED
+NaT,SP-023,Sales Rep 23,Abu Dhabi,Retail,40775.77,45415.34,89.8,AED
+NaT,SP-023,Sales Rep 23,Ajman,Distributor,6602.73,7627.81,86.6,AED
+NaT,SP-023,Sales Rep 23,Ajman,Project,8618.71,10587.09,81.4,AED
+NaT,SP-023,Sales Rep 23,Dubai,Distributor,42776.45,48257.35,88.6,AED
+NaT,SP-023,Sales Rep 23,Dubai,E-commerce,6978.11,6277.92,111.2,AED
+NaT,SP-023,Sales Rep 23,Dubai,Project,6470.43,6561.77,98.6,AED
+NaT,SP-023,Sales Rep 23,Dubai,Retail,37434.81,33262.65,112.5,AED
+NaT,SP-023,Sales Rep 23,Fujairah,Distributor,7615.06,9818.33,77.6,AED
+NaT,SP-023,Sales Rep 23,Fujairah,Project,5491.15,6571.03,83.6,AED
+NaT,SP-023,Sales Rep 23,Fujairah,Retail,4076.68,4053.85,100.6,AED
+NaT,SP-023,Sales Rep 23,Ras Al Khaimah,E-commerce,1727.44,2007.03,86.1,AED
+NaT,SP-023,Sales Rep 23,Ras Al Khaimah,Project,5213.92,6460.44,80.7,AED
+NaT,SP-023,Sales Rep 23,Ras Al Khaimah,Retail,5061.57,5858.93,86.4,AED
+NaT,SP-023,Sales Rep 23,Sharjah,Distributor,12229.77,12480.77,98,AED
+NaT,SP-023,Sales Rep 23,Sharjah,E-commerce,20134.02,17952.45,112.2,AED
+NaT,SP-023,Sales Rep 23,Sharjah,Project,4710.91,4768.76,98.8,AED
+NaT,SP-023,Sales Rep 23,Sharjah,Retail,15810.08,17612.1,89.8,AED
+NaT,SP-023,Sales Rep 23,Umm Al Quwain,Distributor,7502.4,9473.64,79.2,AED
+NaT,SP-023,Sales Rep 23,Umm Al Quwain,E-commerce,1064.6,1145.49,92.9,AED
+NaT,SP-023,Sales Rep 23,Umm Al Quwain,Project,3305.87,3145.75,105.1,AED
+NaT,SP-023,Sales Rep 23,Umm Al Quwain,Retail,4569.84,4135.38,110.5,AED
+NaT,SP-024,Sales Rep 24,Abu Dhabi,Distributor,79256.52,71476.23,110.9,AED
+NaT,SP-024,Sales Rep 24,Abu Dhabi,E-commerce,12512.8,12341.58,101.4,AED
+NaT,SP-024,Sales Rep 24,Abu Dhabi,Project,6831.53,6749.59,101.2,AED
+NaT,SP-024,Sales Rep 24,Abu Dhabi,Retail,8833.38,9896.94,89.3,AED
+NaT,SP-024,Sales Rep 24,Ajman,Distributor,10330.94,10095.72,102.3,AED
+NaT,SP-024,Sales Rep 24,Ajman,E-commerce,11272.98,10427.88,108.1,AED
+NaT,SP-024,Sales Rep 24,Ajman,Retail,9322.53,8484.65,109.9,AED
+NaT,SP-024,Sales Rep 24,Dubai,Distributor,75171.29,70093.26,107.2,AED
+NaT,SP-024,Sales Rep 24,Dubai,E-commerce,40929.49,52170.99,78.5,AED
+NaT,SP-024,Sales Rep 24,Dubai,Project,2405.99,2980.36,80.7,AED
+NaT,SP-024,Sales Rep 24,Dubai,Retail,73649.94,65117.74,113.1,AED
+NaT,SP-024,Sales Rep 24,Fujairah,Distributor,29024.67,27984.77,103.7,AED
+NaT,SP-024,Sales Rep 24,Fujairah,Project,11574.21,11430.74,101.3,AED
+NaT,SP-024,Sales Rep 24,Fujairah,Retail,7732.8,8086.06,95.6,AED
+NaT,SP-024,Sales Rep 24,Ras Al Khaimah,Distributor,22083.41,25736.72,85.8,AED
+NaT,SP-024,Sales Rep 24,Sharjah,Distributor,59907.3,65402.74,91.6,AED
+NaT,SP-024,Sales Rep 24,Sharjah,E-commerce,15666.3,15609.23,100.4,AED
+NaT,SP-024,Sales Rep 24,Sharjah,Retail,24216.88,30953.78,78.2,AED
+NaT,SP-024,Sales Rep 24,Umm Al Quwain,E-commerce,2300.41,2407.09,95.6,AED
+NaT,SP-024,Sales Rep 24,Umm Al Quwain,Retail,5773.18,6715.18,86,AED
