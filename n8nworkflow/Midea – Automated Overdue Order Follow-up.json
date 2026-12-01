@@ -1,0 +1,201 @@
+{
+  "name": "Midea – Automated Overdue Order Follow-up",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "triggerAtHour": 9
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        0,
+        0
+      ],
+      "id": "27df0df9-82b3-4aa4-b151-57ee56ea07f9",
+      "name": "Schedule Trigger"
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "SELECT TOP(1)\n    order_id,\n    order_line_id,\n    customer_name,\n    salesperson_name,\n    sales_territory,\n    promised_delivery_date,\n    actual_delivery_date,\n    order_status,\n    DATEDIFF(DAY, promised_delivery_date, GETDATE()) AS days_overdue\nFROM dbo.Sales_Orders\nWHERE promised_delivery_date < CAST(GETDATE() AS DATE)\n  AND actual_delivery_date IS NULL\n  AND order_status NOT IN ('Cancelled', 'Delivered');",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.microsoftSql",
+      "typeVersion": 1.2,
+      "position": [
+        224,
+        0
+      ],
+      "id": "c99f680c-0d7f-4f16-890c-9bc49a5b4bae",
+      "name": "Microsoft SQL",
+      "credentials": {
+        "microsoftSql": {
+          "id": "uFcTkSQZSDuHQSO1",
+          "name": "Microsoft SQL account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Analyse this overdue order and create a follow-up task using the Create Follow-up Task tool.\n\nOrder ID: {{ $json.order_id }}\nOrder Line ID: {{ $json.order_line_id }}\nCustomer: {{ $json.customer_name }}\nSalesperson: {{ $json.salesperson_name }}\nTerritory: {{ $json.sales_territory }}\nPromised Delivery Date: {{ $json.promised_delivery_date }}\nDays Overdue: {{ $json.days_overdue }}\n\nAssign priority:\nHigh: 7 or more days overdue.\nMedium: 3 to 6 days overdue.\nLow: 1 to 2 days overdue.\n\nGenerate a concise, actionable task and call the SQL tool with all required fields. Do not claim success unless the tool confirms insertion.",
+        "options": {
+          "systemMessage": "You are the Midea UAE Overdue Orders Management Agent.\n\nYour task is to analyse overdue order records supplied by the previous SQL node.\n\nFor each overdue order:\n\n1. Review the customer, salesperson, territory and number of days overdue.\n2. Assign priority:\n   - High: 7 or more days overdue.\n   - Medium: 3 to 6 days overdue.\n   - Low: 1 to 2 days overdue.\n3. Generate a concise, actionable follow-up task.\n4. Include the order ID and order line ID.\n5. Never invent missing information.\n6. Do not create duplicate tasks for the same order line.\n\nPrepare structured task records for the SQL database insertion step.\n\nOnly process records supplied by the SQL node. When creating follow-up tasks, use the \"Create Follow-up Task\" tool.\n\nFor each overdue order:\n1. Call the tool once with the order details.\n2. Provide all eight required values: order_id, order_line_id, customer_name, salesperson_name, sales_territory, promised_delivery_date, task_description, and priority.\n3. Use the priority rules already defined.\n4. Do not claim a task was created unless the tool confirms successful execution.\n5. If a task already exists, do not create a duplicate."
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        672,
+        0
+      ],
+      "id": "8bfb4c8f-47a8-467f-a5bc-d02ab58b67f1",
+      "name": "AI Agent"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1.2,
+      "position": [
+        688,
+        240
+      ],
+      "id": "a7c7925d-e4b8-4574-8b64-1e01bd9bc17f",
+      "name": "Google Gemini Chat Model",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "qMvu1qw9tKf9Z47I",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "descriptionType": "manual",
+        "toolDescription": "Create a follow-up task for one overdue sales order. Provide the order ID, order line ID, customer name, salesperson name, sales territory, promised delivery date, task description, and priority. Call this tool once for each overdue order. Do not create duplicate tasks for the same order line.",
+        "operation": "executeQuery",
+        "query": "INSERT INTO dbo.Follow_Up_Tasks\n(\n    order_id,\n    order_line_id,\n    customer_name,\n    salesperson_name,\n    sales_territory,\n    promised_delivery_date,\n    task_description,\n    priority\n)\nSELECT\n    '{{ $fromAI(\"order_id\", \"The order ID\", \"string\") }}',\n    '{{ $fromAI(\"order_line_id\", \"The order line ID\", \"string\") }}',\n    '{{ $fromAI(\"customer_name\", \"The customer name\", \"string\") }}',\n    '{{ $fromAI(\"salesperson_name\", \"The salesperson name\", \"string\") }}',\n    '{{ $fromAI(\"sales_territory\", \"The sales territory\", \"string\") }}',\n    '{{ $fromAI(\"promised_delivery_date\", \"The promised delivery date in YYYY-MM-DD format\", \"string\") }}',\n    '{{ $fromAI(\"task_description\", \"The actionable follow-up task\", \"string\") }}',\n    '{{ $fromAI(\"priority\", \"The task priority: High, Medium, or Low\", \"string\") }}'\nWHERE NOT EXISTS\n(\n    SELECT 1\n    FROM dbo.Follow_Up_Tasks\n    WHERE order_line_id = '{{ $fromAI(\"order_line_id\", \"The order line ID\", \"string\") }}'\n);",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.microsoftSqlTool",
+      "typeVersion": 1.2,
+      "position": [
+        816,
+        240
+      ],
+      "id": "542a13d2-4e65-4199-97fc-7a63d8e7d060",
+      "name": "Create Follow-up Task",
+      "credentials": {
+        "microsoftSql": {
+          "id": "zUct3PGTcKAoiYsg",
+          "name": "Microsoft SQL account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        448,
+        0
+      ],
+      "id": "4b877390-8e22-497d-8539-689aeb289035",
+      "name": "Loop Over Items"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Microsoft SQL",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Microsoft SQL": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create Follow-up Task": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Loop Over Items": {
+      "main": [
+        [],
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": true
+  },
+  "versionId": "661ea9e0-5242-4eb7-b882-a4f3a30209ba",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "485e7a24c2cece1bc14158d4b49874431121f862d350534203c2b2f9cb8c669a"
+  },
+  "nodeGroups": [],
+  "id": "KEx0NG3NpPIRyPSD",
+  "tags": []
+}

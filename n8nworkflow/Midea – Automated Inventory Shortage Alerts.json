@@ -1,0 +1,154 @@
+{
+  "name": "Midea – Automated Inventory Shortage Alerts",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "triggerAtHour": 8
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        0,
+        0
+      ],
+      "id": "b864a575-b38f-41a7-9418-08e23c1dbc65",
+      "name": "Schedule Trigger"
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "WITH LatestInventory AS\n(\n    SELECT\n        snapshot_date,\n        warehouse_id,\n        warehouse_emirate,\n        product_id,\n        available_qty,\n        in_transit_qty,\n        safety_stock_qty,\n        available_qty + in_transit_qty AS projected_stock\n    FROM dbo.Inventory_Snapshot\n    WHERE inventory_arithmetic_valid = 1\n      AND snapshot_date = (\n          SELECT MAX(snapshot_date)\n          FROM dbo.Inventory_Snapshot\n      )\n)\nSELECT\n    snapshot_date,\n    warehouse_id,\n    warehouse_emirate,\n    product_id,\n    available_qty,\n    in_transit_qty,\n    safety_stock_qty,\n    projected_stock,\n    safety_stock_qty - projected_stock AS replenishment_gap\nFROM LatestInventory\nWHERE projected_stock < safety_stock_qty\nORDER BY replenishment_gap DESC;",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.microsoftSql",
+      "typeVersion": 1.2,
+      "position": [
+        224,
+        0
+      ],
+      "id": "e5d50a4e-e1d7-458e-aa44-d01823d35597",
+      "name": "Microsoft SQL",
+      "credentials": {
+        "microsoftSql": {
+          "id": "uFcTkSQZSDuHQSO1",
+          "name": "Microsoft SQL account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "Analyse the inventory shortage records retrieved from the SQL node.\n\nPrepare one consolidated inventory alert for the Midea UAE management team.\n\nYour analysis must:\n\n1. Identify the total number of warehouse-product combinations with projected stock below safety stock.\n2. Identify the most critical shortages based on the replenishment gap.\n3. Summarise shortages by warehouse/emirate (Dubai, Abu Dhabi and Sharjah).\n4. Highlight products with the largest replenishment gaps.\n5. Consider available quantity, incoming stock and safety stock when analysing each shortage.\n6. Explain the operational risks, such as potential stockouts and delayed customer deliveries.\n7. Recommend practical replenishment actions, prioritising the largest gaps.\n8. Never invent figures or assume that a purchase order has been placed.\n\nUse AED only when actual financial values are provided.\n\nFormat the report with these sections:\n\n- Inventory Overview\n- Critical Shortages\n- Warehouse-wise Analysis\n- Business Impact\n- Recommended Actions\n\nBe concise, professional and evidence-based. This is one consolidated report, not one report per product.",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        448,
+        0
+      ],
+      "id": "c23cc0d8-b274-49db-aaca-48bac5fc0a95",
+      "name": "AI Agent"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1.2,
+      "position": [
+        320,
+        208
+      ],
+      "id": "46a9a609-dc22-4637-8cd1-1628393f9be0",
+      "name": "Google Gemini Chat Model",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "qMvu1qw9tKf9Z47I",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        816,
+        0
+      ],
+      "id": "80744ef6-b7aa-4dc9-88e1-177eb9f82eaf",
+      "name": "Send a message",
+      "webhookId": "80cd5e52-f23f-4d05-973c-7d6feea8a157"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Microsoft SQL",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Microsoft SQL": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent": {
+      "main": [
+        [
+          {
+            "node": "Send a message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": true
+  },
+  "versionId": "b749f5ef-c3da-4e25-b625-645388e4c065",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "485e7a24c2cece1bc14158d4b49874431121f862d350534203c2b2f9cb8c669a"
+  },
+  "nodeGroups": [],
+  "id": "kbN8sXx8jlBESFVz",
+  "tags": []
+}
