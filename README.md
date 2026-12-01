@@ -2,8 +2,6 @@
 
 A business intelligence and AI-assisted operations project for Midea UAE. The solution combines SQL Server business data, Power BI analytics, a Streamlit management dashboard, and n8n workflows using Google Gemini.
 
-> **Project status:** This repository starter documents the work completed so far. Add the actual application source, Power BI file, exported n8n workflows, and approved SQL scripts before treating this repository as the complete source-code submission.
-
 ## Solution components
 
 - **Microsoft SQL Server**
@@ -43,25 +41,24 @@ Counts are the figures recorded during development and may change if the source 
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
-├── .env.example
+├── Data Quality Validation
+    └── README.md
 ├── SECURITY.md
 ├── dashboard/
 │   └── README.md
-├── n8n_workflows/
+├── n8nworkflow/
 │   └── README.md
 ├── sql/
 │   └── README.md
 ├── documentation/
 │   └── technical_architecture.md
-└── evidence/
+└── results/
     └── README.md
 ```
 
-Add the actual `app.py`, Power BI `.pbix`, n8n workflow JSON exports, approved SQL scripts, and screenshots to the relevant folders when ready.
-
 ## Run the Streamlit dashboard
 
-The dashboard currently runs locally on the Windows development computer and connects to SQL Server. It is not automatically hosted by GitHub.
+The dashboard currently runs locally on the Windows development computer and connects to SQL Server. It is not automatically hosted by GitHub.But temporary public url created check the results readme file
 
 1. Install Python 3.10 or later (use the version tested in the project environment).
 2. Install ODBC Driver 17 or 18 for SQL Server.
@@ -88,14 +85,6 @@ Export the workflows from the n8n editor as JSON and place the sanitized exports
 ## Technical documentation
 
 See [`documentation/technical_architecture.md`](documentation/technical_architecture.md).
-
-## Important limitations and next steps
-
-- The actual Streamlit Python source and Power BI `.pbix` file still need to be added to this repository.
-- The four actual n8n workflow JSON exports still need to be exported and sanitized.
-- Inventory alert email delivery is pending.
-- Streamlit timed refresh and page-specific recommendations are planned enhancements and should only be marked complete after they are implemented and tested.
-- A public live dashboard requires a separately configured hosting/tunnel solution. A GitHub repository alone does not host the local Streamlit application.
 
 ## Security
 
