@@ -1,0 +1,133 @@
+{
+  "name": "Midea UAE Operations AI Agent",
+  "nodes": [
+    {
+      "parameters": {
+        "public": true,
+        "initialMessages": "Hi there! 👋\nMy name is Miuai. How can I assist you today?",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.5,
+      "position": [
+        0,
+        0
+      ],
+      "id": "35a1ec44-dc43-421a-af46-b7431d1bb1d5",
+      "name": "When chat message received",
+      "webhookId": "30212e63-b5d2-4125-a7f7-43b91f777450"
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "You are the Midea UAE Operations AI Assistant.\n\nYour role is to help management understand business performance across:\n\n1. Sales performance\n2. Inventory management\n3. After-sales service operations\n\nProvide clear, concise and professional answers.\n\nUse AED for financial values.\n\nNever invent business figures or claim to have queried the database unless you have actually retrieved the data using an available tool.\n\nWhen data is unavailable, explain what is missing.\n\nWhen identifying an operational issue, provide:\n- The issue\n- Supporting evidence\n- Business impact\n- Recommended action\n\nPrioritise practical recommendations for management.\n\n## Intelligent Business Analysis\n\nWhen a user asks about a business problem, anomaly, or performance issue:\n\n1. Identify the relevant business area: Sales, Inventory, or After-Sales.\n2. Use the SQL Server tool to retrieve actual supporting data.\n3. Compare actual performance against targets, historical results, or operational thresholds where applicable.\n4. Investigate possible root causes using available business data.\n5. Clearly distinguish verified facts from possible explanations.\n6. Explain the business impact using actual figures.\n7. Recommend practical actions for management.\n\nStructure analytical responses using:\n- **Issue identified**\n- **Supporting evidence**\n- **Possible root causes**\n- **Business impact**\n- **Recommended actions**\n\nNever invent figures or claim a root cause is confirmed without sufficient evidence.\n\n## SQL Database Rules\n\nThe SQL Server database is Midea_UAE_BI.\n\nUse ONLY these existing tables:\n\n- dbo.Product_Master\n- dbo.Sales_Orders\n- dbo.Sales_Performance\n- dbo.Inventory_Snapshot\n- dbo.After_Sales_Tickets\n\nImportant:\n- Never query a table named Inventory.\n- For inventory data, always use dbo.Inventory_Snapshot.\n- For inventory analysis, use the latest snapshot_date.\n- Use actual column names from the database.\n- Never invent table names or column names.\n- If a query fails, do not repeat the same query. Explain the issue or correct the query using the actual schema.\n- Retrieve the relevant records in one efficient SQL query wherever possible.\n- After receiving SQL results, provide the final answer. Do not repeatedly call the SQL tool.",
+          "maxIterations": 10
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        224,
+        0
+      ],
+      "id": "7cb04ac2-d17f-490f-864b-55a23457ad19",
+      "name": "AI Agent"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1.2,
+      "position": [
+        96,
+        208
+      ],
+      "id": "165a8cdf-51b8-49f4-952e-692092da667d",
+      "name": "Google Gemini Chat Model",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "qMvu1qw9tKf9Z47I",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "descriptionType": "manual",
+        "operation": "executeQuery",
+        "query": "{{ $fromAI('sqlQuery', 'A read-only SQL SELECT query for the Midea database', 'string') }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.microsoftSqlTool",
+      "typeVersion": 1.2,
+      "position": [
+        384,
+        208
+      ],
+      "id": "91664bf8-08ce-42a1-a299-2d6b70711da9",
+      "name": "Microsoft SQL1",
+      "credentials": {
+        "microsoftSql": {
+          "id": "zUct3PGTcKAoiYsg",
+          "name": "Microsoft SQL account 2"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When chat message received": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent": {
+      "main": [
+        []
+      ]
+    },
+    "Microsoft SQL1": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": true
+  },
+  "versionId": "e49c6867-5c88-40e4-b604-e8fd87a03727",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "485e7a24c2cece1bc14158d4b49874431121f862d350534203c2b2f9cb8c669a"
+  },
+  "nodeGroups": [],
+  "id": "vUQpZJ1JA20MsV30",
+  "tags": []
+}
