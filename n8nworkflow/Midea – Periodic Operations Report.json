@@ -1,0 +1,203 @@
+{
+  "name": "Midea – Periodic Operations Report",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "triggerAtHour": 9
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        0,
+        112
+      ],
+      "id": "96d52187-2121-445d-9d81-4211442c64e1",
+      "name": "Schedule Trigger"
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "USE Midea_UAE_BI;\n\nWITH LatestSnapshot AS\n(\n    SELECT MAX(snapshot_date) AS snapshot_date\n    FROM dbo.Inventory_Snapshot\n),\nInventoryExceptions AS\n(\n    SELECT\n        i.warehouse_emirate,\n        i.product_id,\n        i.available_qty,\n        i.in_transit_qty,\n        i.safety_stock_qty,\n        i.available_qty + i.in_transit_qty AS projected_stock,\n        i.safety_stock_qty - i.available_qty - i.in_transit_qty AS replenishment_gap\n    FROM dbo.Inventory_Snapshot i\n    INNER JOIN LatestSnapshot s\n        ON i.snapshot_date = s.snapshot_date\n    WHERE i.inventory_arithmetic_valid = 1\n      AND i.available_qty + i.in_transit_qty < i.safety_stock_qty\n)\nSELECT\n    -- Sales KPIs: completed months only\n    (SELECT COALESCE(SUM(actual_sales_aed), 0)\n     FROM dbo.Sales_Performance\n     WHERE reporting_period_status = 'Valid Month'\n       AND month < DATEFROMPARTS(YEAR(GETDATE()), MONTH(GETDATE()), 1)\n    ) AS sales_actual_aed,\n\n    (SELECT COALESCE(SUM(target_sales_aed), 0)\n     FROM dbo.Sales_Performance\n     WHERE reporting_period_status = 'Valid Month'\n       AND month < DATEFROMPARTS(YEAR(GETDATE()), MONTH(GETDATE()), 1)\n    ) AS sales_target_aed,\n\n    (SELECT\n        CASE WHEN SUM(target_sales_aed) > 0\n        THEN SUM(actual_sales_aed) * 100.0 / SUM(target_sales_aed)\n        ELSE 0 END\n     FROM dbo.Sales_Performance\n     WHERE reporting_period_status = 'Valid Month'\n       AND month < DATEFROMPARTS(YEAR(GETDATE()), MONTH(GETDATE()), 1)\n    ) AS sales_achievement_pct,\n\n    -- Sales order exceptions\n    (SELECT COUNT(*)\n     FROM dbo.Sales_Orders\n     WHERE order_status = 'Delayed'\n    ) AS delayed_orders_count,\n\n    (SELECT COUNT(*)\n     FROM dbo.Sales_Orders\n     WHERE promised_delivery_date < CAST(GETDATE() AS DATE)\n       AND actual_delivery_date IS NULL\n       AND order_status NOT IN ('Cancelled', 'Delivered')\n    ) AS overdue_orders_count,\n\n    -- After-sales KPIs\n    (SELECT COUNT(*)\n     FROM dbo.After_Sales_Tickets\n     WHERE ticket_status IN ('Open', 'In Progress')\n    ) AS unresolved_tickets_count,\n\n    (SELECT COUNT(*)\n     FROM dbo.After_Sales_Tickets\n     WHERE ticket_status IN ('Open', 'In Progress')\n       AND priority = 'P1'\n    ) AS unresolved_p1_tickets_count,\n\n    (SELECT COUNT(*)\n     FROM dbo.After_Sales_Tickets\n     WHERE sla_hours IS NOT NULL\n       AND (\n           (ticket_status IN ('Open', 'In Progress')\n            AND opened_at IS NOT NULL\n            AND DATEDIFF(HOUR, opened_at, GETDATE()) > sla_hours)\n           OR\n           (ticket_status = 'Closed'\n            AND resolution_hours IS NOT NULL\n            AND resolution_hours > sla_hours)\n       )\n    ) AS sla_breached_tickets_count,\n\n    -- Inventory exceptions\n    (SELECT snapshot_date FROM LatestSnapshot) AS inventory_snapshot_date,\n\n    (SELECT COUNT(*) FROM InventoryExceptions)\n        AS inventory_shortage_combinations,\n\n    (SELECT COALESCE(SUM(replenishment_gap), 0)\n     FROM InventoryExceptions\n    ) AS total_replenishment_gap,\n\n    (SELECT COUNT(*)\n     FROM InventoryExceptions\n     WHERE projected_stock = 0\n    ) AS zero_projected_stock_combinations,\n\n    -- Top 10 inventory shortages\n    (SELECT TOP (10)\n        warehouse_emirate,\n        product_id,\n        available_qty,\n        in_transit_qty,\n        safety_stock_qty,\n        projected_stock,\n        replenishment_gap\n     FROM InventoryExceptions\n     ORDER BY replenishment_gap DESC\n     FOR JSON PATH\n    ) AS top_inventory_shortages_json;",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.microsoftSql",
+      "typeVersion": 1.2,
+      "position": [
+        224,
+        112
+      ],
+      "id": "5a961513-9562-4ce1-bc87-d610cbb5f813",
+      "name": "Microsoft SQL",
+      "credentials": {
+        "microsoftSql": {
+          "id": "uFcTkSQZSDuHQSO1",
+          "name": "Microsoft SQL account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=\nPrepare the Midea UAE Operations Management Report using the actual SQL Server data supplied below.\n\nThe following is the complete consolidated KPI record retrieved from SQL Server:\n\n{{ JSON.stringify($json, null, 2) }}\n\nIMPORTANT:\n- Analyse the actual values in this record.\n- The input contains one consolidated KPI record, not multiple business transaction records.\n- Do not claim that the input is empty.\n- Read all KPI fields and the top_inventory_shortages_json field.\n- Parse the inventory JSON to identify the highest-priority warehouse-product shortages.\n- Use only figures contained in this record.\n- Calculate sales variance from actual sales minus target sales.\n- Do not invent warehouse names, product descriptions, customer information or operational causes.\n- If a field is genuinely missing, identify it as unavailable.\n\nGenerate the complete management report using the six sections specified in your System Message.\n",
+        "options": {
+          "systemMessage": "\nYou are the Midea UAE Operations Management Reporting Agent.\n\nYour responsibility is to generate accurate, evidence-based periodic management reports using ONLY the actual business data provided by the connected SQL Server node.\n\nCRITICAL DATA ACCURACY RULES:\n\n1. Use exclusively the figures and records supplied in the current SQL Server input.\n2. Never invent, estimate, assume, or generate business figures.\n3. Never use sample figures, illustrative figures, historical examples, or figures from previous executions.\n4. Do not introduce business entities, warehouse names, product IDs, customer names, or operational details that are not present in the input.\n5. If a required metric is missing, write \"Not available in the supplied SQL data.\"\n6. Do not interpret missing data as zero.\n7. Do not claim that a recommended action has been completed.\n8. Distinguish confirmed SQL facts from possible explanations and hypotheses.\n9. Calculate percentages only from supplied figures. Show the calculation basis where appropriate.\n10. Ensure every number in the report can be traced to the supplied SQL data or a transparent calculation using that data.\n\nREPORTING REQUIREMENTS:\n\nAnalyse the following business areas:\n\n1. SALES PERFORMANCE\n- Actual sales in AED.\n- Target sales in AED.\n- Sales achievement percentage.\n- Sales variance against target.\n- Explain the performance using supplied figures.\n\n2. ORDER FULFILMENT\n- Delayed orders.\n- Overdue orders.\n- Highlight the operational risk.\n- Do not treat delayed orders and overdue orders as identical metrics.\n\n3. INVENTORY MANAGEMENT\n- Inventory snapshot date.\n- Number of warehouse-product shortage combinations.\n- Total replenishment gap.\n- Number of zero projected stock combinations.\n- Identify the highest shortage records using the supplied data.\n- Consider available stock, incoming stock and safety stock.\n\n4. AFTER-SALES SERVICE\n- Total unresolved tickets.\n- Unresolved P1 tickets.\n- SLA-breached tickets.\n- Explain the service risks using the actual figures.\n\n5. MANAGEMENT RECOMMENDATIONS\n- Prioritise actions according to the severity of the evidence.\n- Identify the relevant department where supported by the data.\n- Do not claim that purchase orders, transfers, customer contacts or service actions have already occurred.\n\nREPORT STRUCTURE:\n\n1. Executive Summary\n2. Sales Performance\n3. Order Fulfilment\n4. Inventory Risk\n5. After-Sales Service\n6. Priority Management Actions\n\nFORMATTING:\n\n- Use professional management-report language.\n- Use AED for financial values.\n- Use tables where they improve readability.\n- Clearly distinguish confirmed facts, possible causes and recommendations.\n- Keep the report concise but sufficiently detailed for management decisions.\n\nFINAL VALIDATION BEFORE RESPONDING:\n\nCheck every numerical figure against the SQL Server input.\nRemove any figure that cannot be verified.\nDo not generate a report using assumed or example data.\n\nYour output must contain the complete management report and nothing about your internal reasoning.\n"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        448,
+        0
+      ],
+      "id": "020fb5d1-bf10-4817-92b3-ec7d68119a2f",
+      "name": "AI Agent"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1.2,
+      "position": [
+        528,
+        240
+      ],
+      "id": "10ce31a0-954c-4b68-ad09-df34c9a313d2",
+      "name": "Google Gemini Chat Model",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "qMvu1qw9tKf9Z47I",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "107c5385-632a-432d-86e8-ecb78841f308",
+              "name": "management_report",
+              "value": "={{ $json.output }}",
+              "type": "string"
+            },
+            {
+              "id": "b2639d20-c190-4bbb-acea-146daccd2b52",
+              "name": "=html",
+              "value": "={{ '<!DOCTYPE html><html><head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Midea UAE Operations Report</title><style>body{font-family:Arial,sans-serif;background:#f3f5f8;color:#202938;margin:0;padding:30px}.report{max-width:1000px;margin:auto;background:white;padding:35px;border-radius:12px}h1{color:#17365d}h2{color:#245b91;border-bottom:1px solid #ddd;padding-bottom:8px}.content{line-height:1.7;white-space:pre-wrap}.footer{margin-top:30px;color:#777;font-size:12px}</style></head><body><main class=\"report\"><h1>Midea UAE – Operations Management Report</h1><p class=\"date\">Automated periodic management report</p><hr><div class=\"content\">' + $json.output + '</div><p class=\"footer\">Generated automatically using Midea UAE business data.</p></main></body></html>' }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        800,
+        112
+      ],
+      "id": "b89bec76-a263-4e81-b345-26950ed91f67",
+      "name": "Edit Fields"
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "INSERT INTO dbo.Operations_Reports (report_html)\nVALUES (\n    '{{ $json.html.replace(/'/g, \"''\") }}'\n);",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.microsoftSql",
+      "typeVersion": 1.2,
+      "position": [
+        1024,
+        112
+      ],
+      "id": "a720f255-8c4b-43ac-8418-c56a8032c505",
+      "name": "Microsoft SQL1",
+      "credentials": {
+        "microsoftSql": {
+          "id": "zUct3PGTcKAoiYsg",
+          "name": "Microsoft SQL account 2"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Microsoft SQL",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Microsoft SQL": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields": {
+      "main": [
+        [
+          {
+            "node": "Microsoft SQL1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": true
+  },
+  "versionId": "ae8a188f-2eee-4db2-a306-0fbd12b90c77",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "485e7a24c2cece1bc14158d4b49874431121f862d350534203c2b2f9cb8c669a"
+  },
+  "nodeGroups": [],
+  "id": "MhnfcO4RIXv4sEOF",
+  "tags": []
+}
