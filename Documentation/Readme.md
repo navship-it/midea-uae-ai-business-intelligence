@@ -115,9 +115,5 @@ Credentials are stored in application/node credential configuration and must not
 | Overdue follow-up | One test task inserted and verified |
 | Inventory shortage analysis | SQL query and consolidated Gemini analysis configured; email pending |
 | Periodic report | Report generated, saved, and displayed |
-| Public dashboard hosting | Not yet configured |
-| Workflow exports | Actual sanitized JSON exports still to be added |
 
-## 8. Final submission items
 
-Before final submission, add the actual Streamlit source code, Power BI `.pbix`, sanitized n8n workflow exports, exact approved SQL scripts, and screenshots of successful tests.
